@@ -1,0 +1,133 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#3ea6ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-12-10"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "690 KB"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 常驻主屏幕与 App 之上，单击摸头、双击语音、长按对话\n- 兼容任意 OpenAI 接口（自配 BaseURL / Key / 模型）\n- 可选云 TTS（豆包 / OpenAI），默认关闭\n- 自带基础动作素材即可出宠，完整动作包运行期从 GitHub 自动拉取\n- 内置设置面板：AI 服务 / 人设提示词 / 语音 / 素材诊断"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "兼容性",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "桌宠"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.7.2 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "iPhone 15 Pro"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "17.2.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "备份收录（原作未改动）"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "注意事项",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 原作 Minis 打包（com.minis.dafeiyupet 1.7.2），roothide 原生 arm64e，直接安装\n- 本包为原作备份收录、未做改动；作者无公开源码\n- 素材 CC BY-NC-SA 4.0（非商用），派生自 taikulayyds/Dafeiyu-Pet-actions"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.7.2 · 2026-12-10",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "备份收录（原作未改动）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Minis 大肥鱼桌宠（Dafeiyu Pet）1.7.2，作为原作备份收录到本源"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v1.7.2（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/com.minis.dafeiyupet_1.7.2_iphoneos-arm64e.deb",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "反馈",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "项目仓库",
+          "action": "https://github.com/Chenlin8023/Dafeiyu-Pet-actions",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "提交问题 / 反馈",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

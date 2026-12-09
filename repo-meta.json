@@ -937,6 +937,46 @@
       ],
       "category": "桌宠",
       "section": "桌宠"
+    },
+    {
+      "package": "com.minis.dafeiyupet",
+      "display_name": "大肥鱼桌宠（Dafeiyu Pet）",
+      "summary": "蓝发鲸尾女仆桌宠：常驻主屏幕与 App 之上，单击摸头、双击语音、长按对话，兼容任意 OpenAI 接口。",
+      "features": [
+        "常驻主屏幕与 App 之上，单击摸头、双击语音、长按对话",
+        "兼容任意 OpenAI 接口（自配 BaseURL / Key / 模型）",
+        "可选云 TTS（豆包 / OpenAI），默认关闭",
+        "自带基础动作素材即可出宠，完整动作包运行期从 GitHub 自动拉取",
+        "内置设置面板：AI 服务 / 人设提示词 / 语音 / 素材诊断"
+      ],
+      "compatibility": {
+        "notes": [
+          "原作 Minis 打包（com.minis.dafeiyupet 1.7.2），roothide 原生 arm64e，直接安装",
+          "本包为原作备份收录、未做改动；作者无公开源码",
+          "素材 CC BY-NC-SA 4.0（非商用），派生自 taikulayyds/Dafeiyu-Pet-actions"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/Dafeiyu-Pet-actions",
+      "variants": [
+        {
+          "version": "1.7.2",
+          "date": "2026-12-10",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "iPhone 15 Pro"
+          ],
+          "ios": [
+            "17.2.1"
+          ],
+          "verified": "备份收录（原作未改动）",
+          "changes": [
+            "Minis 大肥鱼桌宠（Dafeiyu Pet）1.7.2，作为原作备份收录到本源"
+          ]
+        }
+      ],
+      "category": "桌宠",
+      "section": "桌宠"
     }
   ]
 }
