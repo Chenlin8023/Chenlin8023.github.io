@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-22"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "38 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 每个 App 独立音量 + 混音无条件生效\n- App 内摇一摇唤出弹窗：拖动预览、松手生效、自动收场\n- dylib 由 JailFools / TrollFools 注入，App 更新后自动恢复\n- 崩溃止血：对应 App 容器建 vmaq-novolume 空文件"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）dylib 注入"
+          "text": "rootless · dylib 注入"
         },
         {
           "class": "DepictionTableTextView",

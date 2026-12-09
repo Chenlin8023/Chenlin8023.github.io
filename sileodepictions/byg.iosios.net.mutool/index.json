@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-22"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "1.1 MB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 基于官方 2.2.95 二进制修改，仅去除授权，功能与官方一致\n- 无需授权码、不连授权服务器\n- 旧版 2.2.80-13（含净化与悬浮窗修复）保留可回退"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless /var/jb（RootHide 转换器实测）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -67,7 +83,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless /var/jb（RootHide 实测）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",

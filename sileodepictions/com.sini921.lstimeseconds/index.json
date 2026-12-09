@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-02"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "38 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 锁屏时钟显示实时秒数，自动跟随 12/24 小时制\n- 字号缩放（0.60–1.25）与上下位置可调\n- 熄屏暂停刷新省电，亮屏立即恢复\n- 自带设置面板（启用 / 字号 / 位置 / 注销）"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -67,7 +83,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -93,7 +109,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",

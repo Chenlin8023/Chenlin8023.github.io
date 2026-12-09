@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-03"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "39 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 状态栏下方显示选中 App 的通知小图标，清零即消失\n- 真实 App 图标，最多 6 个，位置预设 + 微调\n- 仅桌面 / 锁屏显示，进 App 自动消失\n- 设置面板选择应用，改动即时生效"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",

@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-03"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "20 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 定期输出端口 / fd 统计与泄漏指标\n- 泄漏连接按回收名单自动清理（名单可配置）\n- 系统框架路径的连接不碰"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "RootHide 原生"
+          "text": "roothide 原生"
         },
         {
           "class": "DepictionTableTextView",

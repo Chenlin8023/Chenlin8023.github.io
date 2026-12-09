@@ -205,6 +205,31 @@ def find_variant(package, version, arch):
 # ---------------------------------------------------------------- depictions
 
 
+def human_size(n):
+    if n >= (1 << 20):
+        return "%.1f MB" % (n / (1024.0 * 1024))
+    return "%.0f KB" % (n / 1024.0)
+
+
+def download_count(package):
+    """Optional package-level download count; hidden when absent."""
+    value = package.get("downloads")
+    return value if isinstance(value, int) and value > 0 else None
+
+
+def info_views_for(package, variants, deb_by_key):
+    """Zege-style info table: update date, size, optional download count."""
+    views = [subheader("信息"), table_row("更新日期", variants[0]["date"])]
+    deb = deb_by_key.get((package["package"], variants[0]["version"],
+                          variants[0]["arch"]))
+    if deb is not None:
+        views.append(table_row("大小", human_size(deb.size)))
+    downloads = download_count(package)
+    if downloads is not None:
+        views.append(table_row("下载量", "%d 次" % downloads))
+    return views
+
+
 def md_bullets(items):
     return "\n".join("- " + item for item in items)
 
@@ -227,6 +252,12 @@ def markdown(text):
     return {"class": "DepictionMarkdownView", "markdown": text}
 
 
+def abs_repo_url(repo, url):
+    if url.startswith(("http://", "https://")):
+        return url
+    return repo["url"].rstrip("/") + "/" + url.lstrip("/")
+
+
 def variant_line(variant):
     return "%s · %s" % (variant["version"], variant["date"])
 
@@ -235,7 +266,12 @@ def build_sileo_depiction(package, repo, variants, deb_by_key):
     tabs = []
 
     # 1. Features
-    feature_views = []
+    feature_views = info_views_for(package, variants, deb_by_key)
+    for extra in package.get("extra_downloads") or []:
+        if extra.get("note"):
+            feature_views.append(markdown("**%s**" % extra["note"]))
+        feature_views.append(table_button(extra["title"],
+                                          abs_repo_url(repo, extra["url"])))
     shots = package.get("screenshots") or []
     if shots:
         feature_views.append({
@@ -361,11 +397,27 @@ def render_web_page(package, repo, variants, deb_by_key):
     verified = latest.get("verified", "")
     tag_class = "ok" if verified.startswith("已验证") else "warn"
     tags.append('<span class="tag %s">%s</span>' % (tag_class, esc(verified)))
+    tags.append('<span class="tag">更新 %s</span>' % esc(latest["date"]))
+    downloads = download_count(package)
+    if downloads is not None:
+        tags.append('<span class="tag">下载 %d 次</span>' % downloads)
     if len(variants) > 1:
         tags.append('<span class="tag">另有 %s</span>' %
                     esc(" / ".join(v["version"] for v in variants[1:])))
 
     feature_html = "<ul>%s</ul>" % "".join("<li>%s</li>" % esc(x) for x in package["features"])
+
+    extra_html = ""
+    extras = package.get("extra_downloads") or []
+    if extras:
+        blocks = []
+        for extra in extras:
+            if extra.get("note"):
+                blocks.append('<p class="note">%s</p>' % esc(extra["note"]))
+            href = extra["url"] if extra["url"].startswith(("http://", "https://")) \
+                else "../../" + extra["url"].lstrip("/")
+            blocks.append('<a class="btn" href="%s">%s</a>' % (esc(href), esc(extra["title"])))
+        extra_html = '<div class="card" id="downloads"><h2>下载</h2>%s</div>' % "".join(blocks)
 
     shots_html = ""
     shots = package.get("screenshots") or []
@@ -440,6 +492,7 @@ def render_web_page(package, repo, variants, deb_by_key):
 <p class="sub">%(summary)s</p>
 <div class="tags">%(tags)s</div>
 
+%(extra)s
 %(shots)s
 <div class="card" id="features"><h2>功能</h2>%(features)s</div>
 <div class="card" id="compatibility"><h2>兼容性</h2>%(compat)s</div>
@@ -458,6 +511,7 @@ def render_web_page(package, repo, variants, deb_by_key):
         "css": WEB_CSS,
         "summary": esc(package["summary"]),
         "tags": "".join(tags),
+        "extra": extra_html,
         "shots": shots_html,
         "features": feature_html,
         "compat": "".join(compat_html),
@@ -476,6 +530,10 @@ def render_card(package, repo, variants):
     verified = latest.get("verified", "")
     tags.append('<span class="tag %s">%s</span>' %
                 ("ok" if verified.startswith("已验证") else "warn", esc(verified)))
+    tags.append('<span class="tag">更新 %s</span>' % esc(latest["date"]))
+    downloads = download_count(package)
+    if downloads is not None:
+        tags.append('<span class="tag">下载 %d 次</span>' % downloads)
     if len(variants) > 1:
         tags.append('<span class="tag">另有 %s</span>' %
                     esc(" / ".join(v["version"] for v in variants[1:])))

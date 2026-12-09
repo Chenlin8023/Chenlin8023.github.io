@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-08"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "421 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 锁屏胶囊实时显示距充满电 / 目标电量的时间\n- 充电目标可调，支持官方模型与自学习算法\n- 胶囊样式 / 位置 / 透明度可调，可堆叠电压温度功率\n- 达到目标电量推送通知"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "RootHide 原生"
+          "text": "roothide 原生"
         },
         {
           "class": "DepictionTableTextView",
@@ -67,7 +83,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "RootHide 原生"
+          "text": "roothide 原生"
         },
         {
           "class": "DepictionTableTextView",

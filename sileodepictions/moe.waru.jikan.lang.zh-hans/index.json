@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-08"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "3 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 设置页 / 锁屏胶囊 / 通知 109 条文案全中文\n- 纯数据包，不含二进制\n- 本体新增文案自动回退英文"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "RootHide 原生"
+          "text": "roothide 原生"
         },
         {
           "class": "DepictionTableTextView",

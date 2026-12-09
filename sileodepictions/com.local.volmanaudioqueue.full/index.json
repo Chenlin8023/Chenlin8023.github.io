@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-19"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "138 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 每个 App 独立音量（最低静音），即时生效\n- 应用白名单：未勾选 = 完全不注入\n- 音量 HUD 只显示白名单应用，支持透明化\n- 混音开关实时生效，多 App 同播"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -67,7 +83,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -93,7 +109,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -119,7 +135,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -145,7 +161,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "rootless（/var/jb）"
+          "text": "rootless"
         },
         {
           "class": "DepictionTableTextView",

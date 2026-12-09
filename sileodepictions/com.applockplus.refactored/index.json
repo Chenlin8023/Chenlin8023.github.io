@@ -8,6 +8,22 @@
       "tabname": "功能",
       "views": [
         {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-04"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "35 KB"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- 6 位应用锁密码，首次启动强制设置\n- Face ID / 触控 ID 快捷解锁，失败停留密码页\n- 连续输错指数冷却，杀进程不重置\n- 后台快照模糊遮盖；双指双击进设置\n- dylib 由 TrollFools / JailFools 注入目标 App"
         }
@@ -41,7 +57,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱形态",
-          "text": "RootHide（按应用注入，免 substrate）"
+          "text": "roothide · 按应用注入"
         },
         {
           "class": "DepictionTableTextView",
