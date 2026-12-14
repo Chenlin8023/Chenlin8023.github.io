@@ -977,6 +977,62 @@
       ],
       "category": "桌宠",
       "section": "桌宠"
+    },
+    {
+      "package": "com.chenlin8023.supervolume.re",
+      "display_name": "多路音量控制 Re（复原+增强版）",
+      "summary": "每个应用独立音量与混音的 SpringBoard HUD，复原自 com.xx.supervolume 0.1.15 并增强。",
+      "features": [
+        "每个白名单应用独立音量（AVPlayer / AVAudioPlayer / AudioQueue / RemoteIO 全管线）",
+        "混音改写：注入应用与其他应用同时播放互不打断",
+        "SpringBoard 横排胶囊 HUD：点击调音量、拖动微调、双击静音、显示系统音量读数",
+        "呼出方式：双指下滑（可开关）/ 音量变化呼出（可开关）/ Darwin 通知",
+        "点任意空白关闭 HUD，触摸不穿透到底层界面",
+        "白名单注入守护：改设置自动同步注入名单，无需重打包",
+        "同屏最多 7 个胶囊，超出可左右滑动查看"
+      ],
+      "compatibility": {
+        "notes": [
+          "实机验证 iPhone 15 Pro / iOS 17.2.1；原生 roothide arm64e，直接安装不过转换器",
+          "安装前必须先卸载原版 com.xx.supervolume（同路径双装=双重注入）",
+          "为闭源插件 com.xx.supervolume 0.1.15 的行为级净室复原（源码全部重写，MIT，仅供学习研究）",
+          "巨魔 / 越狱屏蔽类应用（红果短剧、汽水音乐等）不会被注入；其后台播放混音由其他注入应用侧达成"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/SuperVolume-Re",
+      "log_hint": "诊断日志：/var/mobile/Library/SuperVolumeRe/diag.log（各应用事件汇入同一文件，超 256KB 自动从头重记；反馈时请附上）",
+      "variants": [
+        {
+          "version": "0.1.16-re.8",
+          "date": "2026-12-15",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "iPhone 15 Pro"
+          ],
+          "ios": [
+            "17.2.1"
+          ],
+          "verified": "已验证",
+          "changes": [
+            "首个上架版：三管线独立音量 + 混音 + 胶囊 HUD + 白名单注入守护",
+            "音量键三源呼出 / 双指下滑 / 点空白关闭（触摸层结构隔断不穿透）",
+            "呼出方式双开关（双指下滑 / 音量变化呼出），同屏胶囊上限 7 个可滑动"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "version": "0.1.15-re.1 ~ 0.1.16-re.7",
+          "date": "2026-12-11 ~ 12-14",
+          "status": "未上架（实机迭代）",
+          "notes": [
+            "复原与触摸拦截方案七轮实机迭代，定稿并入 0.1.16-re.8"
+          ]
+        }
+      ],
+      "category": "系统",
+      "section": "系统"
     }
   ]
 }

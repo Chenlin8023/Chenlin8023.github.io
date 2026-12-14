@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64e iphoneos-arm64 iphoneos-arm
 Components: main
 Description: iOS 16–17 越狱插件源；每版标注实机验证状态
-Date: Wed, 09 Dec 2026 18:40:36 UTC
+Date: Mon, 14 Dec 2026 17:18:47 UTC
 MD5Sum:
- ca9419db2ff72fff93102055ab50b9f6 29638 Packages
- f8d4eaaf87da7b475c1ca08eb8b5b0b2 5138 Packages.gz
- 48fd56b5a7d87f929a71df4c04faf249 4572 Packages.xz
+ a0708865b79e73cd509e78c06cb09820 30777 Packages
+ d52949fbc1d6fedb93b379699bc406e2 5441 Packages.gz
+ 8104c723e9160c8ce9c0b3997710453e 4860 Packages.xz
 SHA256:
- 3d303ddbe49d85efd4f2a341a65dc2744c019c60d6f04cd431361d8a949114cc 29638 Packages
- 9ffe5179f7c0418238049097993a2736f2744174203695795f80bc4c528f731d 5138 Packages.gz
- 15ebfdde6f782817a72d3ec040553b490020c4ea91e801bfce8b8a37a437fa90 4572 Packages.xz
+ fe0149bf9e722ed49be986f025d0cacc6671474f7dbb88734686b37d16b72332 30777 Packages
+ b867cf3a66dc1247d1e80c49aeb25c58f0640453b688b752e54c9bf305375455 5441 Packages.gz
+ a10b7bcf0f0660c2489c416d82188f397fd79f55bb9b68d39550bdb57577d09e 4860 Packages.xz

@@ -1,0 +1,152 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#3ea6ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-12-15"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "88 KB"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 每个白名单应用独立音量（AVPlayer / AVAudioPlayer / AudioQueue / RemoteIO 全管线）\n- 混音改写：注入应用与其他应用同时播放互不打断\n- SpringBoard 横排胶囊 HUD：点击调音量、拖动微调、双击静音、显示系统音量读数\n- 呼出方式：双指下滑（可开关）/ 音量变化呼出（可开关）/ Darwin 通知\n- 点任意空白关闭 HUD，触摸不穿透到底层界面\n- 白名单注入守护：改设置自动同步注入名单，无需重打包\n- 同屏最多 7 个胶囊，超出可左右滑动查看"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "兼容性",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "系统"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.1.16-re.8 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "iPhone 15 Pro"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "17.2.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "已验证"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "注意事项",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 实机验证 iPhone 15 Pro / iOS 17.2.1；原生 roothide arm64e，直接安装不过转换器\n- 安装前必须先卸载原版 com.xx.supervolume（同路径双装=双重注入）\n- 为闭源插件 com.xx.supervolume 0.1.15 的行为级净室复原（源码全部重写，MIT，仅供学习研究）\n- 巨魔 / 越狱屏蔽类应用（红果短剧、汽水音乐等）不会被注入；其后台播放混音由其他注入应用侧达成"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.1.16-re.8 · 2026-12-15",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "已验证"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个上架版：三管线独立音量 + 混音 + 胶囊 HUD + 白名单注入守护\n- 音量键三源呼出 / 双指下滑 / 点空白关闭（触摸层结构隔断不穿透）\n- 呼出方式双开关（双指下滑 / 音量变化呼出），同屏胶囊上限 7 个可滑动"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v0.1.16-re.8（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/com.chenlin8023.supervolume.re_0.1.16-re.8_iphoneos-arm64e.deb",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.1.15-re.1 ~ 0.1.16-re.7 · 2026-12-11 ~ 12-14",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "状态",
+          "text": "未上架（实机迭代）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 复原与触摸拦截方案七轮实机迭代，定稿并入 0.1.16-re.8"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "反馈",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "诊断日志：/var/mobile/Library/SuperVolumeRe/diag.log（各应用事件汇入同一文件，超 256KB 自动从头重记；反馈时请附上）"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "项目仓库",
+          "action": "https://github.com/Chenlin8023/SuperVolume-Re",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "提交问题 / 反馈",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}
