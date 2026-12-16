@@ -1033,6 +1033,123 @@
       ],
       "category": "系统",
       "section": "系统"
+    },
+    {
+      "package": "com.dao.milkywayreborn",
+      "display_name": "MilkyWayReborn（窗口化分屏）",
+      "summary": "窗口化分屏插件：长按图标或后台卡片把 App 变成可缩放窗口（原版备份，个人使用）。",
+      "features": [
+        "长按 App 图标菜单，或按住后台程序卡片 1.5 秒，即可将该程序分屏",
+        "红按钮关闭窗口（长按彻底杀死）、黄按钮最小化（长按胶囊彻底杀死）、绿按钮最大化",
+        "原版打包收录，未做改动，仅供个人备份使用"
+      ],
+      "compatibility": {
+        "notes": [
+          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
+          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 MilkyWay Reborn",
+          "依赖 mobilesubstrate；与原 com.milkyway.reborn 冲突"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "variants": [
+        {
+          "version": "1.4",
+          "date": "2026-12-17",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "未单独验证"
+          ],
+          "ios": [
+            "—"
+          ],
+          "verified": "备份收录（个人使用，未实机验证）",
+          "changes": [
+            "备份收录 MilkyWayReborn 1.4 原包（未做改动），仅供个人备份使用"
+          ]
+        }
+      ],
+      "category": "系统",
+      "section": "系统"
+    },
+    {
+      "package": "com.mlgm.pulloverx",
+      "display_name": "PullOver X（悬浮多任务）",
+      "summary": "悬浮多任务窗口工具，基于 Pullover Pro 修改（原版备份，个人使用）。",
+      "features": [
+        "悬浮多任务窗口：将任意 App 以浮窗形式运行",
+        "基于 Pullover Pro 修改，含相机组件与中文设置面板",
+        "原版打包收录，未做改动，仅供个人备份使用"
+      ],
+      "compatibility": {
+        "notes": [
+          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
+          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 mlgm",
+          "依赖 mobilesubstrate、preferenceloader、com.opa334.altlist；与原版 Pullover Pro 冲突并替换"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "variants": [
+        {
+          "version": "2.0",
+          "date": "2026-12-17",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "未单独验证"
+          ],
+          "ios": [
+            "—"
+          ],
+          "verified": "备份收录（个人使用，未实机验证）",
+          "changes": [
+            "备份收录 PullOver X 2.0 原包（未做改动），仅供个人备份使用"
+          ]
+        }
+      ],
+      "category": "系统",
+      "section": "系统"
+    },
+    {
+      "package": "com.sunshinesong.split-view-pro",
+      "display_name": "split view pro（iOS 17 优化版）",
+      "summary": "RootHide 真分屏插件：任意 App 塞进可调大小浮窗，多窗口并行（原版备份，个人使用）。",
+      "features": [
+        "真浮窗分屏：任意 App 在独立浮窗中运行，可拖动、缩放，支持三屏模式",
+        "arc 环形菜单：从屏幕角落滑出，按钮大小与弧半径可调，支持震动反馈",
+        "浮窗增强：极简模式、自动钉住、图钉位置、横竖屏尺寸记忆、桌面唤起",
+        "7 个组件均为 arm64 + arm64e 双架构，带 .roothidepatch 隐根重定向",
+        "原版打包收录，未做改动，仅供个人备份使用"
+      ],
+      "compatibility": {
+        "notes": [
+          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
+          "roothide 原生 arm64e（iphoneos-arm64e），含 .roothidepatch 重定向；作者 kanuo",
+          "Pre-Depends: rootless-compat (>= 0.9)；依赖 mobilesubstrate、preferenceloader、com.opa334.altlist",
+          "与原版 Split View Pro 及 cypwn / jtis / tqm-mos / bvn 改版冲突，安装前先卸载；仅面向 iOS 17 隐根环境"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "variants": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-17",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "未单独验证"
+          ],
+          "ios": [
+            "—"
+          ],
+          "verified": "备份收录（个人使用，未实机验证）",
+          "changes": [
+            "备份收录 split view pro iOS17 优化版 2.1.0 原包（未做改动），仅供个人备份使用"
+          ]
+        }
+      ],
+      "category": "系统",
+      "section": "系统"
     }
   ]
 }
