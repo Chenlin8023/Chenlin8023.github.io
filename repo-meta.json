@@ -1176,7 +1176,7 @@
           "安装或更新后请杀掉目标 App / 注销重开，让键盘进程重新加载；日志：/var/mobile/Library/KeyboardStatusExt.log"
         ]
       },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "repo_url": "https://github.com/Chenlin8023/KeyboardStatus-iOS17",
       "log_hint": "反馈请附：插件版本、机型、iOS 版本、越狱环境、使用的键盘（系统／微信／搜狗）、现象与日志（/var/mobile/Library/KeyboardStatusExt.log）。",
       "variants": [
         {
@@ -1231,7 +1231,7 @@
           "包名 com.wacljcr.keyboardstatus.qq 沿用早期 QQ 测试 id，以保持升级链不断；实际适用不限 QQ"
         ]
       },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "repo_url": "https://github.com/Chenlin8023/KeyboardStatus-iOS17",
       "log_hint": "反馈请附：目标 App 名称与版本、注入方式（TrollFools / JailFools）、机型／iOS／越狱环境、现象、日志（面板「复制日志到剪贴板」）或截图。",
       "variants": [
         {
