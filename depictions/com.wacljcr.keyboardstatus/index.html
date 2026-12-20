@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>键盘下方状态 · Chenlin8023 Repo</title><style>
+:root{--bg:#0b0d10;--card:#14181d;--line:#252b33;--text:#e8edf3;--muted:#93a1b1;--accent:#3ea6ff;--warn:#ffb454;--ok:#7ee0a8}
+*{box-sizing:border-box}
+body{margin:0;padding:34px 18px 64px;background:var(--bg);color:var(--text);
+font:15px/1.7 -apple-system,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.back{color:var(--muted);text-decoration:none;font-size:14px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.3px}
+.sub{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.card h2{font-size:13px;margin:0 0 12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
+.tag.ok{color:var(--ok);border-color:#2c5a41}
+.tag.warn{color:var(--warn);border-color:#5a4526}
+.btn{display:inline-block;padding:9px 16px;border-radius:9px;background:var(--accent);color:#04121f;
+font-weight:600;text-decoration:none;font-size:14px;margin:6px 8px 0 0}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:7px}
+.note{color:var(--muted);font-size:14px}
+.ver{border-top:1px solid var(--line);padding:16px 0}
+.ver:first-of-type{border-top:0;padding-top:0}
+.ver .head{font-weight:600;font-size:16px}
+.ver .date{color:var(--muted);font-size:13px;margin-left:8px}
+.ver .status{font-size:13px;color:var(--accent);margin-top:4px}
+.ver ul{margin-top:8px;color:var(--muted)}
+.shots{display:flex;flex-wrap:wrap;gap:16px}
+.shot{margin:0;flex:0 1 220px;max-width:220px}
+.shot img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+.shot figcaption{color:var(--muted);font-size:13px;line-height:1.5;margin-top:8px}
+footer{color:#5f6b78;font-size:13px;margin-top:26px;text-align:center}
+</style></head>
+<body><div class="wrap">
+<div class="top"><a class="back" href="../../">← 返回 Chenlin8023 Repo</a></div>
+<h1>键盘下方状态</h1>
+<p class="sub">在系统键盘底栏加一排常用按钮，并扩展第三方键盘工具栏。</p>
+<div class="tags"><span class="tag">iphoneos-arm64</span><span class="tag">rootless</span><span class="tag ok">已验证（系统键盘修复）</span><span class="tag">更新 2026-12-20</span></div>
+
+
+<div class="card" id="shots"><h2>截图</h2><div class="shots"><figure class="shot"><img src="../../screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg" alt="实机效果（图为 QQ 直注版）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮为 QQ 版设置入口" loading="lazy"><figcaption>实机效果（图为 QQ 直注版）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮为 QQ 版设置入口</figcaption></figure></div></div>
+<div class="card" id="features"><h2>功能</h2><ul><li>系统键盘下方一排常用按钮：全选、剪切、复制、粘贴、剪贴板历史、短语、光标左右移、短删、全删、撤销、收起键盘、快捷启动、文言文、切换输入法</li><li>按钮可单独开关、拖动排序；工具栏支持单排／双排、图标版／文字版，字号、间距、左右偏移与上下抬高可调</li><li>隐藏地球键（默认开启）：隐藏系统键盘左下角输入法切换键并禁用点击</li><li>新增第三方键盘扩展工具栏（微信键盘、搜狗输入法等扩展进程）：支持剪切、复制、粘贴、光标左右移、短删、全删、收起键盘、切换输入法</li><li>剪贴板历史与文言文转换为本地实现，不联网；验证码／密码等场景自动隐藏，Flutter / React Native 应用不误判</li></ul></div>
+<div class="card" id="compatibility"><h2>兼容性</h2><div class="note"><b>分类：系统</b></div><div class="ver"><div class="head">v1.4.48-3</div><div class="date">2026-12-20 · iphoneos-arm64</div><div class="status">已验证（系统键盘修复）</div><ul><li>机型：iPhone 15 Pro</li><li>验证 iOS：17.2.1</li><li>越狱形态：rootless</li></ul></div><div class="note" style="margin-top:12px"><b>注意事项</b><ul><li>实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin（rootless /var/jb）；arm64 + arm64e FAT</li><li>本包在原版 1.4.48 基础上合并 KeyboardStatusExt 诊断扩展：修复普通 App 键盘上叠加无作用占位遮罩；系统键盘已实机验证，第三方键盘扩展工具栏为新增测试能力（微信／搜狗键盘如不显示请反馈）</li><li>roothide 用户若在 QQ 等被黑名单屏蔽注入的 App 中使用，请安装「键盘下方状态（QQ 直注版）」</li><li>安装或更新后请杀掉目标 App / 注销重开，让键盘进程重新加载；日志：/var/mobile/Library/KeyboardStatusExt.log</li></ul></div></div>
+<div class="card" id="changelog"><h2>更新日志</h2><p class="note">Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。</p><div class="ver"><div class="head">v1.4.48-3</div><div class="date">2026-12-20 · iphoneos-arm64</div><div class="status">已验证（系统键盘修复）</div><ul><li>修复普通 App 键盘上叠加无作用占位遮罩：只对带 textDocumentProxy 的真实键盘扩展挂工具条</li><li>新增 KeyboardStatusExt 扩展：第三方键盘（微信键盘／搜狗输入法）工具栏与诊断日志</li><li>原版 1.4.48 系统键盘工具栏、隐藏地球键、设置面板与本地功能保持不变</li></ul><a class="btn ghost" href="../../debs/com.wacljcr.keyboardstatus_1.4.48-3_iphoneos-arm64.deb">下载 v1.4.48-3（iphoneos-arm64）</a></div></div>
+<div class="card" id="feedback"><h2>反馈</h2>
+<p>反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。</p>
+<p class="note">反馈请附：插件版本、机型、iOS 版本、越狱环境、使用的键盘（系统／微信／搜狗）、现象与日志（/var/mobile/Library/KeyboardStatusExt.log）。</p>
+<a class="btn" href="https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml">提交问题 / 反馈</a>
+<a class="btn ghost" href="https://github.com/Chenlin8023/Chenlin8023.github.io">项目仓库</a>
+</div>
+<footer>Chenlin8023 Repo · <a href="https://github.com/Chenlin8023/Chenlin8023.github.io">https://github.com/Chenlin8023/Chenlin8023.github.io</a></footer>
+</div></body></html>

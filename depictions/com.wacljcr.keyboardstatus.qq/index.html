@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>键盘下方状态（QQ 直注版） · Chenlin8023 Repo</title><style>
+:root{--bg:#0b0d10;--card:#14181d;--line:#252b33;--text:#e8edf3;--muted:#93a1b1;--accent:#3ea6ff;--warn:#ffb454;--ok:#7ee0a8}
+*{box-sizing:border-box}
+body{margin:0;padding:34px 18px 64px;background:var(--bg);color:var(--text);
+font:15px/1.7 -apple-system,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.back{color:var(--muted);text-decoration:none;font-size:14px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.3px}
+.sub{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.card h2{font-size:13px;margin:0 0 12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
+.tag.ok{color:var(--ok);border-color:#2c5a41}
+.tag.warn{color:var(--warn);border-color:#5a4526}
+.btn{display:inline-block;padding:9px 16px;border-radius:9px;background:var(--accent);color:#04121f;
+font-weight:600;text-decoration:none;font-size:14px;margin:6px 8px 0 0}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:7px}
+.note{color:var(--muted);font-size:14px}
+.ver{border-top:1px solid var(--line);padding:16px 0}
+.ver:first-of-type{border-top:0;padding-top:0}
+.ver .head{font-weight:600;font-size:16px}
+.ver .date{color:var(--muted);font-size:13px;margin-left:8px}
+.ver .status{font-size:13px;color:var(--accent);margin-top:4px}
+.ver ul{margin-top:8px;color:var(--muted)}
+.shots{display:flex;flex-wrap:wrap;gap:16px}
+.shot{margin:0;flex:0 1 220px;max-width:220px}
+.shot img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+.shot figcaption{color:var(--muted);font-size:13px;line-height:1.5;margin-top:8px}
+footer{color:#5f6b78;font-size:13px;margin-top:26px;text-align:center}
+</style></head>
+<body><div class="wrap">
+<div class="top"><a class="back" href="../../">← 返回 Chenlin8023 Repo</a></div>
+<h1>键盘下方状态（QQ 直注版）</h1>
+<p class="sub">QQ 直注 dylib：roothide 黑名单下也能在 QQ 键盘显示快捷工具栏。</p>
+<div class="tags"><span class="tag">iphoneos-arm64</span><span class="tag">roothide · 按应用注入</span><span class="tag ok">已验证</span><span class="tag">更新 2026-12-20</span></div>
+
+
+<div class="card" id="shots"><h2>截图</h2><div class="shots"><figure class="shot"><img src="../../screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg" alt="QQ 实机效果：打开键盘后，快捷工具栏显示在空格下方；最右侧齿轮进入设置，也可在空格下方 dock 区域双指双击" loading="lazy"><figcaption>QQ 实机效果：打开键盘后，快捷工具栏显示在空格下方；最右侧齿轮进入设置，也可在空格下方 dock 区域双指双击</figcaption></figure></div></div>
+<div class="card" id="features"><h2>功能</h2><ul><li>直接注入 QQ 进程，绕过 roothide 对 QQ 主进程的 tweak 注入黑名单</li><li>工具条挂在系统键盘 dock：全选、剪切、复制、粘贴、光标左右移、文首／文末、短删、全删、撤销、收起键盘、切换输入法</li><li>隐藏地球键：隐藏系统键盘左侧输入法切换键并禁用点击</li><li>QQ 内设置面板：工具条最右侧齿轮打开，或在打开键盘后、空格下方 dock 区域双指双击打开（不是在其他界面双击）</li><li>面板可调按钮开关／排序、图标或文字样式、字号、间距、左右偏移、上下抬高；修改写入 QQ 本地覆盖，也可一键清除覆盖跟随系统设置</li><li>透明背景直接透出键盘 dock 原生外观；免 CydiaSubstrate，FAT arm64 + arm64e，由 TrollFools / JailFools 注入</li></ul></div>
+<div class="card" id="compatibility"><h2>兼容性</h2><div class="note"><b>分类：系统</b></div><div class="ver"><div class="head">v0.1.1</div><div class="date">2026-12-20 · iphoneos-arm64</div><div class="status">已验证</div><ul><li>机型：iPhone 15 Pro</li><li>验证 iOS：17.2.1</li><li>越狱形态：roothide · 按应用注入</li></ul></div><div class="note" style="margin-top:12px"><b>注意事项</b><ul><li>使用：安装载体包后在 /var/mobile/Documents/KeyboardStatusQQ/ 取 KeyboardStatusQQ.dylib，用 TrollFools / JailFools 注入 QQ，彻底杀掉 QQ 冷启动</li><li>实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide（QQ 主进程被黑名单屏蔽仍可生效）</li><li>QQ 更新后注入会被覆盖，需要重新注入 dylib</li><li>设置入口：打开键盘后工具条最右侧齿轮，或在空格下方 dock 区域双指双击（不是在其他界面双击）</li><li>日志位于 QQ 沙盒 Documents / Library/Caches / tmp 下的 KeyboardStatusQQ.log；面板底部可查看路径并「复制日志到剪贴板」</li><li>载体包本身不自动注入 QQ，不依赖 mobilesubstrate，不要过 RootHide 转换器；与系统设置里的原插件面板共用偏好</li></ul></div></div>
+<div class="card" id="changelog"><h2>更新日志</h2><p class="note">Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。</p><div class="ver"><div class="head">v0.1.1</div><div class="date">2026-12-20 · iphoneos-arm64</div><div class="status">已验证</div><ul><li>首个发布版：QQ 直注 dylib + 载体包（免 substrate，FAT arm64+arm64e）</li><li>工具条背景改为透明，透出键盘 dock 原生外观</li><li>隐藏地球键：按原插件逻辑隐藏最左侧 UIKeyboardDockItemButton 并禁用点击</li><li>QQ 内设置面板（齿轮／空格下方 dock 区域双指双击）与日志多路径落盘、复制到剪贴板</li></ul><a class="btn ghost" href="../../debs/com.wacljcr.keyboardstatus.qq_0.1.1_iphoneos-arm64.deb">下载 v0.1.1（iphoneos-arm64）</a></div></div>
+<div class="card" id="feedback"><h2>反馈</h2>
+<p>反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。</p>
+<p class="note">反馈请附：QQ 版本、注入方式（TrollFools / JailFools）、机型／iOS／越狱环境、现象、日志（面板「复制日志到剪贴板」）或截图。</p>
+<a class="btn" href="https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml">提交问题 / 反馈</a>
+<a class="btn ghost" href="https://github.com/Chenlin8023/Chenlin8023.github.io">项目仓库</a>
+</div>
+<footer>Chenlin8023 Repo · <a href="https://github.com/Chenlin8023/Chenlin8023.github.io">https://github.com/Chenlin8023/Chenlin8023.github.io</a></footer>
+</div></body></html>

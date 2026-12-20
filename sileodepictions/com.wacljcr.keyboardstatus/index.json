@@ -1,0 +1,148 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#3ea6ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-12-20"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "251 KB"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 14,
+          "itemSize": "{220, 477}",
+          "screenshots": [
+            {
+              "url": "https://chenlin8023.github.io/screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg",
+              "accessibilityText": "实机效果（图为 QQ 直注版）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮为 QQ 版设置入口"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 系统键盘下方一排常用按钮：全选、剪切、复制、粘贴、剪贴板历史、短语、光标左右移、短删、全删、撤销、收起键盘、快捷启动、文言文、切换输入法\n- 按钮可单独开关、拖动排序；工具栏支持单排／双排、图标版／文字版，字号、间距、左右偏移与上下抬高可调\n- 隐藏地球键（默认开启）：隐藏系统键盘左下角输入法切换键并禁用点击\n- 新增第三方键盘扩展工具栏（微信键盘、搜狗输入法等扩展进程）：支持剪切、复制、粘贴、光标左右移、短删、全删、收起键盘、切换输入法\n- 剪贴板历史与文言文转换为本地实现，不联网；验证码／密码等场景自动隐藏，Flutter / React Native 应用不误判"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "兼容性",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "系统"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.4.48-3 · iphoneos-arm64",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "iPhone 15 Pro"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "17.2.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "已验证（系统键盘修复）"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "注意事项",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin（rootless /var/jb）；arm64 + arm64e FAT\n- 本包在原版 1.4.48 基础上合并 KeyboardStatusExt 诊断扩展：修复普通 App 键盘上叠加无作用占位遮罩；系统键盘已实机验证，第三方键盘扩展工具栏为新增测试能力（微信／搜狗键盘如不显示请反馈）\n- roothide 用户若在 QQ 等被黑名单屏蔽注入的 App 中使用，请安装「键盘下方状态（QQ 直注版）」\n- 安装或更新后请杀掉目标 App / 注销重开，让键盘进程重新加载；日志：/var/mobile/Library/KeyboardStatusExt.log"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.4.48-3 · 2026-12-20",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "已验证（系统键盘修复）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复普通 App 键盘上叠加无作用占位遮罩：只对带 textDocumentProxy 的真实键盘扩展挂工具条\n- 新增 KeyboardStatusExt 扩展：第三方键盘（微信键盘／搜狗输入法）工具栏与诊断日志\n- 原版 1.4.48 系统键盘工具栏、隐藏地球键、设置面板与本地功能保持不变"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v1.4.48-3（iphoneos-arm64）",
+          "action": "https://chenlin8023.github.io/debs/com.wacljcr.keyboardstatus_1.4.48-3_iphoneos-arm64.deb",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "反馈",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈请附：插件版本、机型、iOS 版本、越狱环境、使用的键盘（系统／微信／搜狗）、现象与日志（/var/mobile/Library/KeyboardStatusExt.log）。"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "项目仓库",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "提交问题 / 反馈",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}
