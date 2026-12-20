@@ -30,7 +30,7 @@
           "screenshots": [
             {
               "url": "https://chenlin8023.github.io/screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg",
-              "accessibilityText": "实机效果（图为 QQ 直注版）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮为 QQ 版设置入口"
+              "accessibilityText": "实机效果（图为 Fools 注入版）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮为 Fools 注入版设置入口"
             }
           ]
         },
@@ -83,7 +83,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin（rootless /var/jb）；arm64 + arm64e FAT\n- 本包在原版 1.4.48 基础上合并 KeyboardStatusExt 诊断扩展：修复普通 App 键盘上叠加无作用占位遮罩；系统键盘已实机验证，第三方键盘扩展工具栏为新增测试能力（微信／搜狗键盘如不显示请反馈）\n- roothide 用户若在 QQ 等被黑名单屏蔽注入的 App 中使用，请安装「键盘下方状态（QQ 直注版）」\n- 安装或更新后请杀掉目标 App / 注销重开，让键盘进程重新加载；日志：/var/mobile/Library/KeyboardStatusExt.log"
+          "markdown": "- 实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin（rootless /var/jb）；arm64 + arm64e FAT\n- 本包在原版 1.4.48 基础上合并 KeyboardStatusExt 诊断扩展：修复普通 App 键盘上叠加无作用占位遮罩；系统键盘已实机验证，第三方键盘扩展工具栏为新增测试能力（微信／搜狗键盘如不显示请反馈）\n- roothide 用户若在 QQ 等被黑名单屏蔽注入的 App 中使用，请安装「键盘下方状态（Fools 注入版）」\n- 安装或更新后请杀掉目标 App / 注销重开，让键盘进程重新加载；日志：/var/mobile/Library/KeyboardStatusExt.log"
         }
       ]
     },

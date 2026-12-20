@@ -25,7 +25,7 @@ https://chenlin8023.github.io/
 | 应用通知小图标（NotifierIcons） | 状态栏 | 0.9.2 | `iphoneos-arm64` | iPhone 15 Pro / iOS 17.2.1 | [notifiericons](https://github.com/Chenlin8023/notifiericons) |
 | Jikan 简体中文语言包 | 语言包 | 1.2.1 | `iphoneos-arm64e` | iPhone 15 Pro / iOS 17.2.1 | [Jikan](https://github.com/Chenlin8023/Jikan) |
 | 键盘下方状态（含第三方键盘扩展） | 系统 | 1.4.48-3 | `iphoneos-arm64` | 系统键盘已实机验证；第三方键盘扩展待确认（iPhone 15 Pro / iOS 17.2.1） | [源站仓库](https://github.com/Chenlin8023/Chenlin8023.github.io) |
-| 键盘下方状态（QQ 直注版） | 系统 | 0.1.1 | `iphoneos-arm64` | iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide | [源站仓库](https://github.com/Chenlin8023/Chenlin8023.github.io) |
+| 键盘下方状态（Fools 注入版） | 系统 | 0.1.1 | `iphoneos-arm64` | iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide | [源站仓库](https://github.com/Chenlin8023/Chenlin8023.github.io) |
 
 > 分类按插件**生效场景**：系统（工具箱 / 音量 / 安全 / 泄漏治理）、锁屏、状态栏、语言包。
 > 分类同步写入 Packages 的 `Section` 字段（Sileo 按此归组）与插件详情页；
@@ -33,7 +33,7 @@ https://chenlin8023.github.io/
 
 ### 关键说明
 
-- **键盘下方状态**：`com.wacljcr.keyboardstatus` 1.4.48-3 在系统键盘工具栏基础上合并 `KeyboardStatusExt` 第三方键盘扩展支持与诊断日志（系统键盘已实机验证；微信／搜狗第三方键盘工具栏为新增测试能力）。QQ 等被 roothide 黑名单屏蔽 tweak 注入的 App 请使用 `com.wacljcr.keyboardstatus.qq` 0.1.1 直注 dylib：安装载体包后取 `/var/mobile/Documents/KeyboardStatusQQ/KeyboardStatusQQ.dylib`，用 TrollFools / JailFools 注入 QQ；打开键盘后设置入口为工具条最右齿轮，或在空格下方 dock 区域双指双击（不是在其他界面双击）。
+- **键盘下方状态**：`com.wacljcr.keyboardstatus` 1.4.48-3 在系统键盘工具栏基础上合并 `KeyboardStatusExt` 第三方键盘扩展支持与诊断日志（系统键盘已实机验证；微信／搜狗第三方键盘工具栏为新增测试能力）。`com.wacljcr.keyboardstatus.qq` 0.1.1（Fools 注入版，文件名/包名沿用早期 QQ 命名但**不限 QQ**）适用于 QQ、银行类、巨魔安装 App 等任意 tweak 注入不生效的 App：安装载体包后取 `/var/mobile/Documents/KeyboardStatusQQ/KeyboardStatusQQ.dylib`，用 TrollFools / JailFools 注入目标 App；打开键盘后设置入口为工具条最右齿轮，或在空格下方 dock 区域双指双击（不是在其他界面双击）。
 
 - **Solo1.0.1优化（1.0.1-23）**：`com.chenlin8023.solo.full` 把官方 Solo 1.0.1 与 Solo+ 增强层
   合成单包，`Conflicts/Replaces: com.oakstheawesome.solo, com.chenlin8023.soloplus`——
