@@ -1343,6 +1343,46 @@
       ],
       "category": "系统",
       "section": "系统"
+    },
+    {
+      "package": "com.ojbkclub.petdfy",
+      "display_name": "大大肥鱼（PetDFY 桌宠）",
+      "summary": "内置 494 张 PNG 与九套新增服装的大肥鱼 PetDFY 整合包，统一显示名称并移除设置控件流光（原版备份，个人使用）。",
+      "features": [
+        "内置 494 张 PNG 与 3 个 JSON 素材，统一显示名称",
+        "已内置九套新增服装：贝雷帽 / 罗森店员 / 贝壳 / 针织衫 / 连帽衫 / 饭团 / 偶像 / 魔女 / 黄毛绒",
+        "系统原始大小开关；移除设置控件与菜单开关流光，修复菜单标签",
+        "原版打包收录，未做改动，仅供个人备份使用"
+      ],
+      "compatibility": {
+        "notes": [
+          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
+          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 一休哥",
+          "原包 control 注明：原有授权规则不变；离线静态验证通过，实际渲染与越狱环境兼容性待真机确认",
+          "依赖 mobilesubstrate、firmware (>= 16.0)；与原 com.ojbkclub.petdfy.inputskin 冲突"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "variants": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "未单独验证"
+          ],
+          "ios": [
+            "—"
+          ],
+          "verified": "备份收录（个人使用，未实机验证）",
+          "changes": [
+            "备份收录 大大肥鱼 1.0.0 原包（未做改动），仅供个人备份使用"
+          ]
+        }
+      ],
+      "category": "桌宠",
+      "section": "桌宠"
     }
   ]
 }

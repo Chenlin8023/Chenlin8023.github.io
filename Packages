@@ -12,7 +12,7 @@ Description: 锁屏时钟显示实时秒数，字号与位置可调。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/LSTimeSeconds-iOS17
 Homepage: https://github.com/Chenlin8023/LSTimeSeconds-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds.roothide/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds.roothide/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.sini921.lstimeseconds.roothide/index.html
 Filename: debs/com.sini921.lstimeseconds.roothide_0.0.7-1_iphoneos-arm64e.deb
 Size: 39670
@@ -34,7 +34,7 @@ Description: 锁屏时钟显示实时秒数，字号与位置可调（rootless �
  实机验证：iPhone 14 Pro / iOS 16.0.3
  项目仓库：https://github.com/Chenlin8023/LSTimeSeconds-iOS17
 Homepage: https://github.com/Chenlin8023/LSTimeSeconds-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.sini921.lstimeseconds/index.html
 Filename: debs/com.sini921.lstimeseconds_0.0.7-5_iphoneos-arm64.deb
 Size: 38494
@@ -56,7 +56,7 @@ Description: 锁屏时钟显示实时秒数，字号与位置可调（rootless �
  实机验证：iPhone 14 Pro / iOS 16.0.3
  项目仓库：https://github.com/Chenlin8023/LSTimeSeconds-iOS17
 Homepage: https://github.com/Chenlin8023/LSTimeSeconds-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.sini921.lstimeseconds/index.html
 Filename: debs/com.sini921.lstimeseconds_0.0.7-4_iphoneos-arm64.deb
 Size: 38302
@@ -78,7 +78,7 @@ Description: 锁屏时钟显示实时秒数，字号与位置可调（rootless �
  实机验证：未单独验证
  项目仓库：https://github.com/Chenlin8023/LSTimeSeconds-iOS17
 Homepage: https://github.com/Chenlin8023/LSTimeSeconds-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sini921.lstimeseconds/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.sini921.lstimeseconds/index.html
 Filename: debs/com.sini921.lstimeseconds_0.0.7-2_iphoneos-arm64.deb
 Size: 38280
@@ -98,7 +98,7 @@ Description: 按应用注入的应用锁：6 位密码 + Face ID / 触控 ID。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/AppLockPlus
 Homepage: https://github.com/Chenlin8023/AppLockPlus
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.applockplus.refactored/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.applockplus.refactored/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.applockplus.refactored/index.html
 Filename: debs/com.applockplus.refactored_0.4.2-1_iphoneos-arm64e.deb
 Size: 36316
@@ -121,7 +121,7 @@ Description: Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。
  实机验证：实机验收；iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/SoloPlus
 Homepage: https://github.com/Chenlin8023/SoloPlus
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.solo.full/index.html
 Filename: debs/com.chenlin8023.solo.full_1.0.1-41_iphoneos-arm64.deb
 Size: 465068
@@ -144,7 +144,7 @@ Description: Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。
  实机验证：双机实机验收；iPhone 15 Pro、iPhone 14 Pro Max / iOS 17.2.1、16.5
  项目仓库：https://github.com/Chenlin8023/SoloPlus
 Homepage: https://github.com/Chenlin8023/SoloPlus
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.solo.full/index.html
 Filename: debs/com.chenlin8023.solo.full_1.0.1-24_iphoneos-arm64.deb
 Size: 457312
@@ -167,7 +167,7 @@ Description: Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。
  实机验证：双机实机验收；iPhone 15 Pro、iPhone 14 Pro Max / iOS 17.2.1、16.5
  项目仓库：https://github.com/Chenlin8023/SoloPlus
 Homepage: https://github.com/Chenlin8023/SoloPlus
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.solo.full/index.html
 Filename: debs/com.chenlin8023.solo.full_1.0.1-23_iphoneos-arm64.deb
 Size: 457240
@@ -190,7 +190,7 @@ Description: Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。
  实机验证：待实机确认；iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/SoloPlus
 Homepage: https://github.com/Chenlin8023/SoloPlus
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.solo.full/index.html
 Filename: debs/com.chenlin8023.solo.full_1.0.1-16_iphoneos-arm64.deb
 Size: 451316
@@ -213,7 +213,7 @@ Description: Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。
  实机验证：待实机确认；iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/SoloPlus
 Homepage: https://github.com/Chenlin8023/SoloPlus
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.solo.full/index.html
 Filename: debs/com.chenlin8023.solo.full_1.0.1-2_iphoneos-arm64.deb
 Size: 448728
@@ -236,7 +236,7 @@ Description: Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。
  实机验证：组成件已验证；iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/SoloPlus
 Homepage: https://github.com/Chenlin8023/SoloPlus
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.solo.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.solo.full/index.html
 Filename: debs/com.chenlin8023.solo.full_1.0.1-1_iphoneos-arm64.deb
 Size: 442776
@@ -257,7 +257,7 @@ Description: 状态栏显示选中应用的通知小图标，有未读才出现�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/notifiericons
 Homepage: https://github.com/Chenlin8023/notifiericons
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.notifiericons/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.notifiericons/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.notifiericons/index.html
 Filename: debs/com.chenlin8023.notifiericons_0.9.2_iphoneos-arm64.deb
 Size: 39836
@@ -279,7 +279,7 @@ Description: SpringBoard 端口泄漏观测与止血工具。
  实机验证：待确认（2.0.14 已验证）；iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/CallAssist-PortLeak
 Homepage: https://github.com/Chenlin8023/CallAssist-PortLeak
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.callassistportleak/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.callassistportleak/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.local.callassistportleak/index.html
 Filename: debs/com.local.callassistportleak_2.1.0_iphoneos-arm64e.deb
 Size: 20182
@@ -302,7 +302,7 @@ Description: 每个 App 独立音量，多 App 同时播放互不打断。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/VolumeManager-iOS17
 Homepage: https://github.com/Chenlin8023/VolumeManager-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.local.volmanaudioqueue.full/index.html
 Filename: debs/com.local.volmanaudioqueue.full_2.0.4_iphoneos-arm64.deb
 Size: 141772
@@ -325,7 +325,7 @@ Description: 每个 App 独立音量，多 App 同时播放互不打断。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/VolumeManager-iOS17
 Homepage: https://github.com/Chenlin8023/VolumeManager-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.local.volmanaudioqueue.full/index.html
 Filename: debs/com.local.volmanaudioqueue.full_2.0.3_iphoneos-arm64.deb
 Size: 141866
@@ -348,7 +348,7 @@ Description: 每个 App 独立音量，多 App 同时播放互不打断。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/VolumeManager-iOS17
 Homepage: https://github.com/Chenlin8023/VolumeManager-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.local.volmanaudioqueue.full/index.html
 Filename: debs/com.local.volmanaudioqueue.full_1.3.4_iphoneos-arm64.deb
 Size: 173972
@@ -370,7 +370,7 @@ Description: 每个 App 独立音量，多 App 同时播放互不打断。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/VolumeManager-iOS17
 Homepage: https://github.com/Chenlin8023/VolumeManager-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.local.volmanaudioqueue.full/index.html
 Filename: debs/com.local.volmanaudioqueue.full_1.3.0_iphoneos-arm64.deb
 Size: 192910
@@ -393,7 +393,7 @@ Description: 每个 App 独立音量，多 App 同时播放互不打断。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/VolumeManager-iOS17
 Homepage: https://github.com/Chenlin8023/VolumeManager-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.full/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.local.volmanaudioqueue.full/index.html
 Filename: debs/com.local.volmanaudioqueue.full_1.2.0_iphoneos-arm64.deb
 Size: 191328
@@ -413,7 +413,7 @@ Description: 音量管理器 dylib 注入版：摇一摇唤出音量弹窗，App
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/VolumeManager-iOS17
 Homepage: https://github.com/Chenlin8023/VolumeManager-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.dylib/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.local.volmanaudioqueue.dylib/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.local.volmanaudioqueue.dylib/index.html
 Filename: debs/com.local.volmanaudioqueue.dylib_2.1.4_iphoneos-arm64.deb
 Size: 39346
@@ -434,7 +434,7 @@ Description: 锁屏实时显示充满电所需时间预估。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/Jikan
 Homepage: https://github.com/Chenlin8023/Jikan
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/moe.waru.jikan/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/moe.waru.jikan/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/moe.waru.jikan/index.html
 Filename: debs/moe.waru.jikan_1.2.1-1+debug_iphoneos-arm64e.deb
 Size: 430892
@@ -455,7 +455,7 @@ Description: 锁屏实时显示充满电所需时间预估。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/Jikan
 Homepage: https://github.com/Chenlin8023/Jikan
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/moe.waru.jikan/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/moe.waru.jikan/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/moe.waru.jikan/index.html
 Filename: debs/moe.waru.jikan_1.2.0_iphoneos-arm64e.deb
 Size: 389656
@@ -475,7 +475,7 @@ Description: Jikan 简体中文语言包（纯数据包）。
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/Jikan
 Homepage: https://github.com/Chenlin8023/Jikan
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/moe.waru.jikan.lang.zh-hans/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/moe.waru.jikan.lang.zh-hans/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/moe.waru.jikan.lang.zh-hans/index.html
 Filename: debs/moe.waru.jikan.lang.zh-hans_1.2.1_iphoneos-arm64e.deb
 Size: 3504
@@ -499,7 +499,7 @@ Description: MUtool(rootless) 授权破解版：免授权码安装即用，功�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/muzikeji
 Homepage: https://github.com/muzikeji
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/byg.iosios.net.mutool/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/byg.iosios.net.mutool/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/byg.iosios.net.mutool/index.html
 Filename: debs/byg.iosios.net.mutool_2.2.95-2_iphoneos-arm64.deb
 Size: 1148164
@@ -523,7 +523,7 @@ Description: MUtool(rootless) 授权破解版：免授权码安装即用，功�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/muzikeji
 Homepage: https://github.com/muzikeji
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/byg.iosios.net.mutool/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/byg.iosios.net.mutool/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/byg.iosios.net.mutool/index.html
 Filename: debs/byg.iosios.net.mutool_2.2.80-13_iphoneos-arm64.deb
 Size: 906648
@@ -546,7 +546,7 @@ Description: MUtool(roothide) 授权破解版：免授权码安装即用，功�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/muzikeji
 Homepage: https://github.com/muzikeji
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.muzi.mutool/index.html
 Filename: debs/com.muzi.mutool_2.2.95-1_iphoneos-arm64e.deb
 Size: 1139516
@@ -569,7 +569,7 @@ Description: MUtool(roothide) 授权破解版：免授权码安装即用，功�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/muzikeji
 Homepage: https://github.com/muzikeji
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.muzi.mutool/index.html
 Filename: debs/com.muzi.mutool_2.2.89-2_iphoneos-arm64e.deb
 Size: 919624
@@ -592,7 +592,7 @@ Description: MUtool(roothide) 授权破解版：免授权码安装即用，功�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/muzikeji
 Homepage: https://github.com/muzikeji
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.muzi.mutool/index.html
 Filename: debs/com.muzi.mutool_2.2.89-1_iphoneos-arm64e.deb
 Size: 921952
@@ -615,7 +615,7 @@ Description: MUtool(roothide) 授权破解版：免授权码安装即用，功�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/muzikeji
 Homepage: https://github.com/muzikeji
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.muzi.mutool/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.muzi.mutool/index.html
 Filename: debs/com.muzi.mutool_2.1.66-1_iphoneos-arm64e.deb
 Size: 1416936
@@ -637,7 +637,7 @@ Description: 大肥鱼 PetDFY 1.2.1 全功能版：语音输入不再自动结�
  实机验证：备份收录（原作未改动）；iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/PetDFY-merged
 Homepage: https://github.com/Chenlin8023/PetDFY-merged
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.rein.petdfyvoice/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.rein.petdfyvoice/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.rein.petdfyvoice/index.html
 Filename: debs/com.rein.petdfyvoice_1.2.1-3_iphoneos-arm64e.deb
 Size: 1930168
@@ -659,7 +659,7 @@ Description: 蓝发鲸尾女仆桌宠：常驻主屏幕与 App 之上，单击�
  实机验证：备份收录（原作未改动）；iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/Dafeiyu-Pet-actions
 Homepage: https://github.com/Chenlin8023/Dafeiyu-Pet-actions
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.minis.dafeiyupet/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.minis.dafeiyupet/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.minis.dafeiyupet/index.html
 Filename: debs/com.minis.dafeiyupet_1.7.2_iphoneos-arm64e.deb
 Size: 706640
@@ -681,7 +681,7 @@ Description: 每个应用独立音量与混音的 SpringBoard HUD，复原自 co
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/SuperVolume-Re
 Homepage: https://github.com/Chenlin8023/SuperVolume-Re
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.supervolume.re/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.chenlin8023.supervolume.re/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.chenlin8023.supervolume.re/index.html
 Filename: debs/com.chenlin8023.supervolume.re_0.1.16-re.8_iphoneos-arm64e.deb
 Size: 89732
@@ -703,7 +703,7 @@ Description: 窗口化分屏插件：长按图标或后台卡片把 App 变成�
  实机验证：备份收录（个人使用，未实机验证）；未单独验证 / iOS —
  项目仓库：https://github.com/Chenlin8023/Chenlin8023.github.io
 Homepage: https://github.com/Chenlin8023/Chenlin8023.github.io
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.dao.milkywayreborn/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.dao.milkywayreborn/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.dao.milkywayreborn/index.html
 Filename: debs/com.dao.milkywayreborn_1.4_iphoneos-arm64e.deb
 Size: 49220
@@ -728,7 +728,7 @@ Description: 悬浮多任务窗口工具，基于 Pullover Pro 修改（原版�
  实机验证：备份收录（个人使用，未实机验证）；未单独验证 / iOS —
  项目仓库：https://github.com/Chenlin8023/Chenlin8023.github.io
 Homepage: https://github.com/Chenlin8023/Chenlin8023.github.io
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.mlgm.pulloverx/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.mlgm.pulloverx/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.mlgm.pulloverx/index.html
 Filename: debs/com.mlgm.pulloverx_2.0_iphoneos-arm64e.deb
 Size: 579980
@@ -751,7 +751,7 @@ Description: RootHide 真分屏插件：任意 App 塞进可调大小浮窗，�
  实机验证：备份收录（个人使用，未实机验证）；未单独验证 / iOS —
  项目仓库：https://github.com/Chenlin8023/Chenlin8023.github.io
 Homepage: https://github.com/Chenlin8023/Chenlin8023.github.io
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sunshinesong.split-view-pro/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.sunshinesong.split-view-pro/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.sunshinesong.split-view-pro/index.html
 Filename: debs/com.sunshinesong.split-view-pro_2.1.0_iphoneos-a.deb
 Size: 2553722
@@ -772,7 +772,7 @@ Description: 在系统键盘底栏加一排常用按钮，并扩展第三方键�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/KeyboardStatus-iOS17
 Homepage: https://github.com/Chenlin8023/KeyboardStatus-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.wacljcr.keyboardstatus/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.wacljcr.keyboardstatus/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.wacljcr.keyboardstatus/index.html
 Filename: debs/com.wacljcr.keyboardstatus_1.4.48-3_iphoneos-arm64.deb
 Size: 257000
@@ -792,7 +792,7 @@ Description: Fools 注入版 dylib：适用于 QQ 等越狱插件不生效的 Ap
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/KeyboardStatus-iOS17
 Homepage: https://github.com/Chenlin8023/KeyboardStatus-iOS17
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.wacljcr.keyboardstatus.qq/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.wacljcr.keyboardstatus.qq/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.wacljcr.keyboardstatus.qq/index.html
 Filename: debs/com.wacljcr.keyboardstatus.qq_0.1.1_iphoneos-arm64.deb
 Size: 29148
@@ -814,7 +814,7 @@ Description: 通过 URL 链接或控制中心模块（PicsewCC）启动滚动长
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/Chenlin8023.github.io
 Homepage: https://github.com/Chenlin8023/Chenlin8023.github.io
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.ntonia.scrollshotcc/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.ntonia.scrollshotcc/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/com.ntonia.scrollshotcc/index.html
 Filename: debs/com.ntonia.scrollshotcc_1.1.2_iphoneos-arm64e.deb
 Size: 31638662
@@ -837,9 +837,31 @@ Description: BioProtect 4.6-222+debug roothide 共存修复版（fix1）：修�
  实机验证：iPhone 15 Pro / iOS 17.2.1
  项目仓库：https://github.com/Chenlin8023/Chenlin8023.github.io
 Homepage: https://github.com/Chenlin8023/Chenlin8023.github.io
-SileoDepiction: https://chenlin8023.github.io/sileodepictions/net.limneos.bioprotectxs/index.json?v=202612252103
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/net.limneos.bioprotectxs/index.json?v=202612252240
 Depiction: https://chenlin8023.github.io/depictions/net.limneos.bioprotectxs/index.html
 Filename: debs/net.limneos.bioprotectxs_4.6-222+debug.fix1_iphoneos-arm64e.deb
 Size: 666796
 SHA256: 01dd10e93155efbd0508f134cedda36ec0f01849b73ba55c45b7196e0ddb477e
 MD5sum: 3c73226eeef317afe3afc86cac70a4a9
+
+Package: com.ojbkclub.petdfy
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Icon: data:image/png;base64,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
+Maintainer: 一休哥
+Author: 一休哥
+Section: 桌宠
+Depends: mobilesubstrate, firmware (>= 16.0)
+Conflicts: com.ojbkclub.petdfy.inputskin
+Name: 大大肥鱼（PetDFY 桌宠）
+Priority: optional
+Description: 内置 494 张 PNG 与九套新增服装的大肥鱼 PetDFY 整合包，统一显示名称并移除设置控件流光（原版备份，个人使用）。
+ 实机验证：备份收录（个人使用，未实机验证）；未单独验证 / iOS —
+ 项目仓库：https://github.com/Chenlin8023/Chenlin8023.github.io
+Homepage: https://github.com/Chenlin8023/Chenlin8023.github.io
+SileoDepiction: https://chenlin8023.github.io/sileodepictions/com.ojbkclub.petdfy/index.json?v=202612252240
+Depiction: https://chenlin8023.github.io/depictions/com.ojbkclub.petdfy/index.html
+Filename: debs/dadafeiyu_1.0.0_iphoneos-arm64e.deb
+Size: 27355796
+SHA256: 40cd63c821c0c76072cc2acbd715d6c99ffbbcb66fd82a5cd125d19c28b16dc1
+MD5sum: d7608b5534067af8c6b5fdcae6e03552

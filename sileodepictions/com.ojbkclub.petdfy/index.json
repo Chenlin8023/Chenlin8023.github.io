@@ -1,0 +1,133 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#3ea6ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-12-25"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "26.1 MB"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 内置 494 张 PNG 与 3 个 JSON 素材，统一显示名称\n- 已内置九套新增服装：贝雷帽 / 罗森店员 / 贝壳 / 针织衫 / 连帽衫 / 饭团 / 偶像 / 魔女 / 黄毛绒\n- 系统原始大小开关；移除设置控件与菜单开关流光，修复菜单标签\n- 原版打包收录，未做改动，仅供个人备份使用"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "兼容性",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "桌宠"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "未单独验证"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "—"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "备份收录（个人使用，未实机验证）"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "注意事项",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 备份收录：原作未改动，仅供个人备份使用，未实机验证\n- roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 一休哥\n- 原包 control 注明：原有授权规则不变；离线静态验证通过，实际渲染与越狱环境兼容性待真机确认\n- 依赖 mobilesubstrate、firmware (>= 16.0)；与原 com.ojbkclub.petdfy.inputskin 冲突"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0 · 2026-12-25",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "备份收录（个人使用，未实机验证）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 备份收录 大大肥鱼 1.0.0 原包（未做改动），仅供个人备份使用"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v1.0.0（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/dadafeiyu_1.0.0_iphoneos-arm64e.deb",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "反馈",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "项目仓库",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "提交问题 / 反馈",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}
