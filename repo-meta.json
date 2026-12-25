@@ -1256,6 +1256,93 @@
       ],
       "category": "系统",
       "section": "系统"
+    },
+    {
+      "package": "com.ntonia.scrollshotcc",
+      "display_name": "滚动长截图（RootHide）",
+      "summary": "通过 URL 链接或控制中心模块（PicsewCC）启动滚动长截图（原版备份，个人使用；已实机验证与 BioProtect 4.6 fix1 共存）。",
+      "features": [
+        "启动方式：URL 链接与控制中心模块（PicsewCC）",
+        "支持模块素材更换；内置 Picsew 套壳素材 204 套",
+        "RootHide 原生 arm64e（iphoneos-arm64e）包；依赖 mobilesubstrate、com.opa334.ccsupport、firmware (>= 15.0)",
+        "原版打包收录，未做改动，仅供个人备份使用"
+      ],
+      "compatibility": {
+        "notes": [
+          "备份收录：原作未改动（作者 Ntonia），仅供个人备份使用",
+          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器",
+          "已实机验证与 BioProtect 4.6-222+debug.fix1 共存；原版 BioProtect（4.6-222+debug 及旧 4.7 搬运包）点 PicsewCC 控制中心开关会崩 SpringBoard，必须使用 fix1",
+          "依赖 CCSupport（com.opa334.ccsupport）提供控制中心模块支持"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "variants": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-25",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "iPhone 15 Pro"
+          ],
+          "ios": [
+            "17.2.1"
+          ],
+          "verified": "已验证（与 BioProtect 4.6 fix1 共存）",
+          "changes": [
+            "备份收录 滚动长截图 1.1.2 RootHide 原包（未做改动），仅供个人备份使用",
+            "实机验证可与 BioProtect 4.6-222+debug.fix1 共存（控制中心 PicsewCC 开关正常）"
+          ]
+        }
+      ],
+      "category": "系统",
+      "section": "系统"
+    },
+    {
+      "package": "net.limneos.bioprotectxs",
+      "display_name": "BioProtect 4.6（roothide · 共存修复版 fix1）",
+      "summary": "BioProtect 4.6-222+debug roothide 共存修复版（fix1）：修复控制中心开关与设置回前台闪退；自行安装limneso crack 插件解锁授权。",
+      "features": [
+        "基于 BioProtect (iOS 14 to 17) (roothide) 4.6-222+debug 原包修改，Package 名不变",
+        "修复 1：点 PicsewCC / 滚动长截图等控制中心开关时 SpringBoard 崩溃（-[CCUIToggleModule setSelected:] hook 无条件调用 contextModuleContext；补丁改为直通原实现）",
+        "修复 2：设置页退后台再回前台时 Preferences 崩溃（-[BioProtectPrefsListController specifiers] 空数组硬编码 insertObject:atIndex:7/9；补丁改为 addObject 追加）",
+        "arm64 + arm64e 双切片已打补丁并 ldid 重签，保留原包全部保护功能与设置面板",
+        "自行安装limneso crack 插件解锁授权"
+      ],
+      "compatibility": {
+        "notes": [
+          "自行安装limneso crack 插件解锁授权（该 4.6 版本需要额外授权破解插件，否则无法激活）",
+          "已实机验证与滚动长截图 1.1.2（RootHide）共存；iPhone 15 Pro / iOS 17.2.1",
+          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；依赖 mobilesubstrate、preferenceloader",
+          "修改说明：仅替换 BioProtect.dylib（跳过 setSelected 保护分支）与 BioProtectPrefs（4 处 insertObject:atIndex: 改 addObject），其余文件逐字节未动",
+          "控制中心项目上锁（setSelected hook）不再生效；其余保护功能不变",
+          "与旧 rootless/搬运版 BioProtect（如 org.mr.bioprotectxs-rootless）不要共存；安装前先卸载旧包，装完注销/重启 SpringBoard 使其重新加载修复后的 dylib"
+        ]
+      },
+      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+      "variants": [
+        {
+          "version": "4.6-222+debug.fix1",
+          "date": "2026-12-25",
+          "arch": "iphoneos-arm64e",
+          "jailbreak": "roothide 原生",
+          "devices": [
+            "iPhone 15 Pro"
+          ],
+          "ios": [
+            "17.2.1"
+          ],
+          "verified": "已验证（与滚动长截图共存）",
+          "changes": [
+            "基于 4.6-222+debug roothide 原包；修复 -[CCUIToggleModule setSelected:] hook 在点击 PicsewCC 等控制中心开关时调用 contextModuleContext 导致 SpringBoard 崩溃（改为直通原实现）",
+            "修复 -[BioProtectPrefsListController specifiers] 空数组上 insertObject:atIndex:7/9 越界导致设置回前台刷新崩溃（4 处改为 addObject 追加；正常布局不变）",
+            "arm64 + arm64e 双切片补丁 + ldid 重签；版本号 4.6-222+debug.fix1（高于原版，可覆盖升级）",
+            "自行安装limneso crack 插件解锁授权"
+          ]
+        }
+      ],
+      "category": "系统",
+      "section": "系统"
     }
   ]
 }

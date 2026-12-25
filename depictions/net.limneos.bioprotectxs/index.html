@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioProtect 4.6（roothide · 共存修复版 fix1） · Chenlin8023 Repo</title><style>
+:root{--bg:#0b0d10;--card:#14181d;--line:#252b33;--text:#e8edf3;--muted:#93a1b1;--accent:#3ea6ff;--warn:#ffb454;--ok:#7ee0a8}
+*{box-sizing:border-box}
+body{margin:0;padding:34px 18px 64px;background:var(--bg);color:var(--text);
+font:15px/1.7 -apple-system,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.back{color:var(--muted);text-decoration:none;font-size:14px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.3px}
+.sub{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.card h2{font-size:13px;margin:0 0 12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
+.tag.ok{color:var(--ok);border-color:#2c5a41}
+.tag.warn{color:var(--warn);border-color:#5a4526}
+.btn{display:inline-block;padding:9px 16px;border-radius:9px;background:var(--accent);color:#04121f;
+font-weight:600;text-decoration:none;font-size:14px;margin:6px 8px 0 0}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:7px}
+.note{color:var(--muted);font-size:14px}
+.ver{border-top:1px solid var(--line);padding:16px 0}
+.ver:first-of-type{border-top:0;padding-top:0}
+.ver .head{font-weight:600;font-size:16px}
+.ver .date{color:var(--muted);font-size:13px;margin-left:8px}
+.ver .status{font-size:13px;color:var(--accent);margin-top:4px}
+.ver ul{margin-top:8px;color:var(--muted)}
+.shots{display:flex;flex-wrap:wrap;gap:16px}
+.shot{margin:0;flex:0 1 220px;max-width:220px}
+.shot img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+.shot figcaption{color:var(--muted);font-size:13px;line-height:1.5;margin-top:8px}
+footer{color:#5f6b78;font-size:13px;margin-top:26px;text-align:center}
+</style></head>
+<body><div class="wrap">
+<div class="top"><a class="back" href="../../">← 返回 Chenlin8023 Repo</a></div>
+<h1>BioProtect 4.6（roothide · 共存修复版 fix1）</h1>
+<p class="sub">BioProtect 4.6-222+debug roothide 共存修复版（fix1）：修复控制中心开关与设置回前台闪退；自行安装limneso crack 插件解锁授权。</p>
+<div class="tags"><span class="tag">iphoneos-arm64e</span><span class="tag">roothide 原生</span><span class="tag ok">已验证（与滚动长截图共存）</span><span class="tag">更新 2026-12-25</span></div>
+
+
+
+<div class="card" id="features"><h2>功能</h2><ul><li>基于 BioProtect (iOS 14 to 17) (roothide) 4.6-222+debug 原包修改，Package 名不变</li><li>修复 1：点 PicsewCC / 滚动长截图等控制中心开关时 SpringBoard 崩溃（-[CCUIToggleModule setSelected:] hook 无条件调用 contextModuleContext；补丁改为直通原实现）</li><li>修复 2：设置页退后台再回前台时 Preferences 崩溃（-[BioProtectPrefsListController specifiers] 空数组硬编码 insertObject:atIndex:7/9；补丁改为 addObject 追加）</li><li>arm64 + arm64e 双切片已打补丁并 ldid 重签，保留原包全部保护功能与设置面板</li><li>自行安装limneso crack 插件解锁授权</li></ul></div>
+<div class="card" id="compatibility"><h2>兼容性</h2><div class="note"><b>分类：系统</b></div><div class="ver"><div class="head">v4.6-222+debug.fix1</div><div class="date">2026-12-25 · iphoneos-arm64e</div><div class="status">已验证（与滚动长截图共存）</div><ul><li>机型：iPhone 15 Pro</li><li>验证 iOS：17.2.1</li><li>越狱形态：roothide 原生</li></ul></div><div class="note" style="margin-top:12px"><b>注意事项</b><ul><li>自行安装limneso crack 插件解锁授权（该 4.6 版本需要额外授权破解插件，否则无法激活）</li><li>已实机验证与滚动长截图 1.1.2（RootHide）共存；iPhone 15 Pro / iOS 17.2.1</li><li>roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；依赖 mobilesubstrate、preferenceloader</li><li>修改说明：仅替换 BioProtect.dylib（跳过 setSelected 保护分支）与 BioProtectPrefs（4 处 insertObject:atIndex: 改 addObject），其余文件逐字节未动</li><li>控制中心项目上锁（setSelected hook）不再生效；其余保护功能不变</li><li>与旧 rootless/搬运版 BioProtect（如 org.mr.bioprotectxs-rootless）不要共存；安装前先卸载旧包，装完注销/重启 SpringBoard 使其重新加载修复后的 dylib</li></ul></div></div>
+<div class="card" id="changelog"><h2>更新日志</h2><p class="note">Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。</p><div class="ver"><div class="head">v4.6-222+debug.fix1</div><div class="date">2026-12-25 · iphoneos-arm64e</div><div class="status">已验证（与滚动长截图共存）</div><ul><li>基于 4.6-222+debug roothide 原包；修复 -[CCUIToggleModule setSelected:] hook 在点击 PicsewCC 等控制中心开关时调用 contextModuleContext 导致 SpringBoard 崩溃（改为直通原实现）</li><li>修复 -[BioProtectPrefsListController specifiers] 空数组上 insertObject:atIndex:7/9 越界导致设置回前台刷新崩溃（4 处改为 addObject 追加；正常布局不变）</li><li>arm64 + arm64e 双切片补丁 + ldid 重签；版本号 4.6-222+debug.fix1（高于原版，可覆盖升级）</li><li>自行安装limneso crack 插件解锁授权</li></ul><a class="btn ghost" href="../../debs/net.limneos.bioprotectxs_4.6-222+debug.fix1_iphoneos-arm64e.deb">下载 v4.6-222+debug.fix1（iphoneos-arm64e）</a></div></div>
+<div class="card" id="feedback"><h2>反馈</h2>
+<p>反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。</p>
+
+<a class="btn" href="https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml">提交问题 / 反馈</a>
+<a class="btn ghost" href="https://github.com/Chenlin8023/Chenlin8023.github.io">项目仓库</a>
+</div>
+<footer>Chenlin8023 Repo · <a href="https://github.com/Chenlin8023/Chenlin8023.github.io">https://github.com/Chenlin8023/Chenlin8023.github.io</a></footer>
+</div></body></html>

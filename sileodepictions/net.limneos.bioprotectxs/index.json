@@ -1,0 +1,133 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#3ea6ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-12-25"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "651 KB"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 基于 BioProtect (iOS 14 to 17) (roothide) 4.6-222+debug 原包修改，Package 名不变\n- 修复 1：点 PicsewCC / 滚动长截图等控制中心开关时 SpringBoard 崩溃（-[CCUIToggleModule setSelected:] hook 无条件调用 contextModuleContext；补丁改为直通原实现）\n- 修复 2：设置页退后台再回前台时 Preferences 崩溃（-[BioProtectPrefsListController specifiers] 空数组硬编码 insertObject:atIndex:7/9；补丁改为 addObject 追加）\n- arm64 + arm64e 双切片已打补丁并 ldid 重签，保留原包全部保护功能与设置面板\n- 自行安装limneso crack 插件解锁授权"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "兼容性",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "系统"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v4.6-222+debug.fix1 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "iPhone 15 Pro"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "17.2.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "已验证（与滚动长截图共存）"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "注意事项",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 自行安装limneso crack 插件解锁授权（该 4.6 版本需要额外授权破解插件，否则无法激活）\n- 已实机验证与滚动长截图 1.1.2（RootHide）共存；iPhone 15 Pro / iOS 17.2.1\n- roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；依赖 mobilesubstrate、preferenceloader\n- 修改说明：仅替换 BioProtect.dylib（跳过 setSelected 保护分支）与 BioProtectPrefs（4 处 insertObject:atIndex: 改 addObject），其余文件逐字节未动\n- 控制中心项目上锁（setSelected hook）不再生效；其余保护功能不变\n- 与旧 rootless/搬运版 BioProtect（如 org.mr.bioprotectxs-rootless）不要共存；安装前先卸载旧包，装完注销/重启 SpringBoard 使其重新加载修复后的 dylib"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v4.6-222+debug.fix1 · 2026-12-25",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "已验证（与滚动长截图共存）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 基于 4.6-222+debug roothide 原包；修复 -[CCUIToggleModule setSelected:] hook 在点击 PicsewCC 等控制中心开关时调用 contextModuleContext 导致 SpringBoard 崩溃（改为直通原实现）\n- 修复 -[BioProtectPrefsListController specifiers] 空数组上 insertObject:atIndex:7/9 越界导致设置回前台刷新崩溃（4 处改为 addObject 追加；正常布局不变）\n- arm64 + arm64e 双切片补丁 + ldid 重签；版本号 4.6-222+debug.fix1（高于原版，可覆盖升级）\n- 自行安装limneso crack 插件解锁授权"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v4.6-222+debug.fix1（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/net.limneos.bioprotectxs_4.6-222+debug.fix1_iphoneos-arm64e.deb",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "反馈",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "项目仓库",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "提交问题 / 反馈",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}
