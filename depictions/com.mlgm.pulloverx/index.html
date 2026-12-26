@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PullOver X（悬浮多任务） · Chenlin8023 Repo</title><style>
+<title>PullOver X（悬浮多任务 · 分屏优化版） · Chenlin8023 Repo</title><style>
 :root{--bg:#0b0d10;--card:#14181d;--line:#252b33;--text:#e8edf3;--muted:#93a1b1;--accent:#3ea6ff;--warn:#ffb454;--ok:#7ee0a8}
 *{box-sizing:border-box}
 body{margin:0;padding:34px 18px 64px;background:var(--bg);color:var(--text);
@@ -38,20 +38,20 @@ footer{color:#5f6b78;font-size:13px;margin-top:26px;text-align:center}
 </style></head>
 <body><div class="wrap">
 <div class="top"><a class="back" href="../../">← 返回 Chenlin8023 Repo</a></div>
-<h1>PullOver X（悬浮多任务）</h1>
-<p class="sub">悬浮多任务窗口工具，基于 Pullover Pro 修改（原版备份，个人使用）。</p>
-<div class="tags"><span class="tag">iphoneos-arm64e</span><span class="tag">roothide 原生</span><span class="tag warn">备份收录（个人使用，未实机验证）</span><span class="tag">更新 2026-12-17</span></div>
+<h1>PullOver X（悬浮多任务 · 分屏优化版）</h1>
+<p class="sub">悬浮多任务窗口工具（PullOver Pro 系）。2.0.1-1 为分屏优化版：真后台保活 / 冷启动浮窗化 / 触摸修复；2.0 为原版备份。</p>
+<div class="tags"><span class="tag">iphoneos-arm64e</span><span class="tag">roothide 原生</span><span class="tag warn">实机验收（iPhone 15 Pro / iOS 17.2.1，多轮日志核验）</span><span class="tag">更新 2026-12-27</span><span class="tag">另有 2.0</span></div>
 
 
 
-<div class="card" id="features"><h2>功能</h2><ul><li>悬浮多任务窗口：将任意 App 以浮窗形式运行</li><li>基于 Pullover Pro 修改，含相机组件与中文设置面板</li><li>原版打包收录，未做改动，仅供个人备份使用</li></ul></div>
-<div class="card" id="compatibility"><h2>兼容性</h2><div class="note"><b>分类：系统</b></div><div class="ver"><div class="head">v2.0</div><div class="date">2026-12-17 · iphoneos-arm64e</div><div class="status">备份收录（个人使用，未实机验证）</div><ul><li>机型：未单独验证</li><li>验证 iOS：—</li><li>越狱形态：roothide 原生</li></ul></div><div class="note" style="margin-top:12px"><b>注意事项</b><ul><li>备份收录：原作未改动，仅供个人备份使用，未实机验证</li><li>roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 mlgm</li><li>依赖 mobilesubstrate、preferenceloader、com.opa334.altlist；与原版 Pullover Pro 冲突并替换</li></ul></div></div>
-<div class="card" id="changelog"><h2>更新日志</h2><p class="note">Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。</p><div class="ver"><div class="head">v2.0</div><div class="date">2026-12-17 · iphoneos-arm64e</div><div class="status">备份收录（个人使用，未实机验证）</div><ul><li>备份收录 PullOver X 2.0 原包（未做改动），仅供个人备份使用</li></ul><a class="btn ghost" href="../../debs/com.mlgm.pulloverx_2.0_iphoneos-arm64e.deb">下载 v2.0（iphoneos-arm64e）</a></div></div>
+<div class="card" id="features"><h2>功能</h2><ul><li>悬浮多任务窗口：将任意 App 以浮窗形式运行，把手唤出</li><li>真后台保活：收起浮窗或把手切换 App 后，被托管过的 App 继续后台运行（等效 MilkyWay）</li><li>冷启动浮窗化：未打开过的 App 点把手即可直接以浮窗启动（自动唤醒挂起进程）</li><li>触摸修复：收起时拆除隐藏宿主视图，全屏打开不再屏闪/触摸失灵</li><li>彻底关闭：浮窗右上角红色 ✕ 点按收起、长按 0.5 秒强制关闭当前 App</li><li>面板开关：真后台 / 拆宿主视图 / 左手模式（把手换边）均可关闭回退原版行为</li></ul></div>
+<div class="card" id="compatibility"><h2>兼容性</h2><div class="note"><b>分类：系统</b></div><div class="ver"><div class="head">v2.0.1-1</div><div class="date">2026-12-27 · iphoneos-arm64e</div><div class="status">实机验收（iPhone 15 Pro / iOS 17.2.1，多轮日志核验）</div><ul><li>机型：iPhone 15 Pro</li><li>验证 iOS：17.2.1</li><li>越狱形态：roothide 原生</li></ul></div><div class="ver"><div class="head">v2.0</div><div class="date">2026-12-17 · iphoneos-arm64e</div><div class="status">备份收录（个人使用，未实机验证）</div><ul><li>机型：未单独验证</li><li>验证 iOS：—</li><li>越狱形态：roothide 原生</li></ul></div><div class="note" style="margin-top:12px"><b>注意事项</b><ul><li>实机验证 iPhone 15 Pro / iOS 17.2.1（RootHide 隐藏越狱）：多轮日志核验，冷启动/切换保活/长按杀后台均验收</li><li>基于 mlgm66/PullOver-X（GPL-3.0）修改，源码公开于 fork 仓库；上一作者 mlgm66 的原仓库链接保留在面板「当前维护」里</li><li>roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器</li><li>依赖 mobilesubstrate、preferenceloader、com.opa334.altlist；与原版 Pullover Pro 冲突并替换</li><li>2.0 为原版备份（未改动、未实机验证）；2.0.1-1 起为分屏优化线</li></ul></div></div>
+<div class="card" id="changelog"><h2>更新日志</h2><p class="note">Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。</p><div class="ver"><div class="head">v2.0.1-1</div><div class="date">2026-12-27 · iphoneos-arm64e</div><div class="status">实机验收（iPhone 15 Pro / iOS 17.2.1，多轮日志核验）</div><ul><li>真后台保活：收起/把手切换后 App 继续运行，1 秒重申前台；面板开关可关</li><li>冷启动浮窗化：挂起启动后自动唤醒进程（task_resume/SIGCONT 兜底），修复浮窗空白与 12 秒托管失败</li><li>修复收起后全屏打开 App 的屏闪与触摸失灵（收起时拆除隐藏宿主视图）</li><li>新增浮窗右上角红色关闭按钮：点按收起，长按 0.5 秒彻底关闭当前 App 并清出保活池</li><li>看门狗终局一搏：托管失败前最后一次唤醒；场景从未渲染的僵死进程自动清理</li><li>设置面板：新机制分段说明、「当前维护」补充 Chenlin 仓库链接（mlgm66 原链接保留）</li></ul><a class="btn ghost" href="../../debs/com.mlgm.pulloverx_2.0.1-1_iphoneos-arm64e.deb">下载 v2.0.1-1（iphoneos-arm64e）</a></div><div class="ver"><div class="head">v2.0</div><div class="date">2026-12-17 · iphoneos-arm64e</div><div class="status">备份收录（个人使用，未实机验证）</div><ul><li>备份收录 PullOver X 2.0 原包（未做改动），仅供个人备份使用</li></ul><a class="btn ghost" href="../../debs/com.mlgm.pulloverx_2.0_iphoneos-arm64e.deb">下载 v2.0（iphoneos-arm64e）</a></div></div>
 <div class="card" id="feedback"><h2>反馈</h2>
 <p>反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。</p>
-
+<p class="note">日志：/var/mobile/Library/Logs/PullOverX/pulloverx.log（会话头含版本号；1MB 轮转保留 3 份）</p>
 <a class="btn" href="https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml">提交问题 / 反馈</a>
-<a class="btn ghost" href="https://github.com/Chenlin8023/Chenlin8023.github.io">项目仓库</a>
+<a class="btn ghost" href="https://github.com/Chenlin8023/PullOver-X">项目仓库</a>
 </div>
-<footer>Chenlin8023 Repo · <a href="https://github.com/Chenlin8023/Chenlin8023.github.io">https://github.com/Chenlin8023/Chenlin8023.github.io</a></footer>
+<footer>Chenlin8023 Repo · <a href="https://github.com/Chenlin8023/PullOver-X">https://github.com/Chenlin8023/PullOver-X</a></footer>
 </div></body></html>

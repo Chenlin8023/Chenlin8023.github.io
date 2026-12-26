@@ -16,16 +16,16 @@
         {
           "class": "DepictionTableTextView",
           "title": "更新日期",
-          "text": "2026-12-17"
+          "text": "2026-12-27"
         },
         {
           "class": "DepictionTableTextView",
           "title": "大小",
-          "text": "566 KB"
+          "text": "627 KB"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 悬浮多任务窗口：将任意 App 以浮窗形式运行\n- 基于 Pullover Pro 修改，含相机组件与中文设置面板\n- 原版打包收录，未做改动，仅供个人备份使用"
+          "markdown": "- 悬浮多任务窗口：将任意 App 以浮窗形式运行，把手唤出\n- 真后台保活：收起浮窗或把手切换 App 后，被托管过的 App 继续后台运行（等效 MilkyWay）\n- 冷启动浮窗化：未打开过的 App 点把手即可直接以浮窗启动（自动唤醒挂起进程）\n- 触摸修复：收起时拆除隐藏宿主视图，全屏打开不再屏闪/触摸失灵\n- 彻底关闭：浮窗右上角红色 ✕ 点按收起、长按 0.5 秒强制关闭当前 App\n- 面板开关：真后台 / 拆宿主视图 / 左手模式（把手换边）均可关闭回退原版行为"
         }
       ]
     },
@@ -37,6 +37,32 @@
           "class": "DepictionTableTextView",
           "title": "分类",
           "text": "系统"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v2.0.1-1 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "iPhone 15 Pro"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "17.2.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "实机验收（iPhone 15 Pro / iOS 17.2.1，多轮日志核验）"
         },
         {
           "class": "DepictionSubheaderView",
@@ -72,7 +98,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 备份收录：原作未改动，仅供个人备份使用，未实机验证\n- roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 mlgm\n- 依赖 mobilesubstrate、preferenceloader、com.opa334.altlist；与原版 Pullover Pro 冲突并替换"
+          "markdown": "- 实机验证 iPhone 15 Pro / iOS 17.2.1（RootHide 隐藏越狱）：多轮日志核验，冷启动/切换保活/长按杀后台均验收\n- 基于 mlgm66/PullOver-X（GPL-3.0）修改，源码公开于 fork 仓库；上一作者 mlgm66 的原仓库链接保留在面板「当前维护」里\n- roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器\n- 依赖 mobilesubstrate、preferenceloader、com.opa334.altlist；与原版 Pullover Pro 冲突并替换\n- 2.0 为原版备份（未改动、未实机验证）；2.0.1-1 起为分屏优化线"
         }
       ]
     },
@@ -83,6 +109,27 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v2.0.1-1 · 2026-12-27",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "实机验收（iPhone 15 Pro / iOS 17.2.1，多轮日志核验）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 真后台保活：收起/把手切换后 App 继续运行，1 秒重申前台；面板开关可关\n- 冷启动浮窗化：挂起启动后自动唤醒进程（task_resume/SIGCONT 兜底），修复浮窗空白与 12 秒托管失败\n- 修复收起后全屏打开 App 的屏闪与触摸失灵（收起时拆除隐藏宿主视图）\n- 新增浮窗右上角红色关闭按钮：点按收起，长按 0.5 秒彻底关闭当前 App 并清出保活池\n- 看门狗终局一搏：托管失败前最后一次唤醒；场景从未渲染的僵死进程自动清理\n- 设置面板：新机制分段说明、「当前维护」补充 Chenlin 仓库链接（mlgm66 原链接保留）"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v2.0.1-1（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/com.mlgm.pulloverx_2.0.1-1_iphoneos-arm64e.deb",
+          "openExternal": true
         },
         {
           "class": "DepictionSubheaderView",
@@ -116,9 +163,13 @@
           "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
         },
         {
+          "class": "DepictionMarkdownView",
+          "markdown": "日志：/var/mobile/Library/Logs/PullOverX/pulloverx.log（会话头含版本号；1MB 轮转保留 3 份）"
+        },
+        {
           "class": "DepictionTableButtonView",
           "title": "项目仓库",
-          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+          "action": "https://github.com/Chenlin8023/PullOver-X",
           "openExternal": true
         },
         {

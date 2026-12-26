@@ -1,1388 +1,1415 @@
 {
-  "repo": {
-    "name": "Chenlin8023 Repo",
-    "url": "https://chenlin8023.github.io/",
-    "feedback_url": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
-    "source_repo": "https://github.com/Chenlin8023/Chenlin8023.github.io",
-    "tint": "#3ea6ff"
-  },
-  "packages": [
+ "repo": {
+  "name": "Chenlin8023 Repo",
+  "url": "https://chenlin8023.github.io/",
+  "feedback_url": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+  "source_repo": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+  "tint": "#3ea6ff"
+ },
+ "packages": [
+  {
+   "package": "com.sini921.lstimeseconds.roothide",
+   "display_name": "LSTimeSeconds (RootHide)",
+   "summary": "锁屏时钟显示实时秒数，字号与位置可调。",
+   "features": [
+    "锁屏时钟显示实时秒数，自动跟随 12/24 小时制",
+    "字号缩放（0.60–1.25）与上下位置可调",
+    "熄屏暂停刷新省电，亮屏立即恢复",
+    "自带设置面板（启用 / 字号 / 位置 / 注销）"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 15 Pro / iOS 17.2.1；原生 roothide arm64e，直接安装",
+     "AOD 暗屏不走秒（系统限制），亮屏立即恢复",
+     "从旧 LSTimeSeconds 升级需先卸旧包，偏好设置会沿用"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/LSTimeSeconds-iOS17",
+   "log_hint": "日志：/var/mobile/Library/LSTimeSeconds.log（超过 256KB 轮转为 .1）",
+   "variants": [
     {
-      "package": "com.sini921.lstimeseconds.roothide",
-      "display_name": "LSTimeSeconds (RootHide)",
-      "summary": "锁屏时钟显示实时秒数，字号与位置可调。",
-      "features": [
-        "锁屏时钟显示实时秒数，自动跟随 12/24 小时制",
-        "字号缩放（0.60–1.25）与上下位置可调",
-        "熄屏暂停刷新省电，亮屏立即恢复",
-        "自带设置面板（启用 / 字号 / 位置 / 注销）"
-      ],
-      "compatibility": {
-        "notes": [
-          "实机验证 iPhone 15 Pro / iOS 17.2.1；原生 roothide arm64e，直接安装",
-          "AOD 暗屏不走秒（系统限制），亮屏立即恢复",
-          "从旧 LSTimeSeconds 升级需先卸旧包，偏好设置会沿用"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/LSTimeSeconds-iOS17",
-      "log_hint": "日志：/var/mobile/Library/LSTimeSeconds.log（超过 256KB 轮转为 .1）",
-      "variants": [
-        {
-          "version": "0.0.7-1",
-          "date": "2026-11-02",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "修复原版在 iOS 17 不生效，新增字号/位置调节与熄屏省电"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "0.0.8",
-          "date": "2026-11-02",
-          "status": "已撤回",
-          "notes": [
-            "自建面板真机闪退，撤回，版本回退 0.0.7-1"
-          ]
-        }
-      ],
-      "category": "锁屏",
-      "section": "锁屏"
-    },
-    {
-      "package": "com.sini921.lstimeseconds",
-      "display_name": "LSTimeSeconds (rootless)",
-      "summary": "锁屏时钟显示实时秒数，字号与位置可调（rootless 构建）。",
-      "features": [
-        "锁屏时钟显示实时秒数，自动跟随 12/24 小时制",
-        "字号缩放（0.60–1.25）与上下位置可调",
-        "熄屏暂停刷新省电，亮屏立即恢复",
-        "自带设置面板（启用 / 字号 / 位置 / 注销）"
-      ],
-      "compatibility": {
-        "notes": [
-          "实机验证 iPhone 14 Pro / iOS 16.0.3；rootless（/var/jb）",
-          "RootHide 用户请装 LSTimeSeconds (RootHide)，两包勿混装",
-          "AOD 暗屏不走秒（系统限制），亮屏立即恢复"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/LSTimeSeconds-iOS17",
-      "log_hint": "日志：/var/mobile/Library/LSTimeSeconds.log（超过 256KB 轮转为 .1）",
-      "variants": [
-        {
-          "version": "0.0.7-5",
-          "date": "2026-11-02",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 14 Pro"
-          ],
-          "ios": [
-            "16.0.3"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "日志轮转与整秒对齐，秒数跳动更匀"
-          ]
-        },
-        {
-          "version": "0.0.7-4",
-          "date": "2026-11-02",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 14 Pro"
-          ],
-          "ios": [
-            "16.0.3"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "修复 iOS 16 熄屏再亮屏秒数冻结"
-          ]
-        },
-        {
-          "version": "0.0.7-2",
-          "date": "2026-11-02",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "未单独验证"
-          ],
-          "ios": [
-            "—"
-          ],
-          "verified": "未单独验证",
-          "changes": [
-            "rootless 适配，功能与 RootHide 版一致"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "0.0.7-3",
-          "date": "2026-11-02",
-          "status": "已撤回",
-          "notes": [
-            "全局 block 方案真机崩溃，撤回"
-          ]
-        },
-        {
-          "version": "0.0.8",
-          "date": "2026-11-02",
-          "status": "已撤回",
-          "notes": [
-            "设置面板真机闪退，撤回"
-          ]
-        }
-      ],
-      "category": "锁屏",
-      "section": "锁屏"
-    },
-    {
-      "package": "com.applockplus.refactored",
-      "display_name": "AppLock+ (应用锁+)",
-      "summary": "按应用注入的应用锁：6 位密码 + Face ID / 触控 ID。",
-      "features": [
-        "6 位应用锁密码，首次启动强制设置",
-        "Face ID / 触控 ID 快捷解锁，失败停留密码页",
-        "连续输错指数冷却，杀进程不重置",
-        "后台快照模糊遮盖；双指双击进设置",
-        "dylib 由 TrollFools / JailFools 注入目标 App"
-      ],
-      "compatibility": {
-        "notes": [
-          "dylib 在 /var/mobile/Documents/AppLockPlus/ 取出，注入后杀 App 重开生效",
-          "实机验证 iPhone 15 Pro / iOS 17.2.1；构建目标 iOS 14+",
-          "免 substrate，不要过 RootHide 转换器"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/AppLockPlus",
-      "log_hint": "反馈时请附：目标 App 名称、注入工具（TrollFools / JailFools）、是否首次启动、是否设置过密码。",
-      "variants": [
-        {
-          "version": "0.4.2-1",
-          "date": "2026-11-04",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide · 按应用注入",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "重构自 ProtectedApp：修复多个解锁绕过问题，补齐密码/生物识别/冷却/中文面板"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.chenlin8023.solo.full",
-      "display_name": "Solo1.0.1优化",
-      "summary": "Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。",
-      "screenshots": [
-        {
-          "path": "screenshots/com.chenlin8023.solo.full/duo-home-1.jpg",
-          "caption": "1.0.1-16 实机主屏：Duo 读数「5G + 小号 A」、圆环下方 97% 电量，Duo 时间已在面板关掉"
-        }
-      ],
-      "features": [
-        "内含 Solo 1.0.1 本体，安装即替换官方包",
-        "状态栏保留开关：主屏原生状态栏可保持显示（默认开）",
-        "美化共存：自动适配 Lunora 胶囊 / 电话助手，按优先级显示",
-        "Duo 开关：独立显示 / 时间 / 环下电量",
-        "数据标识：5G 显示为「5G + 小号 A」，字号字重可调",
-        "Dock 图标上限 5–8（大小/间距请用 Atria 等插件调节）",
-        "轮播铺满：小组件铺满轮播背景（可关）"
-      ],
-      "compatibility": {
-        "notes": [
-          "实机验证 iPhone 15 Pro / iOS 17.2.1（Lunora + 电话助手共存）；rootless（/var/jb），iOS 16–17",
-          "重要：状态栏美化类插件（Lunora 胶囊、电话助手等）请勿同时开启多个，二选一；切换配置后建议注销一次",
-          "已知限制：App 内 Lunora 胶囊与电话助手可能重合（二选一规避）；Dock 放文件夹不建议开 6+ 图标；轮播铺满可能裁切边缘",
-          "内含 Solo 原文件（归原作者 OaksTheAwesome），请勿二次转载"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/SoloPlus",
-      "log_hint": "日志：/var/jb/var/mobile/Library/Preferences/Solo/Logs/Solo.log（Solo+ 行以 [Solo+] 开头；面板「写入调试日志」开启后才有）",
-      "variants": [
-        {
-          "version": "1.0.1-41",
-          "date": "2026-11-25",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "实机验收",
-          "changes": [
-            "状态栏三方共存重做：Lunora 胶囊 / 电话助手 / 原生按优先级自动协同",
-            "锁屏状态栏：右列原生常显，左列跟随胶囊「锁屏可见」开关",
-            "关闭 Lunora 后主屏状态栏立即恢复，插件开关切换不再残留",
-            "Dock：图标上限扩展 5–8，修复拖入崩溃与错位；大小/间距交由 Atria 调节"
-          ]
-        },
-        {
-          "version": "1.0.1-24",
-          "date": "2026-11-24",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro",
-            "iPhone 14 Pro Max"
-          ],
-          "ios": [
-            "17.2.1",
-            "16.5"
-          ],
-          "verified": "双机实机验收",
-          "changes": [
-            "主题覆盖层识别加固（iOS 16.5 防误判），已验收行为不变"
-          ]
-        },
-        {
-          "version": "1.0.1-23",
-          "date": "2026-11-24",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro",
-            "iPhone 14 Pro Max"
-          ],
-          "ios": [
-            "17.2.1",
-            "16.5"
-          ],
-          "verified": "双机实机验收",
-          "changes": [
-            "状态栏主题共存 + iOS 16.5 兼容 + 挂载/布局时机同步"
-          ]
-        },
-        {
-          "version": "1.0.1-16",
-          "date": "2026-11-23",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "待实机确认",
-          "changes": [
-            "移除桌面歌词模块，面板收敛为 状态栏/Duo/轮播铺满/Dockicon"
-          ]
-        },
-        {
-          "version": "1.0.1-2",
-          "date": "2026-11-23",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "待实机确认",
-          "changes": [
-            "新增 Duo 时间开关与环下电量"
-          ]
-        },
-        {
-          "version": "1.0.1-1",
-          "date": "2026-11-23",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "组成件已验证",
-          "changes": [
-            "首个上架版：Solo 本体 + 增强层合并单包"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "1.0.0",
-          "date": "2026-11-23",
-          "status": "未上架（本地测试）",
-          "notes": [
-            "独立增强包 1.0.0 实机验收；1.0.1-1 起改独立 id 上架"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.chenlin8023.notifiericons",
-      "display_name": "应用通知小图标",
-      "summary": "状态栏显示选中应用的通知小图标，有未读才出现。",
-      "features": [
-        "状态栏下方显示选中 App 的通知小图标，清零即消失",
-        "真实 App 图标，最多 6 个，位置预设 + 微调",
-        "仅桌面 / 锁屏显示，进 App 自动消失",
-        "设置面板选择应用，改动即时生效"
-      ],
-      "compatibility": {
-        "notes": [
-          "实机验证 iPhone 15 Pro / iOS 17.2.1；rootless（/var/jb）",
-          "仅注入 SpringBoard，App 内不显示",
-          "无数字角标：图标出现即通知"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/notifiericons",
-      "log_hint": "反馈时请附：是否有未读通知、选中的应用、图标行是否出现、设置面板截图。",
-      "variants": [
-        {
-          "version": "0.9.2",
-          "date": "2026-11-03",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "移除角标数字形态定稿；修复图标重叠"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "0.9.1",
-          "date": "2026-11-03",
-          "status": "历史版本",
-          "notes": [
-            "角标数字开关与日志轮转"
-          ]
-        },
-        {
-          "version": "0.9.0",
-          "date": "2026-11-03",
-          "status": "历史版本",
-          "notes": [
-            "真图标链路打通"
-          ]
-        }
-      ],
-      "category": "状态栏",
-      "section": "状态栏"
-    },
-    {
-      "package": "com.local.callassistportleak",
-      "display_name": "CallAssist PortLeak",
-      "summary": "SpringBoard 端口泄漏观测与止血工具。",
-      "features": [
-        "定期输出端口 / fd 统计与泄漏指标",
-        "泄漏连接按回收名单自动清理（名单可配置）",
-        "系统框架路径的连接不碰"
-      ],
-      "compatibility": {
-        "notes": [
-          "原生 roothide arm64e，不过转换器",
-          "2.0.14 已验证回收有效；2.1.0 待真机确认",
-          "从旧 ID（com.local.bioprotectleakguard）升级先卸旧包"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/CallAssist-PortLeak",
-      "log_hint": "反馈时请附：CallAssistLeakGuard 的 guard.log、config.plist 中 XPCReclaimServices、设备使用时长与复现步骤。",
-      "variants": [
-        {
-          "version": "2.1.0",
-          "date": "2026-11-03",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "待确认（2.0.14 已验证）",
-          "changes": [
-            "更名 CallAssistLeakGuard（包 ID 待改），回收名单可配置"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "2.0.14",
-          "date": "2026-11-03",
-          "status": "旧 ID 已验证",
-          "notes": [
-            "回收服务范围可配置"
-          ]
-        },
-        {
-          "version": "2.0.13",
-          "date": "2026-11-02",
-          "status": "旧 ID 已验证",
-          "notes": [
-            "真机确认回收有效，新增 p5 指标"
-          ]
-        },
-        {
-          "version": "2.0.7 / 2.0.8",
-          "date": "2026-10-26",
-          "status": "旧 ID 历史版本",
-          "notes": [
-            "修复崩溃与定时器问题"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.local.volmanaudioqueue.full",
-      "display_name": "音量管理器",
-      "summary": "每个 App 独立音量，多 App 同时播放互不打断。",
-      "features": [
-        "每个 App 独立音量（最低静音），即时生效",
-        "应用白名单：未勾选 = 完全不注入",
-        "音量 HUD 只显示白名单应用，支持透明化",
-        "混音开关实时生效，多 App 同播"
-      ],
-      "compatibility": {
-        "notes": [
-          "实机验证 iPhone 15 Pro / iOS 17.2.1；rootless（/var/jb），arm64",
-          "已知限制：部分沙盒 App（红果/汽水类）无音量调节",
-          "App 商店更新后注入可能失效；推荐改用「音量管理器 Dylib（注入版）」（二选一）"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/VolumeManager-iOS17",
-      "log_hint": "反馈时请附：App 容器 Documents 下的 VolMan 日志、日志头版本、RC探针行（缩放统计）、注入形态（动态注入 / JailFools 拷贝）、复现步骤。",
-      "variants": [
-        {
-          "version": "2.0.4",
-          "date": "2026-11-19",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "显示名改为「音量管理器」"
-          ]
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-11-19",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "自研面板替换旧面板，应用白名单上线"
-          ]
-        },
-        {
-          "version": "1.3.4",
-          "date": "2026-11-18",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "音量缩放防护 + 安装自动刷新注入副本"
-          ]
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-11-04",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "修长时间播放后静音失效"
-          ]
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-10-23",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "新增混音层，多 App 同播"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "2.0.0 – 2.0.2",
-          "date": "2026-11-19",
-          "status": "未上架（rc 迭代，改动并入 2.0.3）",
-          "notes": [
-            "rc 迭代，改动并入 2.0.3"
-          ]
-        },
-        {
-          "version": "1.3.1 – 1.3.3",
-          "date": "2026-11-18",
-          "status": "未上架（改动并入 1.3.4 发布）",
-          "notes": [
-            "改动并入 1.3.4"
-          ]
-        },
-        {
-          "version": "1.2.1 – 1.2.7",
-          "date": "2026-11-03",
-          "status": "未上架 / 已移除",
-          "notes": [
-            "多变量优化期，由 1.3.0 重新定案"
-          ]
-        },
-        {
-          "version": "1.1.3 / 1.1.0",
-          "date": "2026-10-23",
-          "status": "历史版本",
-          "notes": [
-            "面板净化与权限修正"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.local.volmanaudioqueue.dylib",
-      "display_name": "音量管理器 Dylib（注入版）",
-      "summary": "音量管理器 dylib 注入版：摇一摇唤出音量弹窗，App 更新后注入自动恢复。",
-      "features": [
-        "每个 App 独立音量 + 混音无条件生效",
-        "App 内摇一摇唤出弹窗：拖动预览、松手生效、自动收场",
-        "dylib 由 JailFools / TrollFools 注入，App 更新后自动恢复",
-        "崩溃止血：对应 App 容器建 vmaq-novolume 空文件"
-      ],
-      "compatibility": {
-        "notes": [
-          "使用：下载 deb 提取 dylib，注入后杀 App 重开生效",
-          "与「音量管理器」full 版二选一，勿双引擎",
-          "实测 iPhone 15 Pro / iOS 17.2.1 / RootHide（JailFools）",
-          "已知限制：部分 App 只能混音不可调音量；个别 App 闪退按上条止血"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/VolumeManager-iOS17",
-      "log_hint": "反馈时请附：App 容器 Documents 下的 vmaq.log（含日志头版本行）、摇一摇与弹窗行为、是否已放 vmaq-novolume、复现步骤。",
-      "variants": [
-        {
-          "version": "2.1.4",
-          "date": "2026-11-22",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless · dylib 注入",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "首发 dylib 注入版：无白名单无总开关，配置自包含"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "moe.waru.jikan",
-      "display_name": "Jikan（锁屏充电预估）",
-      "summary": "锁屏实时显示充满电所需时间预估。",
-      "features": [
-        "锁屏胶囊实时显示距充满电 / 目标电量的时间",
-        "充电目标可调，支持官方模型与自学习算法",
-        "胶囊样式 / 位置 / 透明度可调，可堆叠电压温度功率",
-        "达到目标电量推送通知"
-      ],
-      "compatibility": {
-        "notes": [
-          "原生 roothide arm64e，直接安装不过转换器；iOS 14+",
-          "1.2.1-1+debug 为内置中文分支；1.2.0 为上游英文原版",
-          "与简体中文语言包互斥，二选一"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Jikan",
-      "variants": [
-        {
-          "version": "1.2.1-1+debug",
-          "date": "2026-11-08",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "内置简体中文（109 条文案），官方工具链构建"
-          ]
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-11-06",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "上游官方原版，英文界面"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "1.2.1-local",
-          "date": "2026-11-08",
-          "status": "已放弃",
-          "notes": [
-            "本地构建线真机安全模式，改用官方工具链"
-          ]
-        }
-      ],
-      "category": "锁屏",
-      "section": "锁屏"
-    },
-    {
-      "package": "moe.waru.jikan.lang.zh-hans",
-      "display_name": "Jikan 简体中文语言包",
-      "summary": "Jikan 简体中文语言包（纯数据包）。",
-      "features": [
-        "设置页 / 锁屏胶囊 / 通知 109 条文案全中文",
-        "纯数据包，不含二进制",
-        "本体新增文案自动回退英文"
-      ],
-      "compatibility": {
-        "notes": [
-          "先装 Jikan 本体 1.2+，系统语言为简体中文时生效",
-          "与内置中文分支构建（1.2.1-1+debug）互斥"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Jikan",
-      "variants": [
-        {
-          "version": "1.2.1",
-          "date": "2026-11-08",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "首发 109 条简体中文文案"
-          ]
-        }
-      ],
-      "category": "语言包",
-      "section": "语言包"
-    },
-    {
-      "package": "byg.iosios.net.mutool",
-      "display_name": "MUtool 工具箱（rootless · 授权破解版）",
-      "summary": "MUtool(rootless) 授权破解版：免授权码安装即用，功能与官方一致。",
-      "features": [
-        "基于官方 2.2.95 二进制修改，仅去除授权，功能与官方一致",
-        "无需授权码、不连授权服务器",
-        "旧版 2.2.80-13（含净化与悬浮窗修复）保留可回退"
-      ],
-      "compatibility": {
-        "notes": [
-          "rootless 包（/var/jb）；RootHide 经转换器安装",
-          "与 roothide 线修改版（com.muzi.mutool）同路径不可共存，二选一",
-          "实机验证 iPhone 15 Pro / iOS 17.2.1（经转换器）；官方声明 iOS 15–17"
-        ]
-      },
-      "repo_url": "https://github.com/muzikeji",
-      "variants": [
-        {
-          "version": "2.2.95-2",
-          "date": "2026-11-22",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（实机确认）",
-          "changes": [
-            "基于官方 2.2.95 rootless 原包去授权"
-          ]
-        },
-        {
-          "version": "2.2.80-13",
-          "date": "2026-11-18",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（实机确认）",
-          "changes": [
-            "官方 2.2.80 基线重建：去授权 + 痕迹净化 + 悬浮窗修复"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "2.2.80-1 ~ -12",
-          "date": "2026-11-09 ~ 11-12",
-          "status": "已下架（全部被 2.2.80-13 取代，不再提供历史版本回退）",
-          "notes": [
-            "全部被 2.2.80-13 取代，不再提供回退"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统",
-      "log_hint": "反馈前请先确认版本：2.2.95-2 / 2.2.80-13 均无需任何授权码。"
-    },
-    {
-      "package": "com.muzi.mutool",
-      "display_name": "MUtool 工具箱（roothide · 授权破解版）",
-      "summary": "MUtool(roothide) 授权破解版：免授权码安装即用，功能与官方一致。",
-      "features": [
-        "基于官方 2.2.95 二进制修改，仅去除授权，功能与官方一致",
-        "无需授权码、不连授权服务器",
-        "旧版 2.2.89-1/-2、2.1.66-1 保留可回退"
-      ],
-      "compatibility": {
-        "notes": [
-          "原生 roothide arm64e，直接安装不过转换器；官方声明 iOS 15–17，实机验证 17.2.1",
-          "与官方包同 id，安装即覆盖；回滚重装官方包",
-          "与 rootless 线修改版（byg.iosios.net.mutool）同路径不可共存，二选一"
-        ]
-      },
-      "log_hint": "反馈前请先确认版本：2.2.95-1 / 2.2.89-1 / 2.2.89-2 无需任何授权码；2.1.66-1 需在授权码栏填任意非空字符串。",
-      "repo_url": "https://github.com/muzikeji",
-      "variants": [
-        {
-          "version": "2.1.66-1",
-          "date": "2026-11-18",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（实机确认）",
-          "changes": [
-            "旧授权体系版本：授权码填任意非空字符"
-          ]
-        },
-        {
-          "version": "2.2.89-1",
-          "date": "2026-11-18",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（实机确认）",
-          "changes": [
-            "官方 2.2.89 基线去授权"
-          ]
-        },
-        {
-          "version": "2.2.89-2",
-          "date": "2026-11-19",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（实机确认）",
-          "changes": [
-            "去授权 + 修悬浮窗位置漂移"
-          ]
-        },
-        {
-          "version": "2.2.95-1",
-          "date": "2026-11-22",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（实机确认）",
-          "changes": [
-            "基于官方 2.2.95 roothide 原包去授权"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.rein.petdfyvoice",
-      "display_name": "Rein 大肥鱼·语音持续录音版",
-      "summary": "大肥鱼 PetDFY 1.2.1 全功能版：语音输入不再自动结束，点宠物结束录音（原作备份）。",
-      "features": [
-        "SpringBoard 桌面悬浮桌宠，双击对话、长按语音",
-        "语音输入不再自动结束，点宠物结束录音",
-        "支持自配 OpenAI 兼容端点与豆包 TTS",
-        "内置设置面板：AI 服务 / 语音 / 设备控制 / 素材导入",
-        "素材包需单独下载并导入，导入后桌面才会出现大肥鱼"
-      ],
-      "compatibility": {
-        "notes": [
-          "原作 Rein 打包（com.rein.petdfyvoice 1.2.1-3），roothide 原生 arm64e，直接安装不过转换器",
-          "必须下载并导入素材包，桌面才会出现大肥鱼（素材根 /var/mobile/Xfy）",
-          "本包为原作备份收录、未做改动；开源重建与增强见项目仓库 PetDFY-merged"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/PetDFY-merged",
-      "extra_downloads": [
-        {
-          "title": "下载素材包（必须导入）",
-          "url": "assets/PetDFY-assets.zip",
-          "note": "必须下载素材包并导入插件，桌面才会出现大肥鱼。"
-        }
-      ],
-      "variants": [
-        {
-          "version": "1.2.1-3",
-          "date": "2026-12-10",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "备份收录（原作未改动）",
-          "changes": [
-            "Rein 大肥鱼·语音持续录音版 1.2.1-3，作为原作备份收录到本源"
-          ]
-        }
-      ],
-      "category": "桌宠",
-      "section": "桌宠"
-    },
-    {
-      "package": "com.minis.dafeiyupet",
-      "display_name": "大肥鱼桌宠（Dafeiyu Pet）",
-      "summary": "蓝发鲸尾女仆桌宠：常驻主屏幕与 App 之上，单击摸头、双击语音、长按对话，兼容任意 OpenAI 接口。",
-      "features": [
-        "常驻主屏幕与 App 之上，单击摸头、双击语音、长按对话",
-        "兼容任意 OpenAI 接口（自配 BaseURL / Key / 模型）",
-        "可选云 TTS（豆包 / OpenAI），默认关闭",
-        "自带基础动作素材即可出宠，完整动作包运行期从 GitHub 自动拉取",
-        "内置设置面板：AI 服务 / 人设提示词 / 语音 / 素材诊断"
-      ],
-      "compatibility": {
-        "notes": [
-          "原作 Minis 打包（com.minis.dafeiyupet 1.7.2），roothide 原生 arm64e，直接安装",
-          "本包为原作备份收录、未做改动；作者无公开源码",
-          "素材 CC BY-NC-SA 4.0（非商用），派生自 taikulayyds/Dafeiyu-Pet-actions"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Dafeiyu-Pet-actions",
-      "variants": [
-        {
-          "version": "1.7.2",
-          "date": "2026-12-10",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "备份收录（原作未改动）",
-          "changes": [
-            "Minis 大肥鱼桌宠（Dafeiyu Pet）1.7.2，作为原作备份收录到本源"
-          ]
-        }
-      ],
-      "category": "桌宠",
-      "section": "桌宠"
-    },
-    {
-      "package": "com.chenlin8023.supervolume.re",
-      "display_name": "多路音量控制 Re（复原+增强版）",
-      "summary": "每个应用独立音量与混音的 SpringBoard HUD，复原自 com.xx.supervolume 0.1.15 并增强。",
-      "features": [
-        "每个白名单应用独立音量（AVPlayer / AVAudioPlayer / AudioQueue / RemoteIO 全管线）",
-        "混音改写：注入应用与其他应用同时播放互不打断",
-        "SpringBoard 横排胶囊 HUD：点击调音量、拖动微调、双击静音、显示系统音量读数",
-        "呼出方式：双指下滑（可开关）/ 音量变化呼出（可开关）/ Darwin 通知",
-        "点任意空白关闭 HUD，触摸不穿透到底层界面",
-        "白名单注入守护：改设置自动同步注入名单，无需重打包",
-        "同屏最多 7 个胶囊，超出可左右滑动查看"
-      ],
-      "compatibility": {
-        "notes": [
-          "实机验证 iPhone 15 Pro / iOS 17.2.1；原生 roothide arm64e，直接安装不过转换器",
-          "安装前必须先卸载原版 com.xx.supervolume（同路径双装=双重注入）",
-          "为闭源插件 com.xx.supervolume 0.1.15 的行为级净室复原（源码全部重写，MIT，仅供学习研究）",
-          "巨魔 / 越狱屏蔽类应用（红果短剧、汽水音乐等）不会被注入；其后台播放混音由其他注入应用侧达成"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/SuperVolume-Re",
-      "log_hint": "诊断日志：/var/mobile/Library/SuperVolumeRe/diag.log（各应用事件汇入同一文件，超 256KB 自动从头重记；反馈时请附上）",
-      "variants": [
-        {
-          "version": "0.1.16-re.8",
-          "date": "2026-12-15",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "首个上架版：三管线独立音量 + 混音 + 胶囊 HUD + 白名单注入守护",
-            "音量键三源呼出 / 双指下滑 / 点空白关闭（触摸层结构隔断不穿透）",
-            "呼出方式双开关（双指下滑 / 音量变化呼出），同屏胶囊上限 7 个可滑动"
-          ]
-        }
-      ],
-      "history": [
-        {
-          "version": "0.1.15-re.1 ~ 0.1.16-re.7",
-          "date": "2026-12-11 ~ 12-14",
-          "status": "未上架（实机迭代）",
-          "notes": [
-            "复原与触摸拦截方案七轮实机迭代，定稿并入 0.1.16-re.8"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.dao.milkywayreborn",
-      "display_name": "MilkyWayReborn（窗口化分屏）",
-      "summary": "窗口化分屏插件：长按图标或后台卡片把 App 变成可缩放窗口（原版备份，个人使用）。",
-      "features": [
-        "长按 App 图标菜单，或按住后台程序卡片 1.5 秒，即可将该程序分屏",
-        "红按钮关闭窗口（长按彻底杀死）、黄按钮最小化（长按胶囊彻底杀死）、绿按钮最大化",
-        "原版打包收录，未做改动，仅供个人备份使用"
-      ],
-      "compatibility": {
-        "notes": [
-          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
-          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 MilkyWay Reborn",
-          "依赖 mobilesubstrate；与原 com.milkyway.reborn 冲突"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
-      "variants": [
-        {
-          "version": "1.4",
-          "date": "2026-12-17",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "未单独验证"
-          ],
-          "ios": [
-            "—"
-          ],
-          "verified": "备份收录（个人使用，未实机验证）",
-          "changes": [
-            "备份收录 MilkyWayReborn 1.4 原包（未做改动），仅供个人备份使用"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.mlgm.pulloverx",
-      "display_name": "PullOver X（悬浮多任务）",
-      "summary": "悬浮多任务窗口工具，基于 Pullover Pro 修改（原版备份，个人使用）。",
-      "features": [
-        "悬浮多任务窗口：将任意 App 以浮窗形式运行",
-        "基于 Pullover Pro 修改，含相机组件与中文设置面板",
-        "原版打包收录，未做改动，仅供个人备份使用"
-      ],
-      "compatibility": {
-        "notes": [
-          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
-          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 mlgm",
-          "依赖 mobilesubstrate、preferenceloader、com.opa334.altlist；与原版 Pullover Pro 冲突并替换"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
-      "variants": [
-        {
-          "version": "2.0",
-          "date": "2026-12-17",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "未单独验证"
-          ],
-          "ios": [
-            "—"
-          ],
-          "verified": "备份收录（个人使用，未实机验证）",
-          "changes": [
-            "备份收录 PullOver X 2.0 原包（未做改动），仅供个人备份使用"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.sunshinesong.split-view-pro",
-      "display_name": "split view pro（iOS 17 优化版）",
-      "summary": "RootHide 真分屏插件：任意 App 塞进可调大小浮窗，多窗口并行（原版备份，个人使用）。",
-      "features": [
-        "真浮窗分屏：任意 App 在独立浮窗中运行，可拖动、缩放，支持三屏模式",
-        "arc 环形菜单：从屏幕角落滑出，按钮大小与弧半径可调，支持震动反馈",
-        "浮窗增强：极简模式、自动钉住、图钉位置、横竖屏尺寸记忆、桌面唤起",
-        "7 个组件均为 arm64 + arm64e 双架构，带 .roothidepatch 隐根重定向",
-        "原版打包收录，未做改动，仅供个人备份使用"
-      ],
-      "compatibility": {
-        "notes": [
-          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
-          "roothide 原生 arm64e（iphoneos-arm64e），含 .roothidepatch 重定向；作者 kanuo",
-          "Pre-Depends: rootless-compat (>= 0.9)；依赖 mobilesubstrate、preferenceloader、com.opa334.altlist",
-          "与原版 Split View Pro 及 cypwn / jtis / tqm-mos / bvn 改版冲突，安装前先卸载；仅面向 iOS 17 隐根环境"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
-      "variants": [
-        {
-          "version": "2.1.0",
-          "date": "2026-12-17",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "未单独验证"
-          ],
-          "ios": [
-            "—"
-          ],
-          "verified": "备份收录（个人使用，未实机验证）",
-          "changes": [
-            "备份收录 split view pro iOS17 优化版 2.1.0 原包（未做改动），仅供个人备份使用"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.wacljcr.keyboardstatus",
-      "display_name": "键盘下方状态",
-      "summary": "在系统键盘底栏加一排常用按钮，并扩展第三方键盘工具栏。",
-      "screenshots": [
-        {
-          "path": "screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg",
-          "caption": "实机效果（图为 Fools 注入版）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮为 Fools 注入版设置入口"
-        }
-      ],
-      "features": [
-        "系统键盘下方一排常用按钮：全选、剪切、复制、粘贴、剪贴板历史、短语、光标左右移、短删、全删、撤销、收起键盘、快捷启动、文言文、切换输入法",
-        "按钮可单独开关、拖动排序；工具栏支持单排／双排、图标版／文字版，字号、间距、左右偏移与上下抬高可调",
-        "隐藏地球键（默认开启）：隐藏系统键盘左下角输入法切换键并禁用点击",
-        "新增第三方键盘扩展工具栏（微信键盘、搜狗输入法等扩展进程）：支持剪切、复制、粘贴、光标左右移、短删、全删、收起键盘、切换输入法",
-        "剪贴板历史与文言文转换为本地实现，不联网；验证码／密码等场景自动隐藏，Flutter / React Native 应用不误判"
-      ],
-      "compatibility": {
-        "notes": [
-          "实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin（rootless /var/jb）；arm64 + arm64e FAT",
-          "本包在原版 1.4.48 基础上合并 KeyboardStatusExt 诊断扩展：修复普通 App 键盘上叠加无作用占位遮罩；系统键盘已实机验证，第三方键盘扩展工具栏为新增测试能力（微信／搜狗键盘如不显示请反馈）",
-          "roothide 用户若在 QQ 等被黑名单屏蔽注入的 App 中使用，请安装「键盘下方状态（Fools 注入版）」",
-          "安装或更新后请杀掉目标 App / 注销重开，让键盘进程重新加载；日志：/var/mobile/Library/KeyboardStatusExt.log"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/KeyboardStatus-iOS17",
-      "log_hint": "反馈请附：插件版本、机型、iOS 版本、越狱环境、使用的键盘（系统／微信／搜狗）、现象与日志（/var/mobile/Library/KeyboardStatusExt.log）。",
-      "variants": [
-        {
-          "version": "1.4.48-3",
-          "date": "2026-12-20",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "rootless",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（系统键盘修复）",
-          "changes": [
-            "修复普通 App 键盘上叠加无作用占位遮罩：只对带 textDocumentProxy 的真实键盘扩展挂工具条",
-            "新增 KeyboardStatusExt 扩展：第三方键盘（微信键盘／搜狗输入法）工具栏与诊断日志",
-            "原版 1.4.48 系统键盘工具栏、隐藏地球键、设置面板与本地功能保持不变"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.wacljcr.keyboardstatus.qq",
-      "display_name": "键盘下方状态（Fools 注入版）",
-      "summary": "Fools 注入版 dylib：适用于 QQ 等越狱插件不生效的 App，TrollFools / JailFools 按应用注入。",
-      "screenshots": [
-        {
-          "path": "screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg",
-          "caption": "实机效果（目标 App 示例）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮进入设置，也可在空格下方 dock 区域双指双击"
-        }
-      ],
-      "features": [
-        "面向任意 App（不限于 QQ）：QQ、银行类、巨魔安装 App 等 tweak 注入不生效或被 roothide 黑名单屏蔽的场景，均可由 TrollFools / JailFools 按应用注入本 dylib",
-        "工具条挂在系统键盘 dock：全选、剪切、复制、粘贴、光标左右移、文首／文末、短删、全删、撤销、收起键盘、切换输入法",
-        "隐藏地球键：隐藏系统键盘左侧输入法切换键并禁用点击",
-        "目标 App 内设置面板：工具条最右侧齿轮打开，或在打开键盘后、空格下方 dock 区域双指双击打开（不是在其他界面双击）",
-        "面板可调按钮开关／排序、图标或文字样式、字号、间距、左右偏移、上下抬高；修改写入目标 App 本地覆盖，也可一键清除覆盖跟随系统设置",
-        "透明背景直接透出键盘 dock 原生外观；免 CydiaSubstrate，FAT arm64 + arm64e，由 TrollFools / JailFools 注入"
-      ],
-      "compatibility": {
-        "notes": [
-          "适用：任意 App（不限于 QQ）；QQ 为首批实机验证案例，其它越狱插件／tweak 注入不生效的 App 可按同样方式注入",
-          "使用：安装载体包后在 /var/mobile/Documents/KeyboardStatusQQ/ 取 KeyboardStatusQQ.dylib，用 TrollFools / JailFools 注入目标 App，彻底杀掉目标 App 冷启动",
-          "实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide（QQ 主进程被黑名单屏蔽仍可生效）",
-          "目标 App 更新后注入会被覆盖，需要重新注入 dylib",
-          "设置入口：打开键盘后工具条最右侧齿轮，或在空格下方 dock 区域双指双击（不是在其他界面双击）",
-          "日志位于目标 App 沙盒 Documents / Library/Caches / tmp 下的 KeyboardStatusQQ.log（文件名沿用 QQ 时期命名，所有 App 通用）；面板底部可查看路径并「复制日志到剪贴板」",
-          "载体包本身不自动注入目标 App，不依赖 mobilesubstrate，不要过 RootHide 转换器；与系统设置里的原插件面板共用偏好，目标 App 内面板修改写入本地覆盖",
-          "包名 com.wacljcr.keyboardstatus.qq 沿用早期 QQ 测试 id，以保持升级链不断；实际适用不限 QQ"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/KeyboardStatus-iOS17",
-      "log_hint": "反馈请附：目标 App 名称与版本、注入方式（TrollFools / JailFools）、机型／iOS／越狱环境、现象、日志（面板「复制日志到剪贴板」）或截图。",
-      "variants": [
-        {
-          "version": "0.1.1",
-          "date": "2026-12-20",
-          "arch": "iphoneos-arm64",
-          "jailbreak": "roothide · 按应用注入",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证",
-          "changes": [
-            "首个发布版：Fools 注入版 dylib + 载体包（免 substrate，FAT arm64+arm64e，不限 QQ）",
-            "工具条背景改为透明，透出键盘 dock 原生外观",
-            "隐藏地球键：按原插件逻辑隐藏最左侧 UIKeyboardDockItemButton 并禁用点击",
-            "目标 App 内设置面板（齿轮／空格下方 dock 区域双指双击）与日志多路径落盘、复制到剪贴板"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.ntonia.scrollshotcc",
-      "display_name": "滚动长截图（RootHide）",
-      "summary": "通过 URL 链接或控制中心模块（PicsewCC）启动滚动长截图（原版备份，个人使用；已实机验证与 BioProtect 4.6 fix1 共存）。",
-      "features": [
-        "启动方式：URL 链接与控制中心模块（PicsewCC）",
-        "支持模块素材更换；内置 Picsew 套壳素材 204 套",
-        "RootHide 原生 arm64e（iphoneos-arm64e）包；依赖 mobilesubstrate、com.opa334.ccsupport、firmware (>= 15.0)",
-        "原版打包收录，未做改动，仅供个人备份使用"
-      ],
-      "compatibility": {
-        "notes": [
-          "备份收录：原作未改动（作者 Ntonia），仅供个人备份使用",
-          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器",
-          "已实机验证与 BioProtect 4.6-222+debug.fix1 共存；原版 BioProtect（4.6-222+debug 及旧 4.7 搬运包）点 PicsewCC 控制中心开关会崩 SpringBoard，必须使用 fix1",
-          "依赖 CCSupport（com.opa334.ccsupport）提供控制中心模块支持"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
-      "variants": [
-        {
-          "version": "1.1.2",
-          "date": "2026-12-25",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（与 BioProtect 4.6 fix1 共存）",
-          "changes": [
-            "备份收录 滚动长截图 1.1.2 RootHide 原包（未做改动），仅供个人备份使用",
-            "实机验证可与 BioProtect 4.6-222+debug.fix1 共存（控制中心 PicsewCC 开关正常）"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "net.limneos.bioprotectxs",
-      "display_name": "BioProtect 4.6（roothide · 共存修复版 fix1）",
-      "summary": "BioProtect 4.6-222+debug roothide 共存修复版（fix1）：修复控制中心开关与设置回前台闪退；自行安装limneso crack 插件解锁授权。",
-      "features": [
-        "基于 BioProtect (iOS 14 to 17) (roothide) 4.6-222+debug 原包修改，Package 名不变",
-        "修复 1：点 PicsewCC / 滚动长截图等控制中心开关时 SpringBoard 崩溃（-[CCUIToggleModule setSelected:] hook 无条件调用 contextModuleContext；补丁改为直通原实现）",
-        "修复 2：设置页退后台再回前台时 Preferences 崩溃（-[BioProtectPrefsListController specifiers] 空数组硬编码 insertObject:atIndex:7/9；补丁改为 addObject 追加）",
-        "arm64 + arm64e 双切片已打补丁并 ldid 重签，保留原包全部保护功能与设置面板",
-        "自行安装limneso crack 插件解锁授权"
-      ],
-      "compatibility": {
-        "notes": [
-          "自行安装limneso crack 插件解锁授权（该 4.6 版本需要额外授权破解插件，否则无法激活）",
-          "已实机验证与滚动长截图 1.1.2（RootHide）共存；iPhone 15 Pro / iOS 17.2.1",
-          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；依赖 mobilesubstrate、preferenceloader",
-          "修改说明：仅替换 BioProtect.dylib（跳过 setSelected 保护分支）与 BioProtectPrefs（4 处 insertObject:atIndex: 改 addObject），其余文件逐字节未动",
-          "控制中心项目上锁（setSelected hook）不再生效；其余保护功能不变",
-          "与旧 rootless/搬运版 BioProtect（如 org.mr.bioprotectxs-rootless）不要共存；安装前先卸载旧包，装完注销/重启 SpringBoard 使其重新加载修复后的 dylib"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
-      "variants": [
-        {
-          "version": "4.6-222+debug.fix1",
-          "date": "2026-12-25",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "iPhone 15 Pro"
-          ],
-          "ios": [
-            "17.2.1"
-          ],
-          "verified": "已验证（与滚动长截图共存）",
-          "changes": [
-            "基于 4.6-222+debug roothide 原包；修复 -[CCUIToggleModule setSelected:] hook 在点击 PicsewCC 等控制中心开关时调用 contextModuleContext 导致 SpringBoard 崩溃（改为直通原实现）",
-            "修复 -[BioProtectPrefsListController specifiers] 空数组上 insertObject:atIndex:7/9 越界导致设置回前台刷新崩溃（4 处改为 addObject 追加；正常布局不变）",
-            "arm64 + arm64e 双切片补丁 + ldid 重签；版本号 4.6-222+debug.fix1（高于原版，可覆盖升级）",
-            "自行安装limneso crack 插件解锁授权"
-          ]
-        }
-      ],
-      "category": "系统",
-      "section": "系统"
-    },
-    {
-      "package": "com.ojbkclub.petdfy",
-      "display_name": "大大肥鱼（PetDFY 桌宠）",
-      "summary": "内置 494 张 PNG 与九套新增服装的大肥鱼 PetDFY 整合包，统一显示名称并移除设置控件流光（原版备份，个人使用）。",
-      "features": [
-        "内置 494 张 PNG 与 3 个 JSON 素材，统一显示名称",
-        "已内置九套新增服装：贝雷帽 / 罗森店员 / 贝壳 / 针织衫 / 连帽衫 / 饭团 / 偶像 / 魔女 / 黄毛绒",
-        "系统原始大小开关；移除设置控件与菜单开关流光，修复菜单标签",
-        "原版打包收录，未做改动，仅供个人备份使用"
-      ],
-      "compatibility": {
-        "notes": [
-          "备份收录：原作未改动，仅供个人备份使用，未实机验证",
-          "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 一休哥",
-          "原包 control 注明：原有授权规则不变；离线静态验证通过，实际渲染与越狱环境兼容性待真机确认",
-          "依赖 mobilesubstrate、firmware (>= 16.0)；与原 com.ojbkclub.petdfy.inputskin 冲突"
-        ]
-      },
-      "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
-      "variants": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-25",
-          "arch": "iphoneos-arm64e",
-          "jailbreak": "roothide 原生",
-          "devices": [
-            "未单独验证"
-          ],
-          "ios": [
-            "—"
-          ],
-          "verified": "备份收录（个人使用，未实机验证）",
-          "changes": [
-            "备份收录 大大肥鱼 1.0.0 原包（未做改动），仅供个人备份使用"
-          ]
-        }
-      ],
-      "category": "桌宠",
-      "section": "桌宠"
+     "version": "0.0.7-1",
+     "date": "2026-11-02",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "修复原版在 iOS 17 不生效，新增字号/位置调节与熄屏省电"
+     ]
     }
-  ]
+   ],
+   "history": [
+    {
+     "version": "0.0.8",
+     "date": "2026-11-02",
+     "status": "已撤回",
+     "notes": [
+      "自建面板真机闪退，撤回，版本回退 0.0.7-1"
+     ]
+    }
+   ],
+   "category": "锁屏",
+   "section": "锁屏"
+  },
+  {
+   "package": "com.sini921.lstimeseconds",
+   "display_name": "LSTimeSeconds (rootless)",
+   "summary": "锁屏时钟显示实时秒数，字号与位置可调（rootless 构建）。",
+   "features": [
+    "锁屏时钟显示实时秒数，自动跟随 12/24 小时制",
+    "字号缩放（0.60–1.25）与上下位置可调",
+    "熄屏暂停刷新省电，亮屏立即恢复",
+    "自带设置面板（启用 / 字号 / 位置 / 注销）"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 14 Pro / iOS 16.0.3；rootless（/var/jb）",
+     "RootHide 用户请装 LSTimeSeconds (RootHide)，两包勿混装",
+     "AOD 暗屏不走秒（系统限制），亮屏立即恢复"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/LSTimeSeconds-iOS17",
+   "log_hint": "日志：/var/mobile/Library/LSTimeSeconds.log（超过 256KB 轮转为 .1）",
+   "variants": [
+    {
+     "version": "0.0.7-5",
+     "date": "2026-11-02",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 14 Pro"
+     ],
+     "ios": [
+      "16.0.3"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "日志轮转与整秒对齐，秒数跳动更匀"
+     ]
+    },
+    {
+     "version": "0.0.7-4",
+     "date": "2026-11-02",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 14 Pro"
+     ],
+     "ios": [
+      "16.0.3"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "修复 iOS 16 熄屏再亮屏秒数冻结"
+     ]
+    },
+    {
+     "version": "0.0.7-2",
+     "date": "2026-11-02",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "未单独验证"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "未单独验证",
+     "changes": [
+      "rootless 适配，功能与 RootHide 版一致"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "0.0.7-3",
+     "date": "2026-11-02",
+     "status": "已撤回",
+     "notes": [
+      "全局 block 方案真机崩溃，撤回"
+     ]
+    },
+    {
+     "version": "0.0.8",
+     "date": "2026-11-02",
+     "status": "已撤回",
+     "notes": [
+      "设置面板真机闪退，撤回"
+     ]
+    }
+   ],
+   "category": "锁屏",
+   "section": "锁屏"
+  },
+  {
+   "package": "com.applockplus.refactored",
+   "display_name": "AppLock+ (应用锁+)",
+   "summary": "按应用注入的应用锁：6 位密码 + Face ID / 触控 ID。",
+   "features": [
+    "6 位应用锁密码，首次启动强制设置",
+    "Face ID / 触控 ID 快捷解锁，失败停留密码页",
+    "连续输错指数冷却，杀进程不重置",
+    "后台快照模糊遮盖；双指双击进设置",
+    "dylib 由 TrollFools / JailFools 注入目标 App"
+   ],
+   "compatibility": {
+    "notes": [
+     "dylib 在 /var/mobile/Documents/AppLockPlus/ 取出，注入后杀 App 重开生效",
+     "实机验证 iPhone 15 Pro / iOS 17.2.1；构建目标 iOS 14+",
+     "免 substrate，不要过 RootHide 转换器"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/AppLockPlus",
+   "log_hint": "反馈时请附：目标 App 名称、注入工具（TrollFools / JailFools）、是否首次启动、是否设置过密码。",
+   "variants": [
+    {
+     "version": "0.4.2-1",
+     "date": "2026-11-04",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide · 按应用注入",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "重构自 ProtectedApp：修复多个解锁绕过问题，补齐密码/生物识别/冷却/中文面板"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.chenlin8023.solo.full",
+   "display_name": "Solo1.0.1优化",
+   "summary": "Solo 1.0.1 + Solo+ 增强层合并单包，装完即用。",
+   "screenshots": [
+    {
+     "path": "screenshots/com.chenlin8023.solo.full/duo-home-1.jpg",
+     "caption": "1.0.1-16 实机主屏：Duo 读数「5G + 小号 A」、圆环下方 97% 电量，Duo 时间已在面板关掉"
+    }
+   ],
+   "features": [
+    "内含 Solo 1.0.1 本体，安装即替换官方包",
+    "状态栏保留开关：主屏原生状态栏可保持显示（默认开）",
+    "美化共存：自动适配 Lunora 胶囊 / 电话助手，按优先级显示",
+    "Duo 开关：独立显示 / 时间 / 环下电量",
+    "数据标识：5G 显示为「5G + 小号 A」，字号字重可调",
+    "Dock 图标上限 5–8（大小/间距请用 Atria 等插件调节）",
+    "轮播铺满：小组件铺满轮播背景（可关）"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 15 Pro / iOS 17.2.1（Lunora + 电话助手共存）；rootless（/var/jb），iOS 16–17",
+     "重要：状态栏美化类插件（Lunora 胶囊、电话助手等）请勿同时开启多个，二选一；切换配置后建议注销一次",
+     "已知限制：App 内 Lunora 胶囊与电话助手可能重合（二选一规避）；Dock 放文件夹不建议开 6+ 图标；轮播铺满可能裁切边缘",
+     "内含 Solo 原文件（归原作者 OaksTheAwesome），请勿二次转载"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/SoloPlus",
+   "log_hint": "日志：/var/jb/var/mobile/Library/Preferences/Solo/Logs/Solo.log（Solo+ 行以 [Solo+] 开头；面板「写入调试日志」开启后才有）",
+   "variants": [
+    {
+     "version": "1.0.1-41",
+     "date": "2026-11-25",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "实机验收",
+     "changes": [
+      "状态栏三方共存重做：Lunora 胶囊 / 电话助手 / 原生按优先级自动协同",
+      "锁屏状态栏：右列原生常显，左列跟随胶囊「锁屏可见」开关",
+      "关闭 Lunora 后主屏状态栏立即恢复，插件开关切换不再残留",
+      "Dock：图标上限扩展 5–8，修复拖入崩溃与错位；大小/间距交由 Atria 调节"
+     ]
+    },
+    {
+     "version": "1.0.1-24",
+     "date": "2026-11-24",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro",
+      "iPhone 14 Pro Max"
+     ],
+     "ios": [
+      "17.2.1",
+      "16.5"
+     ],
+     "verified": "双机实机验收",
+     "changes": [
+      "主题覆盖层识别加固（iOS 16.5 防误判），已验收行为不变"
+     ]
+    },
+    {
+     "version": "1.0.1-23",
+     "date": "2026-11-24",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro",
+      "iPhone 14 Pro Max"
+     ],
+     "ios": [
+      "17.2.1",
+      "16.5"
+     ],
+     "verified": "双机实机验收",
+     "changes": [
+      "状态栏主题共存 + iOS 16.5 兼容 + 挂载/布局时机同步"
+     ]
+    },
+    {
+     "version": "1.0.1-16",
+     "date": "2026-11-23",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "待实机确认",
+     "changes": [
+      "移除桌面歌词模块，面板收敛为 状态栏/Duo/轮播铺满/Dockicon"
+     ]
+    },
+    {
+     "version": "1.0.1-2",
+     "date": "2026-11-23",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "待实机确认",
+     "changes": [
+      "新增 Duo 时间开关与环下电量"
+     ]
+    },
+    {
+     "version": "1.0.1-1",
+     "date": "2026-11-23",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "组成件已验证",
+     "changes": [
+      "首个上架版：Solo 本体 + 增强层合并单包"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "1.0.0",
+     "date": "2026-11-23",
+     "status": "未上架（本地测试）",
+     "notes": [
+      "独立增强包 1.0.0 实机验收；1.0.1-1 起改独立 id 上架"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.chenlin8023.notifiericons",
+   "display_name": "应用通知小图标",
+   "summary": "状态栏显示选中应用的通知小图标，有未读才出现。",
+   "features": [
+    "状态栏下方显示选中 App 的通知小图标，清零即消失",
+    "真实 App 图标，最多 6 个，位置预设 + 微调",
+    "仅桌面 / 锁屏显示，进 App 自动消失",
+    "设置面板选择应用，改动即时生效"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 15 Pro / iOS 17.2.1；rootless（/var/jb）",
+     "仅注入 SpringBoard，App 内不显示",
+     "无数字角标：图标出现即通知"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/notifiericons",
+   "log_hint": "反馈时请附：是否有未读通知、选中的应用、图标行是否出现、设置面板截图。",
+   "variants": [
+    {
+     "version": "0.9.2",
+     "date": "2026-11-03",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "移除角标数字形态定稿；修复图标重叠"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "0.9.1",
+     "date": "2026-11-03",
+     "status": "历史版本",
+     "notes": [
+      "角标数字开关与日志轮转"
+     ]
+    },
+    {
+     "version": "0.9.0",
+     "date": "2026-11-03",
+     "status": "历史版本",
+     "notes": [
+      "真图标链路打通"
+     ]
+    }
+   ],
+   "category": "状态栏",
+   "section": "状态栏"
+  },
+  {
+   "package": "com.local.callassistportleak",
+   "display_name": "CallAssist PortLeak",
+   "summary": "SpringBoard 端口泄漏观测与止血工具。",
+   "features": [
+    "定期输出端口 / fd 统计与泄漏指标",
+    "泄漏连接按回收名单自动清理（名单可配置）",
+    "系统框架路径的连接不碰"
+   ],
+   "compatibility": {
+    "notes": [
+     "原生 roothide arm64e，不过转换器",
+     "2.0.14 已验证回收有效；2.1.0 待真机确认",
+     "从旧 ID（com.local.bioprotectleakguard）升级先卸旧包"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/CallAssist-PortLeak",
+   "log_hint": "反馈时请附：CallAssistLeakGuard 的 guard.log、config.plist 中 XPCReclaimServices、设备使用时长与复现步骤。",
+   "variants": [
+    {
+     "version": "2.1.0",
+     "date": "2026-11-03",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "待确认（2.0.14 已验证）",
+     "changes": [
+      "更名 CallAssistLeakGuard（包 ID 待改），回收名单可配置"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "2.0.14",
+     "date": "2026-11-03",
+     "status": "旧 ID 已验证",
+     "notes": [
+      "回收服务范围可配置"
+     ]
+    },
+    {
+     "version": "2.0.13",
+     "date": "2026-11-02",
+     "status": "旧 ID 已验证",
+     "notes": [
+      "真机确认回收有效，新增 p5 指标"
+     ]
+    },
+    {
+     "version": "2.0.7 / 2.0.8",
+     "date": "2026-10-26",
+     "status": "旧 ID 历史版本",
+     "notes": [
+      "修复崩溃与定时器问题"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.local.volmanaudioqueue.full",
+   "display_name": "音量管理器",
+   "summary": "每个 App 独立音量，多 App 同时播放互不打断。",
+   "features": [
+    "每个 App 独立音量（最低静音），即时生效",
+    "应用白名单：未勾选 = 完全不注入",
+    "音量 HUD 只显示白名单应用，支持透明化",
+    "混音开关实时生效，多 App 同播"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 15 Pro / iOS 17.2.1；rootless（/var/jb），arm64",
+     "已知限制：部分沙盒 App（红果/汽水类）无音量调节",
+     "App 商店更新后注入可能失效；推荐改用「音量管理器 Dylib（注入版）」（二选一）"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/VolumeManager-iOS17",
+   "log_hint": "反馈时请附：App 容器 Documents 下的 VolMan 日志、日志头版本、RC探针行（缩放统计）、注入形态（动态注入 / JailFools 拷贝）、复现步骤。",
+   "variants": [
+    {
+     "version": "2.0.4",
+     "date": "2026-11-19",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "显示名改为「音量管理器」"
+     ]
+    },
+    {
+     "version": "2.0.3",
+     "date": "2026-11-19",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "自研面板替换旧面板，应用白名单上线"
+     ]
+    },
+    {
+     "version": "1.3.4",
+     "date": "2026-11-18",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "音量缩放防护 + 安装自动刷新注入副本"
+     ]
+    },
+    {
+     "version": "1.3.0",
+     "date": "2026-11-04",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "修长时间播放后静音失效"
+     ]
+    },
+    {
+     "version": "1.2.0",
+     "date": "2026-10-23",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "新增混音层，多 App 同播"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "2.0.0 – 2.0.2",
+     "date": "2026-11-19",
+     "status": "未上架（rc 迭代，改动并入 2.0.3）",
+     "notes": [
+      "rc 迭代，改动并入 2.0.3"
+     ]
+    },
+    {
+     "version": "1.3.1 – 1.3.3",
+     "date": "2026-11-18",
+     "status": "未上架（改动并入 1.3.4 发布）",
+     "notes": [
+      "改动并入 1.3.4"
+     ]
+    },
+    {
+     "version": "1.2.1 – 1.2.7",
+     "date": "2026-11-03",
+     "status": "未上架 / 已移除",
+     "notes": [
+      "多变量优化期，由 1.3.0 重新定案"
+     ]
+    },
+    {
+     "version": "1.1.3 / 1.1.0",
+     "date": "2026-10-23",
+     "status": "历史版本",
+     "notes": [
+      "面板净化与权限修正"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.local.volmanaudioqueue.dylib",
+   "display_name": "音量管理器 Dylib（注入版）",
+   "summary": "音量管理器 dylib 注入版：摇一摇唤出音量弹窗，App 更新后注入自动恢复。",
+   "features": [
+    "每个 App 独立音量 + 混音无条件生效",
+    "App 内摇一摇唤出弹窗：拖动预览、松手生效、自动收场",
+    "dylib 由 JailFools / TrollFools 注入，App 更新后自动恢复",
+    "崩溃止血：对应 App 容器建 vmaq-novolume 空文件"
+   ],
+   "compatibility": {
+    "notes": [
+     "使用：下载 deb 提取 dylib，注入后杀 App 重开生效",
+     "与「音量管理器」full 版二选一，勿双引擎",
+     "实测 iPhone 15 Pro / iOS 17.2.1 / RootHide（JailFools）",
+     "已知限制：部分 App 只能混音不可调音量；个别 App 闪退按上条止血"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/VolumeManager-iOS17",
+   "log_hint": "反馈时请附：App 容器 Documents 下的 vmaq.log（含日志头版本行）、摇一摇与弹窗行为、是否已放 vmaq-novolume、复现步骤。",
+   "variants": [
+    {
+     "version": "2.1.4",
+     "date": "2026-11-22",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless · dylib 注入",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "首发 dylib 注入版：无白名单无总开关，配置自包含"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "moe.waru.jikan",
+   "display_name": "Jikan（锁屏充电预估）",
+   "summary": "锁屏实时显示充满电所需时间预估。",
+   "features": [
+    "锁屏胶囊实时显示距充满电 / 目标电量的时间",
+    "充电目标可调，支持官方模型与自学习算法",
+    "胶囊样式 / 位置 / 透明度可调，可堆叠电压温度功率",
+    "达到目标电量推送通知"
+   ],
+   "compatibility": {
+    "notes": [
+     "原生 roothide arm64e，直接安装不过转换器；iOS 14+",
+     "1.2.1-1+debug 为内置中文分支；1.2.0 为上游英文原版",
+     "与简体中文语言包互斥，二选一"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Jikan",
+   "variants": [
+    {
+     "version": "1.2.1-1+debug",
+     "date": "2026-11-08",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "内置简体中文（109 条文案），官方工具链构建"
+     ]
+    },
+    {
+     "version": "1.2.0",
+     "date": "2026-11-06",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "上游官方原版，英文界面"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "1.2.1-local",
+     "date": "2026-11-08",
+     "status": "已放弃",
+     "notes": [
+      "本地构建线真机安全模式，改用官方工具链"
+     ]
+    }
+   ],
+   "category": "锁屏",
+   "section": "锁屏"
+  },
+  {
+   "package": "moe.waru.jikan.lang.zh-hans",
+   "display_name": "Jikan 简体中文语言包",
+   "summary": "Jikan 简体中文语言包（纯数据包）。",
+   "features": [
+    "设置页 / 锁屏胶囊 / 通知 109 条文案全中文",
+    "纯数据包，不含二进制",
+    "本体新增文案自动回退英文"
+   ],
+   "compatibility": {
+    "notes": [
+     "先装 Jikan 本体 1.2+，系统语言为简体中文时生效",
+     "与内置中文分支构建（1.2.1-1+debug）互斥"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Jikan",
+   "variants": [
+    {
+     "version": "1.2.1",
+     "date": "2026-11-08",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "首发 109 条简体中文文案"
+     ]
+    }
+   ],
+   "category": "语言包",
+   "section": "语言包"
+  },
+  {
+   "package": "byg.iosios.net.mutool",
+   "display_name": "MUtool 工具箱（rootless · 授权破解版）",
+   "summary": "MUtool(rootless) 授权破解版：免授权码安装即用，功能与官方一致。",
+   "features": [
+    "基于官方 2.2.95 二进制修改，仅去除授权，功能与官方一致",
+    "无需授权码、不连授权服务器",
+    "旧版 2.2.80-13（含净化与悬浮窗修复）保留可回退"
+   ],
+   "compatibility": {
+    "notes": [
+     "rootless 包（/var/jb）；RootHide 经转换器安装",
+     "与 roothide 线修改版（com.muzi.mutool）同路径不可共存，二选一",
+     "实机验证 iPhone 15 Pro / iOS 17.2.1（经转换器）；官方声明 iOS 15–17"
+    ]
+   },
+   "repo_url": "https://github.com/muzikeji",
+   "variants": [
+    {
+     "version": "2.2.95-2",
+     "date": "2026-11-22",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（实机确认）",
+     "changes": [
+      "基于官方 2.2.95 rootless 原包去授权"
+     ]
+    },
+    {
+     "version": "2.2.80-13",
+     "date": "2026-11-18",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（实机确认）",
+     "changes": [
+      "官方 2.2.80 基线重建：去授权 + 痕迹净化 + 悬浮窗修复"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "2.2.80-1 ~ -12",
+     "date": "2026-11-09 ~ 11-12",
+     "status": "已下架（全部被 2.2.80-13 取代，不再提供历史版本回退）",
+     "notes": [
+      "全部被 2.2.80-13 取代，不再提供回退"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统",
+   "log_hint": "反馈前请先确认版本：2.2.95-2 / 2.2.80-13 均无需任何授权码。"
+  },
+  {
+   "package": "com.muzi.mutool",
+   "display_name": "MUtool 工具箱（roothide · 授权破解版）",
+   "summary": "MUtool(roothide) 授权破解版：免授权码安装即用，功能与官方一致。",
+   "features": [
+    "基于官方 2.2.95 二进制修改，仅去除授权，功能与官方一致",
+    "无需授权码、不连授权服务器",
+    "旧版 2.2.89-1/-2、2.1.66-1 保留可回退"
+   ],
+   "compatibility": {
+    "notes": [
+     "原生 roothide arm64e，直接安装不过转换器；官方声明 iOS 15–17，实机验证 17.2.1",
+     "与官方包同 id，安装即覆盖；回滚重装官方包",
+     "与 rootless 线修改版（byg.iosios.net.mutool）同路径不可共存，二选一"
+    ]
+   },
+   "log_hint": "反馈前请先确认版本：2.2.95-1 / 2.2.89-1 / 2.2.89-2 无需任何授权码；2.1.66-1 需在授权码栏填任意非空字符串。",
+   "repo_url": "https://github.com/muzikeji",
+   "variants": [
+    {
+     "version": "2.1.66-1",
+     "date": "2026-11-18",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（实机确认）",
+     "changes": [
+      "旧授权体系版本：授权码填任意非空字符"
+     ]
+    },
+    {
+     "version": "2.2.89-1",
+     "date": "2026-11-18",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（实机确认）",
+     "changes": [
+      "官方 2.2.89 基线去授权"
+     ]
+    },
+    {
+     "version": "2.2.89-2",
+     "date": "2026-11-19",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（实机确认）",
+     "changes": [
+      "去授权 + 修悬浮窗位置漂移"
+     ]
+    },
+    {
+     "version": "2.2.95-1",
+     "date": "2026-11-22",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（实机确认）",
+     "changes": [
+      "基于官方 2.2.95 roothide 原包去授权"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.rein.petdfyvoice",
+   "display_name": "Rein 大肥鱼·语音持续录音版",
+   "summary": "大肥鱼 PetDFY 1.2.1 全功能版：语音输入不再自动结束，点宠物结束录音（原作备份）。",
+   "features": [
+    "SpringBoard 桌面悬浮桌宠，双击对话、长按语音",
+    "语音输入不再自动结束，点宠物结束录音",
+    "支持自配 OpenAI 兼容端点与豆包 TTS",
+    "内置设置面板：AI 服务 / 语音 / 设备控制 / 素材导入",
+    "素材包需单独下载并导入，导入后桌面才会出现大肥鱼"
+   ],
+   "compatibility": {
+    "notes": [
+     "原作 Rein 打包（com.rein.petdfyvoice 1.2.1-3），roothide 原生 arm64e，直接安装不过转换器",
+     "必须下载并导入素材包，桌面才会出现大肥鱼（素材根 /var/mobile/Xfy）",
+     "本包为原作备份收录、未做改动；开源重建与增强见项目仓库 PetDFY-merged"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/PetDFY-merged",
+   "extra_downloads": [
+    {
+     "title": "下载素材包（必须导入）",
+     "url": "assets/PetDFY-assets.zip",
+     "note": "必须下载素材包并导入插件，桌面才会出现大肥鱼。"
+    }
+   ],
+   "variants": [
+    {
+     "version": "1.2.1-3",
+     "date": "2026-12-10",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "备份收录（原作未改动）",
+     "changes": [
+      "Rein 大肥鱼·语音持续录音版 1.2.1-3，作为原作备份收录到本源"
+     ]
+    }
+   ],
+   "category": "桌宠",
+   "section": "桌宠"
+  },
+  {
+   "package": "com.minis.dafeiyupet",
+   "display_name": "大肥鱼桌宠（Dafeiyu Pet）",
+   "summary": "蓝发鲸尾女仆桌宠：常驻主屏幕与 App 之上，单击摸头、双击语音、长按对话，兼容任意 OpenAI 接口。",
+   "features": [
+    "常驻主屏幕与 App 之上，单击摸头、双击语音、长按对话",
+    "兼容任意 OpenAI 接口（自配 BaseURL / Key / 模型）",
+    "可选云 TTS（豆包 / OpenAI），默认关闭",
+    "自带基础动作素材即可出宠，完整动作包运行期从 GitHub 自动拉取",
+    "内置设置面板：AI 服务 / 人设提示词 / 语音 / 素材诊断"
+   ],
+   "compatibility": {
+    "notes": [
+     "原作 Minis 打包（com.minis.dafeiyupet 1.7.2），roothide 原生 arm64e，直接安装",
+     "本包为原作备份收录、未做改动；作者无公开源码",
+     "素材 CC BY-NC-SA 4.0（非商用），派生自 taikulayyds/Dafeiyu-Pet-actions"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Dafeiyu-Pet-actions",
+   "variants": [
+    {
+     "version": "1.7.2",
+     "date": "2026-12-10",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "备份收录（原作未改动）",
+     "changes": [
+      "Minis 大肥鱼桌宠（Dafeiyu Pet）1.7.2，作为原作备份收录到本源"
+     ]
+    }
+   ],
+   "category": "桌宠",
+   "section": "桌宠"
+  },
+  {
+   "package": "com.chenlin8023.supervolume.re",
+   "display_name": "多路音量控制 Re（复原+增强版）",
+   "summary": "每个应用独立音量与混音的 SpringBoard HUD，复原自 com.xx.supervolume 0.1.15 并增强。",
+   "features": [
+    "每个白名单应用独立音量（AVPlayer / AVAudioPlayer / AudioQueue / RemoteIO 全管线）",
+    "混音改写：注入应用与其他应用同时播放互不打断",
+    "SpringBoard 横排胶囊 HUD：点击调音量、拖动微调、双击静音、显示系统音量读数",
+    "呼出方式：双指下滑（可开关）/ 音量变化呼出（可开关）/ Darwin 通知",
+    "点任意空白关闭 HUD，触摸不穿透到底层界面",
+    "白名单注入守护：改设置自动同步注入名单，无需重打包",
+    "同屏最多 7 个胶囊，超出可左右滑动查看"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 15 Pro / iOS 17.2.1；原生 roothide arm64e，直接安装不过转换器",
+     "安装前必须先卸载原版 com.xx.supervolume（同路径双装=双重注入）",
+     "为闭源插件 com.xx.supervolume 0.1.15 的行为级净室复原（源码全部重写，MIT，仅供学习研究）",
+     "巨魔 / 越狱屏蔽类应用（红果短剧、汽水音乐等）不会被注入；其后台播放混音由其他注入应用侧达成"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/SuperVolume-Re",
+   "log_hint": "诊断日志：/var/mobile/Library/SuperVolumeRe/diag.log（各应用事件汇入同一文件，超 256KB 自动从头重记；反馈时请附上）",
+   "variants": [
+    {
+     "version": "0.1.16-re.8",
+     "date": "2026-12-15",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "首个上架版：三管线独立音量 + 混音 + 胶囊 HUD + 白名单注入守护",
+      "音量键三源呼出 / 双指下滑 / 点空白关闭（触摸层结构隔断不穿透）",
+      "呼出方式双开关（双指下滑 / 音量变化呼出），同屏胶囊上限 7 个可滑动"
+     ]
+    }
+   ],
+   "history": [
+    {
+     "version": "0.1.15-re.1 ~ 0.1.16-re.7",
+     "date": "2026-12-11 ~ 12-14",
+     "status": "未上架（实机迭代）",
+     "notes": [
+      "复原与触摸拦截方案七轮实机迭代，定稿并入 0.1.16-re.8"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.dao.milkywayreborn",
+   "display_name": "MilkyWayReborn（窗口化分屏）",
+   "summary": "窗口化分屏插件：长按图标或后台卡片把 App 变成可缩放窗口（原版备份，个人使用）。",
+   "features": [
+    "长按 App 图标菜单，或按住后台程序卡片 1.5 秒，即可将该程序分屏",
+    "红按钮关闭窗口（长按彻底杀死）、黄按钮最小化（长按胶囊彻底杀死）、绿按钮最大化",
+    "原版打包收录，未做改动，仅供个人备份使用"
+   ],
+   "compatibility": {
+    "notes": [
+     "备份收录：原作未改动，仅供个人备份使用，未实机验证",
+     "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 MilkyWay Reborn",
+     "依赖 mobilesubstrate；与原 com.milkyway.reborn 冲突"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+   "variants": [
+    {
+     "version": "1.4",
+     "date": "2026-12-17",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "未单独验证"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "备份收录（个人使用，未实机验证）",
+     "changes": [
+      "备份收录 MilkyWayReborn 1.4 原包（未做改动），仅供个人备份使用"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.mlgm.pulloverx",
+   "display_name": "PullOver X（悬浮多任务 · 分屏优化版）",
+   "summary": "悬浮多任务窗口工具（PullOver Pro 系）。2.0.1-1 为分屏优化版：真后台保活 / 冷启动浮窗化 / 触摸修复；2.0 为原版备份。",
+   "features": [
+    "悬浮多任务窗口：将任意 App 以浮窗形式运行，把手唤出",
+    "真后台保活：收起浮窗或把手切换 App 后，被托管过的 App 继续后台运行（等效 MilkyWay）",
+    "冷启动浮窗化：未打开过的 App 点把手即可直接以浮窗启动（自动唤醒挂起进程）",
+    "触摸修复：收起时拆除隐藏宿主视图，全屏打开不再屏闪/触摸失灵",
+    "彻底关闭：浮窗右上角红色 ✕ 点按收起、长按 0.5 秒强制关闭当前 App",
+    "面板开关：真后台 / 拆宿主视图 / 左手模式（把手换边）均可关闭回退原版行为"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 15 Pro / iOS 17.2.1（RootHide 隐藏越狱）：多轮日志核验，冷启动/切换保活/长按杀后台均验收",
+     "基于 mlgm66/PullOver-X（GPL-3.0）修改，源码公开于 fork 仓库；上一作者 mlgm66 的原仓库链接保留在面板「当前维护」里",
+     "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器",
+     "依赖 mobilesubstrate、preferenceloader、com.opa334.altlist；与原版 Pullover Pro 冲突并替换",
+     "2.0 为原版备份（未改动、未实机验证）；2.0.1-1 起为分屏优化线"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/PullOver-X",
+   "variants": [
+    {
+     "version": "2.0.1-1",
+     "date": "2026-12-27",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "实机验收（iPhone 15 Pro / iOS 17.2.1，多轮日志核验）",
+     "changes": [
+      "真后台保活：收起/把手切换后 App 继续运行，1 秒重申前台；面板开关可关",
+      "冷启动浮窗化：挂起启动后自动唤醒进程（task_resume/SIGCONT 兜底），修复浮窗空白与 12 秒托管失败",
+      "修复收起后全屏打开 App 的屏闪与触摸失灵（收起时拆除隐藏宿主视图）",
+      "新增浮窗右上角红色关闭按钮：点按收起，长按 0.5 秒彻底关闭当前 App 并清出保活池",
+      "看门狗终局一搏：托管失败前最后一次唤醒；场景从未渲染的僵死进程自动清理",
+      "设置面板：新机制分段说明、「当前维护」补充 Chenlin 仓库链接（mlgm66 原链接保留）"
+     ]
+    },
+    {
+     "version": "2.0",
+     "date": "2026-12-17",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "未单独验证"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "备份收录（个人使用，未实机验证）",
+     "changes": [
+      "备份收录 PullOver X 2.0 原包（未做改动），仅供个人备份使用"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统",
+   "log_hint": "日志：/var/mobile/Library/Logs/PullOverX/pulloverx.log（会话头含版本号；1MB 轮转保留 3 份）"
+  },
+  {
+   "package": "com.sunshinesong.split-view-pro",
+   "display_name": "split view pro（iOS 17 优化版）",
+   "summary": "RootHide 真分屏插件：任意 App 塞进可调大小浮窗，多窗口并行（原版备份，个人使用）。",
+   "features": [
+    "真浮窗分屏：任意 App 在独立浮窗中运行，可拖动、缩放，支持三屏模式",
+    "arc 环形菜单：从屏幕角落滑出，按钮大小与弧半径可调，支持震动反馈",
+    "浮窗增强：极简模式、自动钉住、图钉位置、横竖屏尺寸记忆、桌面唤起",
+    "7 个组件均为 arm64 + arm64e 双架构，带 .roothidepatch 隐根重定向",
+    "原版打包收录，未做改动，仅供个人备份使用"
+   ],
+   "compatibility": {
+    "notes": [
+     "备份收录：原作未改动，仅供个人备份使用，未实机验证",
+     "roothide 原生 arm64e（iphoneos-arm64e），含 .roothidepatch 重定向；作者 kanuo",
+     "Pre-Depends: rootless-compat (>= 0.9)；依赖 mobilesubstrate、preferenceloader、com.opa334.altlist",
+     "与原版 Split View Pro 及 cypwn / jtis / tqm-mos / bvn 改版冲突，安装前先卸载；仅面向 iOS 17 隐根环境"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+   "variants": [
+    {
+     "version": "2.1.0",
+     "date": "2026-12-17",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "未单独验证"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "备份收录（个人使用，未实机验证）",
+     "changes": [
+      "备份收录 split view pro iOS17 优化版 2.1.0 原包（未做改动），仅供个人备份使用"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.wacljcr.keyboardstatus",
+   "display_name": "键盘下方状态",
+   "summary": "在系统键盘底栏加一排常用按钮，并扩展第三方键盘工具栏。",
+   "screenshots": [
+    {
+     "path": "screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg",
+     "caption": "实机效果（图为 Fools 注入版）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮为 Fools 注入版设置入口"
+    }
+   ],
+   "features": [
+    "系统键盘下方一排常用按钮：全选、剪切、复制、粘贴、剪贴板历史、短语、光标左右移、短删、全删、撤销、收起键盘、快捷启动、文言文、切换输入法",
+    "按钮可单独开关、拖动排序；工具栏支持单排／双排、图标版／文字版，字号、间距、左右偏移与上下抬高可调",
+    "隐藏地球键（默认开启）：隐藏系统键盘左下角输入法切换键并禁用点击",
+    "新增第三方键盘扩展工具栏（微信键盘、搜狗输入法等扩展进程）：支持剪切、复制、粘贴、光标左右移、短删、全删、收起键盘、切换输入法",
+    "剪贴板历史与文言文转换为本地实现，不联网；验证码／密码等场景自动隐藏，Flutter / React Native 应用不误判"
+   ],
+   "compatibility": {
+    "notes": [
+     "实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin（rootless /var/jb）；arm64 + arm64e FAT",
+     "本包在原版 1.4.48 基础上合并 KeyboardStatusExt 诊断扩展：修复普通 App 键盘上叠加无作用占位遮罩；系统键盘已实机验证，第三方键盘扩展工具栏为新增测试能力（微信／搜狗键盘如不显示请反馈）",
+     "roothide 用户若在 QQ 等被黑名单屏蔽注入的 App 中使用，请安装「键盘下方状态（Fools 注入版）」",
+     "安装或更新后请杀掉目标 App / 注销重开，让键盘进程重新加载；日志：/var/mobile/Library/KeyboardStatusExt.log"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/KeyboardStatus-iOS17",
+   "log_hint": "反馈请附：插件版本、机型、iOS 版本、越狱环境、使用的键盘（系统／微信／搜狗）、现象与日志（/var/mobile/Library/KeyboardStatusExt.log）。",
+   "variants": [
+    {
+     "version": "1.4.48-3",
+     "date": "2026-12-20",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（系统键盘修复）",
+     "changes": [
+      "修复普通 App 键盘上叠加无作用占位遮罩：只对带 textDocumentProxy 的真实键盘扩展挂工具条",
+      "新增 KeyboardStatusExt 扩展：第三方键盘（微信键盘／搜狗输入法）工具栏与诊断日志",
+      "原版 1.4.48 系统键盘工具栏、隐藏地球键、设置面板与本地功能保持不变"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.wacljcr.keyboardstatus.qq",
+   "display_name": "键盘下方状态（Fools 注入版）",
+   "summary": "Fools 注入版 dylib：适用于 QQ 等越狱插件不生效的 App，TrollFools / JailFools 按应用注入。",
+   "screenshots": [
+    {
+     "path": "screenshots/com.wacljcr.keyboardstatus/qq-keyboard.jpg",
+     "caption": "实机效果（目标 App 示例）：打开键盘后，快捷键栏显示在空格下方；最右侧齿轮进入设置，也可在空格下方 dock 区域双指双击"
+    }
+   ],
+   "features": [
+    "面向任意 App（不限于 QQ）：QQ、银行类、巨魔安装 App 等 tweak 注入不生效或被 roothide 黑名单屏蔽的场景，均可由 TrollFools / JailFools 按应用注入本 dylib",
+    "工具条挂在系统键盘 dock：全选、剪切、复制、粘贴、光标左右移、文首／文末、短删、全删、撤销、收起键盘、切换输入法",
+    "隐藏地球键：隐藏系统键盘左侧输入法切换键并禁用点击",
+    "目标 App 内设置面板：工具条最右侧齿轮打开，或在打开键盘后、空格下方 dock 区域双指双击打开（不是在其他界面双击）",
+    "面板可调按钮开关／排序、图标或文字样式、字号、间距、左右偏移、上下抬高；修改写入目标 App 本地覆盖，也可一键清除覆盖跟随系统设置",
+    "透明背景直接透出键盘 dock 原生外观；免 CydiaSubstrate，FAT arm64 + arm64e，由 TrollFools / JailFools 注入"
+   ],
+   "compatibility": {
+    "notes": [
+     "适用：任意 App（不限于 QQ）；QQ 为首批实机验证案例，其它越狱插件／tweak 注入不生效的 App 可按同样方式注入",
+     "使用：安装载体包后在 /var/mobile/Documents/KeyboardStatusQQ/ 取 KeyboardStatusQQ.dylib，用 TrollFools / JailFools 注入目标 App，彻底杀掉目标 App 冷启动",
+     "实机验证 iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide（QQ 主进程被黑名单屏蔽仍可生效）",
+     "目标 App 更新后注入会被覆盖，需要重新注入 dylib",
+     "设置入口：打开键盘后工具条最右侧齿轮，或在空格下方 dock 区域双指双击（不是在其他界面双击）",
+     "日志位于目标 App 沙盒 Documents / Library/Caches / tmp 下的 KeyboardStatusQQ.log（文件名沿用 QQ 时期命名，所有 App 通用）；面板底部可查看路径并「复制日志到剪贴板」",
+     "载体包本身不自动注入目标 App，不依赖 mobilesubstrate，不要过 RootHide 转换器；与系统设置里的原插件面板共用偏好，目标 App 内面板修改写入本地覆盖",
+     "包名 com.wacljcr.keyboardstatus.qq 沿用早期 QQ 测试 id，以保持升级链不断；实际适用不限 QQ"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/KeyboardStatus-iOS17",
+   "log_hint": "反馈请附：目标 App 名称与版本、注入方式（TrollFools / JailFools）、机型／iOS／越狱环境、现象、日志（面板「复制日志到剪贴板」）或截图。",
+   "variants": [
+    {
+     "version": "0.1.1",
+     "date": "2026-12-20",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "roothide · 按应用注入",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "首个发布版：Fools 注入版 dylib + 载体包（免 substrate，FAT arm64+arm64e，不限 QQ）",
+      "工具条背景改为透明，透出键盘 dock 原生外观",
+      "隐藏地球键：按原插件逻辑隐藏最左侧 UIKeyboardDockItemButton 并禁用点击",
+      "目标 App 内设置面板（齿轮／空格下方 dock 区域双指双击）与日志多路径落盘、复制到剪贴板"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.ntonia.scrollshotcc",
+   "display_name": "滚动长截图（RootHide）",
+   "summary": "通过 URL 链接或控制中心模块（PicsewCC）启动滚动长截图（原版备份，个人使用；已实机验证与 BioProtect 4.6 fix1 共存）。",
+   "features": [
+    "启动方式：URL 链接与控制中心模块（PicsewCC）",
+    "支持模块素材更换；内置 Picsew 套壳素材 204 套",
+    "RootHide 原生 arm64e（iphoneos-arm64e）包；依赖 mobilesubstrate、com.opa334.ccsupport、firmware (>= 15.0)",
+    "原版打包收录，未做改动，仅供个人备份使用"
+   ],
+   "compatibility": {
+    "notes": [
+     "备份收录：原作未改动（作者 Ntonia），仅供个人备份使用",
+     "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器",
+     "已实机验证与 BioProtect 4.6-222+debug.fix1 共存；原版 BioProtect（4.6-222+debug 及旧 4.7 搬运包）点 PicsewCC 控制中心开关会崩 SpringBoard，必须使用 fix1",
+     "依赖 CCSupport（com.opa334.ccsupport）提供控制中心模块支持"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+   "variants": [
+    {
+     "version": "1.1.2",
+     "date": "2026-12-25",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（与 BioProtect 4.6 fix1 共存）",
+     "changes": [
+      "备份收录 滚动长截图 1.1.2 RootHide 原包（未做改动），仅供个人备份使用",
+      "实机验证可与 BioProtect 4.6-222+debug.fix1 共存（控制中心 PicsewCC 开关正常）"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "net.limneos.bioprotectxs",
+   "display_name": "BioProtect 4.6（roothide · 共存修复版 fix1）",
+   "summary": "BioProtect 4.6-222+debug roothide 共存修复版（fix1）：修复控制中心开关与设置回前台闪退；自行安装limneso crack 插件解锁授权。",
+   "features": [
+    "基于 BioProtect (iOS 14 to 17) (roothide) 4.6-222+debug 原包修改，Package 名不变",
+    "修复 1：点 PicsewCC / 滚动长截图等控制中心开关时 SpringBoard 崩溃（-[CCUIToggleModule setSelected:] hook 无条件调用 contextModuleContext；补丁改为直通原实现）",
+    "修复 2：设置页退后台再回前台时 Preferences 崩溃（-[BioProtectPrefsListController specifiers] 空数组硬编码 insertObject:atIndex:7/9；补丁改为 addObject 追加）",
+    "arm64 + arm64e 双切片已打补丁并 ldid 重签，保留原包全部保护功能与设置面板",
+    "自行安装limneso crack 插件解锁授权"
+   ],
+   "compatibility": {
+    "notes": [
+     "自行安装limneso crack 插件解锁授权（该 4.6 版本需要额外授权破解插件，否则无法激活）",
+     "已实机验证与滚动长截图 1.1.2（RootHide）共存；iPhone 15 Pro / iOS 17.2.1",
+     "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；依赖 mobilesubstrate、preferenceloader",
+     "修改说明：仅替换 BioProtect.dylib（跳过 setSelected 保护分支）与 BioProtectPrefs（4 处 insertObject:atIndex: 改 addObject），其余文件逐字节未动",
+     "控制中心项目上锁（setSelected hook）不再生效；其余保护功能不变",
+     "与旧 rootless/搬运版 BioProtect（如 org.mr.bioprotectxs-rootless）不要共存；安装前先卸载旧包，装完注销/重启 SpringBoard 使其重新加载修复后的 dylib"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+   "variants": [
+    {
+     "version": "4.6-222+debug.fix1",
+     "date": "2026-12-25",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证（与滚动长截图共存）",
+     "changes": [
+      "基于 4.6-222+debug roothide 原包；修复 -[CCUIToggleModule setSelected:] hook 在点击 PicsewCC 等控制中心开关时调用 contextModuleContext 导致 SpringBoard 崩溃（改为直通原实现）",
+      "修复 -[BioProtectPrefsListController specifiers] 空数组上 insertObject:atIndex:7/9 越界导致设置回前台刷新崩溃（4 处改为 addObject 追加；正常布局不变）",
+      "arm64 + arm64e 双切片补丁 + ldid 重签；版本号 4.6-222+debug.fix1（高于原版，可覆盖升级）",
+      "自行安装limneso crack 插件解锁授权"
+     ]
+    }
+   ],
+   "category": "系统",
+   "section": "系统"
+  },
+  {
+   "package": "com.ojbkclub.petdfy",
+   "display_name": "大大肥鱼（PetDFY 桌宠）",
+   "summary": "内置 494 张 PNG 与九套新增服装的大肥鱼 PetDFY 整合包，统一显示名称并移除设置控件流光（原版备份，个人使用）。",
+   "features": [
+    "内置 494 张 PNG 与 3 个 JSON 素材，统一显示名称",
+    "已内置九套新增服装：贝雷帽 / 罗森店员 / 贝壳 / 针织衫 / 连帽衫 / 饭团 / 偶像 / 魔女 / 黄毛绒",
+    "系统原始大小开关；移除设置控件与菜单开关流光，修复菜单标签",
+    "原版打包收录，未做改动，仅供个人备份使用"
+   ],
+   "compatibility": {
+    "notes": [
+     "备份收录：原作未改动，仅供个人备份使用，未实机验证",
+     "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器；作者 一休哥",
+     "原包 control 注明：原有授权规则不变；离线静态验证通过，实际渲染与越狱环境兼容性待真机确认",
+     "依赖 mobilesubstrate、firmware (>= 16.0)；与原 com.ojbkclub.petdfy.inputskin 冲突"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+   "variants": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-25",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "未单独验证"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "备份收录（个人使用，未实机验证）",
+     "changes": [
+      "备份收录 大大肥鱼 1.0.0 原包（未做改动），仅供个人备份使用"
+     ]
+    }
+   ],
+   "category": "桌宠",
+   "section": "桌宠"
+  }
+ ]
 }

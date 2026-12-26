@@ -26,6 +26,7 @@ https://chenlin8023.github.io/
 | Jikan 简体中文语言包 | 语言包 | 1.2.1 | `iphoneos-arm64e` | iPhone 15 Pro / iOS 17.2.1 | [Jikan](https://github.com/Chenlin8023/Jikan) |
 | 键盘下方状态（含第三方键盘扩展） | 系统 | 1.4.48-3 | `iphoneos-arm64` | 系统键盘已实机验证；第三方键盘扩展待确认（iPhone 15 Pro / iOS 17.2.1） | [KeyboardStatus-iOS17](https://github.com/Chenlin8023/KeyboardStatus-iOS17) |
 | 键盘下方状态（Fools 注入版） | 系统 | 0.1.1 | `iphoneos-arm64` | iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide | [KeyboardStatus-iOS17](https://github.com/Chenlin8023/KeyboardStatus-iOS17) |
+| PullOver X（悬浮多任务 · 分屏优化版） | 系统 | 2.0.1-1（另有 2.0 原版备份） | `iphoneos-arm64e` | iPhone 15 Pro / iOS 17.2.1（多轮日志核验） | [PullOver-X](https://github.com/Chenlin8023/PullOver-X) |
 
 > 分类按插件**生效场景**：系统（工具箱 / 音量 / 安全 / 泄漏治理）、锁屏、状态栏、语言包。
 > 分类同步写入 Packages 的 `Section` 字段（Sileo 按此归组）与插件详情页；
