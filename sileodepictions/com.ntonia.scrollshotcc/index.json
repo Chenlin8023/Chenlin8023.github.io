@@ -16,16 +16,16 @@
         {
           "class": "DepictionTableTextView",
           "title": "更新日期",
-          "text": "2026-12-25"
+          "text": "2026-12-28"
         },
         {
           "class": "DepictionTableTextView",
           "title": "大小",
-          "text": "30.2 MB"
+          "text": "872 KB"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 启动方式：URL 链接与控制中心模块（PicsewCC）\n- 支持模块素材更换；内置 Picsew 套壳素材 204 套\n- RootHide 原生 arm64e（iphoneos-arm64e）包；依赖 mobilesubstrate、com.opa334.ccsupport、firmware (>= 15.0)\n- 原版打包收录，未做改动，仅供个人备份使用"
+          "markdown": "- 启动方式：URL 链接、控制中心模块（PicsewCC）、实体按键；点击长截图预览进入编辑界面\n- RootHide 原生 arm64e 与 rootless（iphoneos-arm64，/var/jb）两种包；同一 Package 名，APT 按客户端架构选包\n- 作者 Ntonia；原版打包收录，未做改动，仅供个人备份使用"
         }
       ]
     },
@@ -37,6 +37,58 @@
           "class": "DepictionTableTextView",
           "title": "分类",
           "text": "系统"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.1.6 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "—"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "—"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "未单独验证"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.1.6 · iphoneos-arm64",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "—"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "—"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "未单独验证"
         },
         {
           "class": "DepictionSubheaderView",
@@ -72,7 +124,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 备份收录：原作未改动（作者 Ntonia），仅供个人备份使用\n- roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器\n- 已实机验证与 BioProtect 4.6-222+debug.fix1 共存；原版 BioProtect（4.6-222+debug 及旧 4.7 搬运包）点 PicsewCC 控制中心开关会崩 SpringBoard，必须使用 fix1\n- 依赖 CCSupport（com.opa334.ccsupport）提供控制中心模块支持"
+          "markdown": "- 备份收录：原作未改动（作者 Ntonia），仅供个人备份使用；1.1.6 尚未实机验证\n- roothide 选 iphoneos-arm64e（无前缀路径，直接安装不过转换器）；rootless 选 iphoneos-arm64（/var/jb 前缀）\n- 依赖 mobilesubstrate、com.opa334.ccsupport（控制中心模块支持）、firmware (>= 15.0)\n- preinst 会清理旧版 Mockups 素材目录及 PCWCaptureAgent / PCWPrefs / PicsewIdle 旧组件；如需旧素材请先备份\n- 1.1.2 RootHide 已实机验证与 BioProtect 4.6-222+debug.fix1 共存（原版 BioProtect 4.6-222+debug 及旧 4.7 搬运包点 PicsewCC 会崩 SpringBoard，必须使用 fix1）"
         }
       ]
     },
@@ -83,6 +135,48 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.1.6 · 2026-12-28",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "未单独验证"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 备份收录 滚动长截图 1.1.6 RootHide 原包（iphoneos-arm64e，未做改动），仅供个人备份使用\n- 已静态核验 arm64 + arm64e 双切片与可执行权限；尚未实机验证"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v1.1.6（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/com.ntonia.scrollshotcc_1.1.6_iphoneos-arm64e.deb",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.1.6 · 2026-12-28",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "未单独验证"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 备份收录 滚动长截图 1.1.6 rootless 原包（iphoneos-arm64，/var/jb 前缀，未做改动），仅供个人备份使用\n- 已静态核验 arm64 + arm64e 双切片与可执行权限；尚未实机验证"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v1.1.6（iphoneos-arm64）",
+          "action": "https://chenlin8023.github.io/debs/com.ntonia.scrollshotcc_1.1.6_iphoneos-arm64.deb",
+          "openExternal": true
         },
         {
           "class": "DepictionSubheaderView",

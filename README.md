@@ -27,6 +27,7 @@ https://chenlin8023.github.io/
 | 键盘下方状态（含第三方键盘扩展） | 系统 | 1.4.48-3 | `iphoneos-arm64` | 系统键盘已实机验证；第三方键盘扩展待确认（iPhone 15 Pro / iOS 17.2.1） | [KeyboardStatus-iOS17](https://github.com/Chenlin8023/KeyboardStatus-iOS17) |
 | 键盘下方状态（Fools 注入版） | 系统 | 0.1.1 | `iphoneos-arm64` | iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide | [KeyboardStatus-iOS17](https://github.com/Chenlin8023/KeyboardStatus-iOS17) |
 | PullOver X（悬浮多任务 · 分屏优化版） | 系统 | 2.0.1-1（另有 2.0 原版备份） | `iphoneos-arm64e` | iPhone 15 Pro / iOS 17.2.1（多轮日志核验） | [PullOver-X](https://github.com/Chenlin8023/PullOver-X) |
+| 滚动长截图（原版备份） | 系统 | 1.1.6（另有 1.1.2 RootHide 原版备份） | `iphoneos-arm64e` / `iphoneos-arm64` | 1.1.6 未单独验证；1.1.2 已验证与 BioProtect fix1 共存（iPhone 15 Pro / iOS 17.2.1） | [Ntonia 原包备份](https://github.com/Chenlin8023/Chenlin8023.github.io) |
 
 > 分类按插件**生效场景**：系统（工具箱 / 音量 / 安全 / 泄漏治理）、锁屏、状态栏、语言包。
 > 分类同步写入 Packages 的 `Section` 字段（Sileo 按此归组）与插件详情页；
@@ -53,6 +54,10 @@ https://chenlin8023.github.io/
   - rootless：`com.sini921.lstimeseconds`（`0.0.7-5 / -4 / -2`，arm64，`/var/jb`）
   - 从旧版 RootHide 包升级必须先卸载旧 `com.sini921.lstimeseconds`，再装新的 `.roothide` 包；
     prefs 域仍是 `com.b4db1r3.lstsprefs`，设置可保留。两包互相 `Conflicts`，不能共存。
+- **滚动长截图（`com.ntonia.scrollshotcc`）**：同一 Package 收录双架构原版备份——`1.1.6`
+  含 roothide `iphoneos-arm64e` 与 rootless `iphoneos-arm64`（`/var/jb`）两种，APT 按客户端架构选包；
+  另有已验证的 `1.1.2` roothide 备份。1.1.6 未实机验证，仅供个人备份；`preinst` 会清理旧版
+  `Mockups` 素材目录及 `PCWCaptureAgent` / `PCWPrefs` / `PicsewIdle` 组件。
 - **CallAssist 当前发布包仍是旧 ID**：项目已更名 `CallAssistLeakGuard`，但源内 2.1.0 的
   Package 仍是 `com.local.callassistportleak`；2.1.0 更名重建与真机确认待完成。
 - **MUtool 两条修改线互斥**：roothide 线（`com.muzi.mutool`，2.2.95-1）与 rootless 线

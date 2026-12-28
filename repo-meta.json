@@ -1286,24 +1286,58 @@
   },
   {
    "package": "com.ntonia.scrollshotcc",
-   "display_name": "滚动长截图（RootHide）",
-   "summary": "通过 URL 链接或控制中心模块（PicsewCC）启动滚动长截图（原版备份，个人使用；已实机验证与 BioProtect 4.6 fix1 共存）。",
+   "display_name": "滚动长截图",
+   "summary": "启动方式：URL 链接、控制中心模块（PicsewCC）、实体按键；收录 1.1.6 RootHide / rootless 与 1.1.2 RootHide 原版备份，仅供个人使用。",
    "features": [
-    "启动方式：URL 链接与控制中心模块（PicsewCC）",
-    "支持模块素材更换；内置 Picsew 套壳素材 204 套",
-    "RootHide 原生 arm64e（iphoneos-arm64e）包；依赖 mobilesubstrate、com.opa334.ccsupport、firmware (>= 15.0)",
-    "原版打包收录，未做改动，仅供个人备份使用"
+    "启动方式：URL 链接、控制中心模块（PicsewCC）、实体按键；点击长截图预览进入编辑界面",
+    "RootHide 原生 arm64e 与 rootless（iphoneos-arm64，/var/jb）两种包；同一 Package 名，APT 按客户端架构选包",
+    "作者 Ntonia；原版打包收录，未做改动，仅供个人备份使用"
    ],
    "compatibility": {
     "notes": [
-     "备份收录：原作未改动（作者 Ntonia），仅供个人备份使用",
-     "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器",
-     "已实机验证与 BioProtect 4.6-222+debug.fix1 共存；原版 BioProtect（4.6-222+debug 及旧 4.7 搬运包）点 PicsewCC 控制中心开关会崩 SpringBoard，必须使用 fix1",
-     "依赖 CCSupport（com.opa334.ccsupport）提供控制中心模块支持"
+     "备份收录：原作未改动（作者 Ntonia），仅供个人备份使用；1.1.6 尚未实机验证",
+     "roothide 选 iphoneos-arm64e（无前缀路径，直接安装不过转换器）；rootless 选 iphoneos-arm64（/var/jb 前缀）",
+     "依赖 mobilesubstrate、com.opa334.ccsupport（控制中心模块支持）、firmware (>= 15.0)",
+     "preinst 会清理旧版 Mockups 素材目录及 PCWCaptureAgent / PCWPrefs / PicsewIdle 旧组件；如需旧素材请先备份",
+     "1.1.2 RootHide 已实机验证与 BioProtect 4.6-222+debug.fix1 共存（原版 BioProtect 4.6-222+debug 及旧 4.7 搬运包点 PicsewCC 会崩 SpringBoard，必须使用 fix1）"
     ]
    },
    "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
    "variants": [
+    {
+     "version": "1.1.6",
+     "date": "2026-12-28",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "—"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "未单独验证",
+     "changes": [
+      "备份收录 滚动长截图 1.1.6 RootHide 原包（iphoneos-arm64e，未做改动），仅供个人备份使用",
+      "已静态核验 arm64 + arm64e 双切片与可执行权限；尚未实机验证"
+     ]
+    },
+    {
+     "version": "1.1.6",
+     "date": "2026-12-28",
+     "arch": "iphoneos-arm64",
+     "jailbreak": "rootless",
+     "devices": [
+      "—"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "未单独验证",
+     "changes": [
+      "备份收录 滚动长截图 1.1.6 rootless 原包（iphoneos-arm64，/var/jb 前缀，未做改动），仅供个人备份使用",
+      "已静态核验 arm64 + arm64e 双切片与可执行权限；尚未实机验证"
+     ]
+    },
     {
      "version": "1.1.2",
      "date": "2026-12-25",
