@@ -1000,8 +1000,27 @@
     ]
    },
    "repo_url": "https://github.com/Chenlin8023/SuperVolume-Re",
-   "log_hint": "诊断日志：/var/mobile/Library/SuperVolumeRe/diag.log（各应用事件汇入同一文件，超 256KB 自动从头重记；反馈时请附上）",
+   "log_hint": "诊断日志：/var/mobile/Library/SuperVolumeRe/diag.log（各白名单应用事件经中继汇入同一文件，应用目录不再单独生成；超 256KB 自动重记）",
    "variants": [
+    {
+     "version": "0.1.16-re.9",
+     "date": "2026-12-29",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "修复抖音在 AudioQueue 创建路径闪退：AudioQueueNewOutput 钩子改回真实 7 参签名（原误写为 8 参导致解引用无效指针）",
+      "诊断日志统一落盘到 /var/mobile/Library/SuperVolumeRe/diag.log，不再在白名单应用的 Documents 文件夹生成 SuperVolumeRe-diag.log",
+      "白名单应用从注入首行起只经中继上报事件；安装时自动预建日志目录并修正文件权限与执行位",
+      "修复日志写入含中文时长度计算截断的问题"
+     ]
+    },
     {
      "version": "0.1.16-re.8",
      "date": "2026-12-15",
