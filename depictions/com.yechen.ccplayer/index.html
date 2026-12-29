@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>cc播放器（CCMusicModule 原版备份） · Chenlin8023 Repo</title><style>
+<title>cc播放器 · Chenlin8023 Repo</title><style>
 :root{--bg:#0b0d10;--card:#14181d;--line:#252b33;--text:#e8edf3;--muted:#93a1b1;--accent:#3ea6ff;--warn:#ffb454;--ok:#7ee0a8}
 *{box-sizing:border-box}
 body{margin:0;padding:34px 18px 64px;background:var(--bg);color:var(--text);
@@ -38,15 +38,15 @@ footer{color:#5f6b78;font-size:13px;margin-top:26px;text-align:center}
 </style></head>
 <body><div class="wrap">
 <div class="top"><a class="back" href="../../">← 返回 Chenlin8023 Repo</a></div>
-<h1>cc播放器（CCMusicModule 原版备份）</h1>
-<p class="sub">控制中心 3x2/4x2 音乐播放器美化模块（夜辰原版 1.7.599 原包备份，个人使用）。</p>
-<div class="tags"><span class="tag">iphoneos-arm64</span><span class="tag">rootless（/var/jb）</span><span class="tag warn">原版备份收录（未做改动）</span><span class="tag">更新 2026-12-29</span></div>
+<h1>cc播放器</h1>
+<p class="sub">控制中心 3x2/4x2 音乐播放器美化模块（夜辰原作；收录原版 1.7.599 备份与切歌修复版 1.7.600）。</p>
+<div class="tags"><span class="tag">iphoneos-arm64</span><span class="tag">rootless（/var/jb）</span><span class="tag warn">切歌修复与布局经实机验证；上架版已剔除全部外观强改 hook（外观回归原生设置，该组合未单独再跑一轮）</span><span class="tag">更新 2026-12-29</span><span class="tag">另有 1.7.599</span></div>
 
 
-
-<div class="card" id="features"><h2>功能</h2><ul><li>控制中心 3x2 / 4x2 尺寸音乐播放模块，支持封面、黑胶、歌词、进度条与布局微调</li><li>支持自定义遮罩与背景素材，附独立 PreferenceLoader 设置页</li><li>原版打包收录，二进制逐字节未改，仅供个人备份使用</li></ul></div>
-<div class="card" id="compatibility"><h2>兼容性</h2><div class="note"><b>分类：系统</b></div><div class="ver"><div class="head">v1.7.599</div><div class="date">2026-12-29 · iphoneos-arm64</div><div class="status">原版备份收录（未做改动）</div><ul><li>机型：未单独验证</li><li>验证 iOS：iOS 14.0+（control 下限，未逐项实机验证）</li><li>越狱形态：rootless（/var/jb）</li></ul></div><div class="note" style="margin-top:12px"><b>注意事项</b><ul><li>备份收录：原作未改动，仅供个人备份使用；后续切歌卡死修复版将另发新版本</li><li>rootless arm64 包（含 arm64 / arm64e 双切片二进制，路径前缀 /var/jb），依赖 firmware (&gt;= 14.0)、ellekit | mobilesubstrate、preferenceloader</li><li>会注入汽水音乐 / QQ音乐 / 网易云音乐 / 酷我 / 波点 / 酷狗音频链路；作者 夜辰</li></ul></div></div>
-<div class="card" id="changelog"><h2>更新日志</h2><p class="note">Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。</p><div class="ver"><div class="head">v1.7.599</div><div class="date">2026-12-29 · iphoneos-arm64</div><div class="status">原版备份收录（未做改动）</div><ul><li>备份收录 cc播放器 1.7.599 原包（SHA-256 与原附件一致），仅供个人备份与回退使用</li></ul><a class="btn ghost" href="../../debs/com.yechen.ccplayer_1.7.599_iphoneos-arm64.deb">下载 v1.7.599（iphoneos-arm64）</a></div></div>
+<div class="card" id="shots"><h2>截图</h2><div class="shots"><figure class="shot"><img src="../../screenshots/com.yechen.ccplayer/preview-1.jpg" alt="cc播放器面板（遮罩、黑胶与旋转外观均可在原生设置页切换）" loading="lazy"><figcaption>cc播放器面板（遮罩、黑胶与旋转外观均可在原生设置页切换）</figcaption></figure></div></div>
+<div class="card" id="features"><h2>功能</h2><ul><li>控制中心 3x2 / 4x2 尺寸音乐播放器，支持封面、黑胶、歌词、自定义遮罩、背景素材与详细微调</li><li>1.7.600 修复连续切歌后音频卡死与音乐 App 看门狗闪退；进度条上移、切歌按钮放大、歌词下移加粗，无播放时窗口不空白</li><li>1.7.600 外观完全交还原生设置：遮罩、黑胶/主题、旋转、进度环、圆角等均可在设置页自行开关</li><li>1.7.599 原版逐字节备份保留，可在版本列表随时回退</li></ul></div>
+<div class="card" id="compatibility"><h2>兼容性</h2><div class="note"><b>分类：系统</b></div><div class="ver"><div class="head">v1.7.600</div><div class="date">2026-12-29 · iphoneos-arm64</div><div class="status">切歌修复与布局经实机验证；上架版已剔除全部外观强改 hook（外观回归原生设置，该组合未单独再跑一轮）</div><ul><li>机型：iPhone 15 Pro</li><li>验证 iOS：iOS 17.2.1</li><li>越狱形态：rootless（/var/jb）</li></ul></div><div class="ver"><div class="head">v1.7.599</div><div class="date">2026-12-29 · iphoneos-arm64</div><div class="status">原版备份收录（未做改动）</div><ul><li>机型：未单独验证</li><li>验证 iOS：iOS 14.0+（control 下限，未逐项实机验证）</li><li>越狱形态：rootless（/var/jb）</li></ul></div><div class="note" style="margin-top:12px"><b>注意事项</b><ul><li>1.7.600 不改原版主 bundle 和设置页；所有封面外观开关均为插件原生逻辑（设置 → cc播放器 → 遮罩设置 / 外观自定义 / 根页开关）</li><li>升级 1.7.600 后必须将音乐 App 从后台划掉重开一次（并建议 respring），确保旧进程内驻留的旧音频 hook 被替换</li><li>rootless arm64 包（含 arm64 / arm64e 双切片二进制，路径前缀 /var/jb）；作者：夜辰；音频补丁版仅供个人使用</li></ul></div></div>
+<div class="card" id="changelog"><h2>更新日志</h2><p class="note">Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。</p><div class="ver"><div class="head">v1.7.600</div><div class="date">2026-12-29 · iphoneos-arm64</div><div class="status">切歌修复与布局经实机验证；上架版已剔除全部外观强改 hook（外观回归原生设置，该组合未单独再跑一轮）</div><ul><li>音频：二进制摘除 CCMRSystemAudioPacketProvider 的 AudioUnitRender 与 AudioUnitSetProperty 直钩、以及两处 RecordPCMCallback 调用（保留 AudioConverter / AudioQueue 被动抓包），修复连续切下一首两首后 AURemoteIO 锁死、主线程超 10 秒触发 0x8BADF00D 看门狗杀 App</li><li>布局：无音乐播放时也保留播放器窗口；进度条上移消除封面下方大空白；切歌按钮放大；歌词下移并加大字号、字重（Semibold）</li><li>原生设置回归：不再强制改写遮罩开关、外部遮罩/黑胶主题、封面圆角、进度环或旋转开关，全部由设置页原生开关控制</li></ul><a class="btn ghost" href="../../debs/com.yechen.ccplayer_1.7.600_iphoneos-arm64.deb">下载 v1.7.600（iphoneos-arm64）</a></div><div class="ver"><div class="head">v1.7.599</div><div class="date">2026-12-29 · iphoneos-arm64</div><div class="status">原版备份收录（未做改动）</div><ul><li>备份收录 cc播放器 1.7.599 原包（SHA-256 与原附件一致），仅供个人备份与回退使用</li></ul><a class="btn ghost" href="../../debs/com.yechen.ccplayer_1.7.599_iphoneos-arm64.deb">下载 v1.7.599（iphoneos-arm64）</a></div></div>
 <div class="card" id="feedback"><h2>反馈</h2>
 <p>反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。</p>
 
