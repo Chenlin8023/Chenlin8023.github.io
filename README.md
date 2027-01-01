@@ -28,8 +28,10 @@ https://chenlin8023.github.io/
 | 键盘下方状态（Fools 注入版） | 系统 | 0.1.1 | `iphoneos-arm64` | iPhone 15 Pro / iOS 17.2.1 / Relaxin roothide | [KeyboardStatus-iOS17](https://github.com/Chenlin8023/KeyboardStatus-iOS17) |
 | PullOver X（悬浮多任务 · 分屏优化版） | 系统 | 2.0.1-1（另有 2.0 原版备份） | `iphoneos-arm64e` | iPhone 15 Pro / iOS 17.2.1（多轮日志核验） | [PullOver-X](https://github.com/Chenlin8023/PullOver-X) |
 | 滚动长截图（原版备份） | 系统 | 1.1.6（另有 1.1.2 RootHide 原版备份） | `iphoneos-arm64e` / `iphoneos-arm64` | 1.1.6 未单独验证；1.1.2 已验证与 BioProtect fix1 共存（iPhone 15 Pro / iOS 17.2.1） | [Ntonia 原包备份](https://github.com/Chenlin8023/Chenlin8023.github.io) |
+| 插件备份·源列表 | 备份 | 1.0.0 | `iphoneos-arm64e` | iPhone 15 Pro / iOS 17.2.1（安装后 Sileo 源列表出现新源） | [Chenlin8023.github.io](https://github.com/Chenlin8023/Chenlin8023.github.io) |
+| 插件备份·恢复包 | 备份 | 1.0.0 | `iphoneos-arm64e` | 未单独验证（依赖解析待真正恢复时验证） | [Chenlin8023.github.io](https://github.com/Chenlin8023/Chenlin8023.github.io) |
 
-> 分类按插件**生效场景**：系统（工具箱 / 音量 / 安全 / 泄漏治理）、锁屏、状态栏、语言包。
+> 分类按插件**生效场景**：系统（工具箱 / 音量 / 安全 / 泄漏治理）、锁屏、状态栏、语言包、备份（插件清单与源列表，不含插件 deb）。
 > 分类同步写入 Packages 的 `Section` 字段（Sileo 按此归组）与插件详情页；
 > 「Solo1.0.1优化」作用于主屏（状态栏 / Duo / Dock / 轮播），按现有分类归入「系统」。
 

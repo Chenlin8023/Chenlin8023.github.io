@@ -1,0 +1,133 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#3ea6ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2027-01-01"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "3 KB"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 一键加回备份时手机上的 180 个软件源，原样取自手机 sources.list.d 的 sileo.sources\n- 另含 VPN 热点共享作者源 temple002.github.io/zhuifeng，恢复包靠它拉回 1.4.10\n- 不含任何插件 deb、不含配置文件、无维护脚本；只投放一个 sources 文件\n- 与「插件备份·恢复包」配套使用：先装本包，Sileo 刷新一次源，再装恢复包"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "兼容性",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "备份"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "iPhone 15 Pro"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "17.2.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "已验证"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "注意事项",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器\n- 源文件放在 sources.list.d/tweakbackup.sources，Sileo 可直接读取；卸载本包会移除这些源，Sileo 自己的 sileo.sources 不受影响\n- Bootstrap 自带的 owngoal / chariz / havoc / bigboss 不在其中，新越狱会自带\n- 181 个源里已有 17 个下线（2027-01-01 核对），刷新时报错可忽略\n- 依赖解析发生在安装之前，所以源和依赖清单必须拆成两个包分两次装"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0 · 2027-01-01",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "已验证"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首版：手机上 180 个源原样收录，另加 VPN 热点共享作者源 1 个\n- 实机验证：iPhone 15 Pro / iOS 17.2.1 安装后 Sileo 源列表出现 temple002.github.io/zhuifeng"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v1.0.0（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/com.chenlin8023.tweakbackup.sources_1.0.0_iphoneos-arm64e.deb",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "反馈",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "项目仓库",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "提交问题 / 反馈",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

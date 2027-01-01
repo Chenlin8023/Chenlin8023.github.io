@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64e iphoneos-arm64 iphoneos-arm
 Components: main
 Description: iOS 16–17 越狱插件源；每版标注实机验证状态
-Date: Tue, 29 Dec 2026 10:38:32 UTC
+Date: Fri, 01 Jan 2027 15:47:37 UTC
 MD5Sum:
- 4bb063dd1e1d437990d3d3ff0fdd73ad 56445 Packages
- 0c151c044a3a029e4692ae96595bea3d 17143 Packages.gz
- 19d8e2b9810e449e761ea8b8a1d4da20 15376 Packages.xz
+ 8c364ee8548e837e1b4507a45a06bb19 59617 Packages
+ 990aff05eca8dc65def84eb50f2a03de 18194 Packages.gz
+ b49a236173d95a9dd708367e2fd7d2eb 16292 Packages.xz
 SHA256:
- cfd64b6ceb971cfbbfff9e5a6586112f6142ce9a38b8736473378835861fd909 56445 Packages
- 40330961945228917158f329f3dfdda621e4e2166ade9ad213b5282975315cf8 17143 Packages.gz
- 1c8af6cb279d6fde5b48b1132a7f9f43842b41e7ee808f9c1067d1cebce5ae64 15376 Packages.xz
+ e7edc4b384bb0e5a688cd59d443e8e7136bf31338ef3f959f43e52cb2f349044 59617 Packages
+ a3c6b757022f3dff5b9c804ee361e24a7c45ead1cc827642c32b274a009e87c1 18194 Packages.gz
+ 4c7b88aa46d2499e7a9080b1e16f5e23135bb2f7c508708d0c9b1d3759116a9c 16292 Packages.xz

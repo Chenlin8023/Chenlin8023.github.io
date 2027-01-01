@@ -1,0 +1,133 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#3ea6ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "功能",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2027-01-01"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "3 KB"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 只有一张依赖清单（Depends 共 50 个），装它等于 Sileo 自动从各源排队下载安装这些插件\n- 45 个与备份时同版本；5 个为源里现有版本：电池周期装 ntonia 5.02、VPN切换装 3.8、SHELLX 装 11.3、CocoaTop64 装 2.2.3、CocoaTop 汉化装 0.0.1-2\n- 不含任何插件 deb、不含配置文件、无维护脚本；插件装回后是默认设置，需手动重配\n- 完整清单在包内 /usr/share/tweakbackup/PACKAGE_LIST.txt"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "兼容性",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "备份"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0 · iphoneos-arm64e",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "机型",
+          "text": "—"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证 iOS",
+          "text": "—"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "roothide 原生"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证状态",
+          "text": "未单独验证"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "注意事项",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 必须先装「插件备份·源列表」并在 Sileo 刷新一次源，否则依赖找不到\n- Lunora V2 与 多款App熊罩 任何源都没有，不在依赖清单里，需另行安装\n- JailFools 注进各 App 的 dylib 不在 dpkg 管理内，本包不覆盖，App 升级或重装后需重新注入\n- 已装着这些插件的手机上不要装本包：清单里 3 个替代包（ntonia 电池周期、旧包名 VPN切换、zh-Hans）会与现有包并存\n- 依赖解析与批量安装只能在真正恢复时验证，本包尚未实机验证"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo：安装后在插件页长按「修改 / MODIFY」选择历史版本；Irisin / Zebra 可直接在版本列表选择。每个版本下方有 .deb 直链。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0 · 2027-01-01",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "验证",
+          "text": "未单独验证"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首版：Depends 50 个插件清单（45 同版本 + 5 源里现有版本）\n- dpkg-deb 静态校验通过；依赖解析待真正恢复时验证"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "下载 v1.0.0（iphoneos-arm64e）",
+          "action": "https://chenlin8023.github.io/debs/com.chenlin8023.tweakbackup.restore_1.0.0_iphoneos-arm64e.deb",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "反馈",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "反馈时请附：插件版本、机型、iOS 版本、越狱环境、复现步骤、日志或截图。"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "项目仓库",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "提交问题 / 反馈",
+          "action": "https://github.com/Chenlin8023/Chenlin8023.github.io/issues/new?template=package-feedback.yml",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

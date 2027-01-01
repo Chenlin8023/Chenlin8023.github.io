@@ -1526,6 +1526,90 @@
      "caption": "cc播放器面板（遮罩、黑胶与旋转外观均可在原生设置页切换）"
     }
    ]
+  },
+  {
+   "package": "com.chenlin8023.tweakbackup.sources",
+   "display_name": "插件备份·源列表",
+   "summary": "把备份时手机上的 180 个软件源一次性加回，另含 VPN 热点共享作者源；装完刷新源再装「插件备份·恢复包」。",
+   "features": [
+    "一键加回备份时手机上的 180 个软件源，原样取自手机 sources.list.d 的 sileo.sources",
+    "另含 VPN 热点共享作者源 temple002.github.io/zhuifeng，恢复包靠它拉回 1.4.10",
+    "不含任何插件 deb、不含配置文件、无维护脚本；只投放一个 sources 文件",
+    "与「插件备份·恢复包」配套使用：先装本包，Sileo 刷新一次源，再装恢复包"
+   ],
+   "compatibility": {
+    "notes": [
+     "roothide 原生 arm64e（iphoneos-arm64e），直接安装不过转换器",
+     "源文件放在 sources.list.d/tweakbackup.sources，Sileo 可直接读取；卸载本包会移除这些源，Sileo 自己的 sileo.sources 不受影响",
+     "Bootstrap 自带的 owngoal / chariz / havoc / bigboss 不在其中，新越狱会自带",
+     "181 个源里已有 17 个下线（2027-01-01 核对），刷新时报错可忽略",
+     "依赖解析发生在安装之前，所以源和依赖清单必须拆成两个包分两次装"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+   "variants": [
+    {
+     "version": "1.0.0",
+     "date": "2027-01-01",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "iPhone 15 Pro"
+     ],
+     "ios": [
+      "17.2.1"
+     ],
+     "verified": "已验证",
+     "changes": [
+      "首版：手机上 180 个源原样收录，另加 VPN 热点共享作者源 1 个",
+      "实机验证：iPhone 15 Pro / iOS 17.2.1 安装后 Sileo 源列表出现 temple002.github.io/zhuifeng"
+     ]
+    }
+   ],
+   "category": "备份",
+   "section": "备份"
+  },
+  {
+   "package": "com.chenlin8023.tweakbackup.restore",
+   "display_name": "插件备份·恢复包",
+   "summary": "装本包即由系统自动从各源拉回 50 个插件；不含插件 deb、不含配置，装回后为默认设置需手动重配。",
+   "features": [
+    "只有一张依赖清单（Depends 共 50 个），装它等于 Sileo 自动从各源排队下载安装这些插件",
+    "45 个与备份时同版本；5 个为源里现有版本：电池周期装 ntonia 5.02、VPN切换装 3.8、SHELLX 装 11.3、CocoaTop64 装 2.2.3、CocoaTop 汉化装 0.0.1-2",
+    "不含任何插件 deb、不含配置文件、无维护脚本；插件装回后是默认设置，需手动重配",
+    "完整清单在包内 /usr/share/tweakbackup/PACKAGE_LIST.txt"
+   ],
+   "compatibility": {
+    "notes": [
+     "必须先装「插件备份·源列表」并在 Sileo 刷新一次源，否则依赖找不到",
+     "Lunora V2 与 多款App熊罩 任何源都没有，不在依赖清单里，需另行安装",
+     "JailFools 注进各 App 的 dylib 不在 dpkg 管理内，本包不覆盖，App 升级或重装后需重新注入",
+     "已装着这些插件的手机上不要装本包：清单里 3 个替代包（ntonia 电池周期、旧包名 VPN切换、zh-Hans）会与现有包并存",
+     "依赖解析与批量安装只能在真正恢复时验证，本包尚未实机验证"
+    ]
+   },
+   "repo_url": "https://github.com/Chenlin8023/Chenlin8023.github.io",
+   "variants": [
+    {
+     "version": "1.0.0",
+     "date": "2027-01-01",
+     "arch": "iphoneos-arm64e",
+     "jailbreak": "roothide 原生",
+     "devices": [
+      "—"
+     ],
+     "ios": [
+      "—"
+     ],
+     "verified": "未单独验证",
+     "changes": [
+      "首版：Depends 50 个插件清单（45 同版本 + 5 源里现有版本）",
+      "dpkg-deb 静态校验通过；依赖解析待真正恢复时验证"
+     ]
+    }
+   ],
+   "category": "备份",
+   "section": "备份"
   }
  ]
 }
